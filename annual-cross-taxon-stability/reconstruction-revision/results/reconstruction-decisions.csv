@@ -1,0 +1,8 @@
+decision,scientific_basis,scope
+Exclude zooplankton and aquatic vegetation from the revised primary design,Researcher-defined programme scope and heterogeneous zooplankton identification,both programmes
+Keep documented event metadata without creating a zero community,No usable taxon records or independently confirmed zero census,"13 phytoplankton, 503 ichthyoplankton (neither stage) and 45 fish events after source validation"
+Do not model larval or egg abundance as constant-effort catch,Variable flowmeter volume and unresolved exported count versus density scale,852 paired-stage tows retained for incidence
+Recover verified non-detections in the paired ichthyoplankton stage,Published laboratory protocol sorts both stages. A biological record from either stage confirms processing.,77 larval and 499 egg-stage non-detection events
+Flag inconsistent benthic quantity scale while retaining incidence,Fractional abundance values concentrated in two calendar years under identical archive effort labels,Quantities held aside in 2015 and 2016 / 16 event quantities
+Retain dates and detections for birds and multispecies crustaceans,No independent visit or station key. No estimated rarefaction or effort-standardised profiles.,Only regional evidence profiles retained from the workbook
+Retain higher-rank archive bins and collapse repeated bins within events,An occurrence key links each recorded quantity to its sorted bin. Duplicate canonical labels contribute one incidence.,All original-resolution archive events with biological rows retained. Repeated positive quantities flagged separately

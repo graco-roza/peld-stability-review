@@ -1,0 +1,66 @@
+year,group,scope,reason,n
+1997,phyto,quantity,Missing finite one-to-one species quantity; occurrence kept when supported,13
+1998,phyto,quantity,Missing finite one-to-one species quantity; occurrence kept when supported,13
+2005,phyto,quantity,Missing finite one-to-one species quantity; occurrence kept when supported,1
+2007,phyto,quantity,Missing finite one-to-one species quantity; occurrence kept when supported,2
+1993,phyto,event,Event without usable biotic records; no zeros assigned,12
+1994,phyto,event,Event without usable biotic records; no zeros assigned,1
+2001,ichthyo,event,"Unresolved date, date/key disagreement or missing station",2
+2000,ichthyo,quantity,Nonpositive or missing sampled volume; no volume conversion,13
+2001,ichthyo,quantity,Nonpositive or missing sampled volume; no volume conversion,16
+2002,ichthyo,quantity,Nonpositive or missing sampled volume; no volume conversion,26
+2003,ichthyo,quantity,Nonpositive or missing sampled volume; no volume conversion,8
+2004,ichthyo,quantity,Nonpositive or missing sampled volume; no volume conversion,13
+2005,ichthyo,quantity,Nonpositive or missing sampled volume; no volume conversion,14
+2006,ichthyo,quantity,Nonpositive or missing sampled volume; no volume conversion,1
+2007,ichthyo,quantity,Nonpositive or missing sampled volume; no volume conversion,21
+2008,ichthyo,quantity,Nonpositive or missing sampled volume; no volume conversion,5
+2009,ichthyo,quantity,Nonpositive or missing sampled volume; no volume conversion,9
+2010,ichthyo,quantity,Nonpositive or missing sampled volume; no volume conversion,5
+2011,ichthyo,quantity,Nonpositive or missing sampled volume; no volume conversion,33
+2012,ichthyo,quantity,Nonpositive or missing sampled volume; no volume conversion,34
+2013,ichthyo,quantity,Nonpositive or missing sampled volume; no volume conversion,2
+2014,ichthyo,quantity,Nonpositive or missing sampled volume; no volume conversion,1
+2015,ichthyo,quantity,Nonpositive or missing sampled volume; no volume conversion,1
+2009,ichthyo,quantity,Missing finite one-to-one species quantity; occurrence kept when supported,9
+2000,ichthyo,event,Event without usable biotic records; no zeros assigned,25
+2001,ichthyo,event,Event without usable biotic records; no zeros assigned,26
+2002,ichthyo,event,Event without usable biotic records; no zeros assigned,32
+2003,ichthyo,event,Event without usable biotic records; no zeros assigned,28
+2004,ichthyo,event,Event without usable biotic records; no zeros assigned,24
+2005,ichthyo,event,Event without usable biotic records; no zeros assigned,24
+2006,ichthyo,event,Event without usable biotic records; no zeros assigned,23
+2007,ichthyo,event,Event without usable biotic records; no zeros assigned,31
+2008,ichthyo,event,Event without usable biotic records; no zeros assigned,26
+2009,ichthyo,event,Event without usable biotic records; no zeros assigned,31
+2010,ichthyo,event,Event without usable biotic records; no zeros assigned,46
+2011,ichthyo,event,Event without usable biotic records; no zeros assigned,21
+2012,ichthyo,event,Event without usable biotic records; no zeros assigned,24
+2013,ichthyo,event,Event without usable biotic records; no zeros assigned,26
+2014,ichthyo,event,Event without usable biotic records; no zeros assigned,26
+2015,ichthyo,event,Event without usable biotic records; no zeros assigned,31
+2016,ichthyo,event,Event without usable biotic records; no zeros assigned,59
+2002,fish,event,"Unresolved date, date/key disagreement or missing station",24
+2001,fish,event,"Unresolved date, date/key disagreement or missing station",24
+1997,fish,event,Event without usable biotic records; no zeros assigned,8
+1998,fish,event,Event without usable biotic records; no zeros assigned,12
+1999,fish,event,Event without usable biotic records; no zeros assigned,6
+2000,fish,event,Event without usable biotic records; no zeros assigned,2
+2001,fish,event,Event without usable biotic records; no zeros assigned,2
+2010,fish,event,Event without usable biotic records; no zeros assigned,3
+2011,fish,event,Event without usable biotic records; no zeros assigned,3
+2012,fish,event,Event without usable biotic records; no zeros assigned,5
+2016,fish,event,Event without usable biotic records; no zeros assigned,2
+2018,fish,event,Event without usable biotic records; no zeros assigned,1
+2019,fish,event,Event without usable biotic records; no zeros assigned,1
+2002,shrimp,event,"Unresolved date, date/key disagreement or missing station",24
+2001,shrimp,event,"Unresolved date, date/key disagreement or missing station",24
+1997,shrimp,quantity,Missing finite one-to-one species quantity; occurrence kept when supported,8
+1998,shrimp,quantity,Missing finite one-to-one species quantity; occurrence kept when supported,12
+1999,shrimp,quantity,Missing finite one-to-one species quantity; occurrence kept when supported,6
+2000,shrimp,quantity,Missing finite one-to-one species quantity; occurrence kept when supported,2
+2001,shrimp,quantity,Missing finite one-to-one species quantity; occurrence kept when supported,2
+2010,shrimp,quantity,Missing finite one-to-one species quantity; occurrence kept when supported,2
+2011,shrimp,quantity,Missing finite one-to-one species quantity; occurrence kept when supported,3
+2012,shrimp,quantity,Missing finite one-to-one species quantity; occurrence kept when supported,5
+2016,shrimp,quantity,Missing finite one-to-one species quantity; occurrence kept when supported,2

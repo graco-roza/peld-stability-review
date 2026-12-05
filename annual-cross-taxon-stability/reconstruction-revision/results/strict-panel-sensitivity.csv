@@ -1,0 +1,12 @@
+group,response,old_strict_years,revised_strict_years,revised_available_years,revised_strict_events,revised_strict_station_roster
+phyto,incidence,0,25,26,899,3
+phyto,abundance,0,25,26,896,3
+eggs,incidence,,0,17,0,5
+eggs,abundance,,0,0,0,5
+larvae,incidence,0,0,17,0,5
+larvae,abundance,,0,0,0,5
+benthos,incidence,19,19,21,152,4
+benthos,abundance,,17,19,136,4
+fish,incidence,14,18,27,1474,7
+fish,abundance,14,18,27,1474,7
+shrimp,abundance,16,16,23,1323,7

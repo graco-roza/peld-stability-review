@@ -1,0 +1,10 @@
+group,evidence,first,last,operational_taxa,genus_sensitivity_taxa,recorded_species_taxa,verified_archive_event_metadata,recovered_events,direct_stage_or_programme_records,paired_stage_nondetections,recovered_stations,observed_months,annual_communities,quantitative_events,quantitative_years,descriptive_detection_years,era
+phyto,Verified archive community events,1993-01-06,2018-12-04,133,107,44,936,923,923,0,3,312,26,920,26,26,
+eggs,Both stages sorted in verified completed biological tows,2000-01-10,2016-10-04,16,16,7,1355,852,353,499,7,198,17,0,0,17,
+larvae,Both stages sorted in verified completed biological tows,2000-01-10,2016-10-04,53,44,27,1355,852,775,77,7,198,17,0,0,17,
+benthos,Verified archive community events,1998-03-15,2018-08-20,14,13,13,160,160,160,0,4,40,21,144,19,21,
+fish,Verified archive community events,1996-08-20,2022-12-08,128,91,118,2106,2061,2061,0,8,289,27,2061,27,27,
+shrimp,Verified archive community events,1996-08-20,2018-12-20,1,1,1,1907,1907,1907,0,8,261,23,1907,23,23,
+crust,Regional workbook evidence with unverified event effort,1996-08,2025-12,19,16,19,,,,,,322,0,0,0,30,1996–2025
+birds,Regional workbook evidence with unverified event effort,2007-01,2010-05,134,109,134,,,,,,34,0,0,0,4,2007–2010
+birds,Regional workbook evidence with unverified event effort,2018-02,2026-03,124,94,124,,,,,,44,0,0,0,7,2018–2026

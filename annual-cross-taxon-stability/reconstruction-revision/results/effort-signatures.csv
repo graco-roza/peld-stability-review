@@ -1,0 +1,8 @@
+group,protocol,samplingProtocol,samplingEffort,sampleSizeUnit,measurementUnit,recorded_effort_values,min_effort,max_effort
+phyto,bucket_Utermohl,20 µm mesh size plankton net and surface water bucket,Single horizontal tow of water surface and bucket sampling,liter,cell/litre,1,1,1
+eggs,shore_surface_tow_eggs,hand operated 0.5m plankton 330 µm mesh-net and calibrated flowmeter,Horizontal hand held tows of water at surface during 2 minutes,m3,ind.,228,0,6442.4
+larvae,shore_surface_tow_larvae,hand operated 0.5m plankton 330 µm mesh-net and calibrated flowmeter,Horizontal hand held tows of water at surface during 2 minutes,m3,ind.,334,0,6442.4
+larvae,shore_surface_tow_larvae,hand operated 0.5m plankton 330 µm mesh-net and calibrated flowmeter,Horizontal hand held tows of water at surface during 2 minutes,m3,,9,0.51,3.51
+benthos,PVC_core_March_August,PVC Core,1,m-2,ind.,1,1,1
+fish,beach_seine_five_hauls,Beach Seine Net,Five Hauls,m2,ind.,1,60,60
+shrimp,beach_seine_five_hauls,Beach Seine Net,Five Hauls,m2,ind.,1,60,60
