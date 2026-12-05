@@ -1,0 +1,19 @@
+"group","variable","original_column","start","end","raw_dated_months","finite_months","raw_months_missing","raw_dated_rows","dated_rows_missing","months_multiple_values","min","max","analysis_months","paired_months"
+"Phytoplankton","Temperature","Temperature_C","1993-01","2025-12",396,396,0,76930,156,68,8.33333333333333,30.5,312,312
+"Phytoplankton","Salinity","Salinity_PSU","1993-01","2025-12",396,395,1,76930,400,80,0,39,312,311
+"Zooplankton","Temperature","Water temperature","2009-04","2026-02",145,145,0,40454,0,0,9.9,30,53,53
+"Zooplankton","Salinity","Salinity","2009-04","2026-02",145,145,0,40454,0,0,0,38,53,53
+"Ichthyoplankton","Temperature","Temperature (°C)","2000-01","2016-10",198,195,3,2173,924,181,6.8,34.2,198,195
+"Ichthyoplankton","Salinity","Salinity (PSU)","2000-01","2016-10",198,196,2,2173,848,180,0,38.6,198,196
+"Benthos","Temperature","Temperature_C","1998-03","2018-08",43,40,3,2147,51,0,11,26,43,40
+"Benthos","Salinity","Salinity_PSU","1998-03","2018-08",43,40,3,2147,51,0,0,32,43,40
+"Submerged vegetation","Temperature","Temperature_C","2000-01","2025-08",221,220,1,1111,99,19,0,31.3,221,220
+"Submerged vegetation","Salinity","Salinity_PSU","2000-01","2025-08",221,216,5,1111,107,18,4.83333333333333,31.8,221,216
+"Fish","Temperature","Temperature","1996-08","2025-12",331,330,1,38964,525,323,7,37,331,330
+"Fish","Salinity","Salinity","1996-08","2025-12",331,330,1,38964,470,330,0,40,331,330
+"Crustaceans","Temperature","Temperature","1996-08","2025-12",322,322,0,7160,103,283,9,31.7,322,322
+"Crustaceans","Salinity","Salinity","1996-08","2025-12",322,322,0,7160,37,280,0,35,322,322
+"Dolphins","Temperature","",,,230,0,230,3244,3244,0,,,230,0
+"Dolphins","Salinity","",,,230,0,230,3244,3244,0,,,230,0
+"Birds","Temperature","",,,78,0,78,13650,13650,0,,,78,0
+"Birds","Salinity","",,,78,0,78,13650,13650,0,,,78,0

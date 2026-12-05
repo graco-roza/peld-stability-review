@@ -1,0 +1,10 @@
+dataset,source,archive_sha256
+Phytoplankton,https://ipt.sibbr.gov.br/peld/archive.do?r=phytoplankton_water_quality_elpa,c84819318216ce7413bea8e778233751f99e2d25587b925a12ac0ff1e78b4d1a
+Zooplankton,https://ipt.sibbr.gov.br/peld/archive.do?r=micro_mesozooplankton_elpa,041b739e9d0c19f537bb2da2d5eff9461ac609293f943a0da14b3b053801fb5a
+Ichthyoplankton,https://ipt.sibbr.gov.br/peld/archive.do?r=variability_ichthyoplankton,b7dfc2e66788c91c87651dd4f9f19add325be15eb2e045bf0dfe3a2f7d2cb09a
+Benthos,https://ipt.sibbr.gov.br/peld/archive.do?r=benthic_macrofauna_lagoon,698cb2110c023acd4b51cd90ebdfcf869d150ae9f2b7d448eb550e5f3e71bba6
+Fish,https://ipt.sibbr.gov.br/peld/archive.do?r=composition_abundance_fish_elpa,a253dda357767cd366fc6fc974fef47059444c678df507f402b94f7338e10e28
+Pink shrimp,https://orphans.gbif.org/BR/fa016246-9ec9-426f-8f3c-2997c13ce7aa.152.zip,c0a94e9ac13b533ebad0e8c661bddc34a45c4dc4f59881aecf656953a658e722
+Dolphins,https://ipt.sibbr.gov.br/peld/archive.do?r=ecology_tursiops_truncatus,4f578b73077cb5adfdd42cb4b6cefee162312c9feeb85544bc6b56a818d69b34
+Submerged vegetation,https://orphans.gbif.org/BR/42a88234-f16a-4497-9205-04135ef32266.137.zip,5b9960e5fc13c5cdf4521284c9a4b894028b65f56dc09446e118e2c5c8985a48
+Porto Rei daily water,https://ipt.sibbr.gov.br/peld/archive.do?r=daily_data_temp_salinity,943a55d9cb0196d72970d225cae449d34cee77141a602c9de4e7b85ef71da48a

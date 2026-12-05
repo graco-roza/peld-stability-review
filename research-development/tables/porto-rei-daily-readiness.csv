@@ -1,0 +1,3 @@
+variable,window_days,recorded_days,missing_days,max_valid_run_days,max_missing_run_days,complete_7day_windows,complete_30day_windows,months_with_20_or_more_days
+Salinity,6940,6932,8,1936,1,6878,6673,228
+Water temperature,6940,6574,366,2711,183,6520,6313,217

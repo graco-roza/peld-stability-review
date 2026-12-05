@@ -1,0 +1,33 @@
+dataset,variable,encoded_units,units,measurement_rows,orphan_measurements,nonnumeric_or_blank,finite_dated_events,event_dates_in_archive,events_without_finite_value,finite_events_with_biology,stations,min,max,first_date,last_date,days,months
+Phytoplankton,Ammonium,µM | ï¿½M,µmol/L,936,0,13,923,936,13,911,3,0.0,144.3,1993-01-06,2018-12-04,310,310
+Phytoplankton,Chlorophyll a,µg/l | ï¿½g/l,µg/L,936,0,13,923,936,13,911,3,0.0,3342.5,1993-01-06,2018-12-04,310,310
+Phytoplankton,Nitrite+Nitrate,µM | ï¿½M,µmol/L,936,0,17,919,936,17,907,3,0.0,43.11,1993-01-06,2018-08-02,308,308
+Phytoplankton,Phosphate,µM | ï¿½M,µmol/L,936,0,10,926,936,10,914,3,0.0,55.53,1993-01-06,2018-12-04,312,312
+Phytoplankton,Salinity,PSU,PSU,936,0,11,925,936,11,913,3,0.0,38.0,1993-01-06,2018-12-04,311,311
+Phytoplankton,Secchi,cm,cm,936,0,84,852,936,84,852,3,0.0,220.0,1993-01-06,2018-12-04,309,309
+Phytoplankton,Seston,mg/l,mg/l,936,0,167,769,936,167,768,3,1.48,1572.0,1993-01-06,2018-12-04,274,274
+Phytoplankton,Silicate,µM | ï¿½M,µmol/L,936,0,10,926,936,10,914,3,0.09,309.0,1993-01-06,2018-12-04,311,311
+Phytoplankton,Water temperature,°C | ï¿½C,°C,936,0,12,924,936,12,912,3,6.0,31.0,1993-01-06,2018-12-04,312,312
+Phytoplankton,individualCount,cell/litre,cell/litre,75058,0,29,923,936,13,923,3,0.0,1731200000.0,1993-01-06,2018-12-04,312,312
+Zooplankton,Chlorophyll a,Ã¯Â¿Â½g/l,µg/L,567,0,71,496,567,71,132,3,0.175,253375.0,2009-04-14,2022-12-07,195,147
+Zooplankton,Salinity,PSU,PSU,567,0,4,563,567,4,135,3,0.0,39.0,2009-04-14,2022-12-07,213,165
+Zooplankton,Water temperature,Â°C,°C,567,0,11,556,567,11,134,3,8.4,31.6,2009-04-14,2022-12-07,211,163
+Zooplankton,individualCount,ind.,ind.,18768,0,828,130,567,437,130,3,0.0,48504.36,2009-04-14,2013-03-07,47,47
+Ichthyoplankton,Salinity,PSU,PSU,1357,0,32,1325,1357,32,835,7,0.0,38.6,2000-01-10,2016-12-06,324,202
+Ichthyoplankton,Water temperature,°C,°C,1357,0,108,1249,1357,108,815,7,6.8,34.2,2000-01-10,2015-09-08,311,189
+Ichthyoplankton,individualCount,ind.,ind.,2173,0,0,852,1357,505,852,7,1.0,956.0,2000-01-10,2016-10-04,294,198
+Benthos,Salinity,PSU,PSU,40,0,0,40,160,120,40,1,0.0,32.0,1998-03-15,2018-08-20,40,40
+Benthos,Water temperature,°C,°C,40,0,0,40,160,120,40,1,11.0,26.0,1998-03-15,2018-08-20,40,40
+Benthos,individualCount,ind.,ind.,2096,0,0,160,160,0,160,4,0.0,1291.0,1998-03-15,2018-08-20,40,40
+Fish,Salinity,PSU,PSU,2154,12,24,2118,2154,36,2073,8,0.0,38.6,1996-08-20,2022-12-08,299,295
+Fish,Secchi disk,m,m,2154,12,112,2030,2154,124,1988,8,0.0,1.5,1996-08-20,2022-12-08,295,292
+Fish,Water temperature,°C,°C,2154,12,26,2116,2154,38,2072,8,8.0,37.0,1996-08-20,2022-12-08,299,295
+Fish,individualCount,ind.,ind.,13554,0,0,2109,2154,45,2109,8,1.0,7647.0,1996-08-20,2022-12-08,299,295
+Pink shrimp,Salinity,PSU,PSU,1955,12,16,1927,1955,28,1927,8,0.0,38.6,1996-08-20,2018-12-20,269,267
+Pink shrimp,Secchi disk,m,m,1955,12,94,1849,1955,106,1849,8,0.0,1.5,1996-08-20,2018-12-20,266,264
+Pink shrimp,Water temperature,°C,°C,1955,12,13,1930,1955,25,1930,8,8.0,37.0,1996-08-20,2018-12-20,269,267
+Pink shrimp,individualCount,ind.,ind.,1955,0,42,1913,1955,42,1913,8,0.0,571.0,1996-08-20,2018-12-20,268,266
+Dolphins,individual Count,ind.,ind.,1034,0,0,1034,1034,0,1034,9,0.0,87.0,2005-08-04,2021-12-11,361,185
+Submerged vegetation,biomass,g/m²,g/m²,394,0,6,195,197,2,195,1,0.0,2195.4,2000-01-17,2016-05-20,195,194
+Porto Rei daily water,Salinity,PSU,PSU,6940,0,8,6932,6940,8,0,1,0.0,38.0,1998-01-01,2016-12-31,6932,228
+Porto Rei daily water,Water temperature,°C,°C,6940,0,366,6574,6940,366,0,1,2.0,34.0,1998-01-01,2016-12-31,6574,218

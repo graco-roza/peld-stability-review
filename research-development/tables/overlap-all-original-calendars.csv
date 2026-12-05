@@ -1,0 +1,10 @@
+"group","Phytoplankton","Zooplankton","Ichthyoplankton","Benthos","Submerged vegetation","Fish","Crustaceans","Dolphins","Birds"
+"Phytoplankton",312,87,198,43,203,267,259,148,44
+"Zooplankton",87,145,69,15,87,127,122,135,44
+"Ichthyoplankton",198,69,198,31,193,198,195,120,34
+"Benthos",43,15,31,43,32,43,42,25,6
+"Submerged vegetation",203,87,193,32,221,217,216,143,43
+"Fish",267,127,198,43,217,331,322,208,63
+"Crustaceans",259,122,195,42,216,322,322,200,62
+"Dolphins",148,135,120,25,143,208,200,230,73
+"Birds",44,44,34,6,43,63,62,73,78

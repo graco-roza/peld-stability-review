@@ -1,0 +1,29 @@
+group_1,group_2,shared_calendar_months,shared_calendar_days,months_with_stations_within_100m,days_with_stations_within_100m,co_located_coordinate_day_pairs,stations_without_coordinates_group_1,stations_without_coordinates_group_2
+Phytoplankton,Zooplankton,48,48,48,48,48,0,0
+Phytoplankton,Ichthyoplankton,198,111,0,0,0,0,0
+Phytoplankton,Benthos,40,2,0,0,0,0,0
+Phytoplankton,Fish,260,82,0,0,0,0,0
+Phytoplankton,Pink shrimp,261,82,0,0,0,0,0
+Phytoplankton,Dolphins,149,14,0,0,0,0,9
+Phytoplankton,Submerged vegetation,196,1,0,0,0,0,0
+Zooplankton,Ichthyoplankton,47,16,30,11,11,0,0
+Zooplankton,Benthos,8,1,0,0,0,0,0
+Zooplankton,Fish,48,6,40,4,4,0,0
+Zooplankton,Pink shrimp,48,6,40,4,4,0,0
+Zooplankton,Dolphins,45,2,0,0,0,0,9
+Zooplankton,Submerged vegetation,48,0,0,0,0,0,0
+Ichthyoplankton,Benthos,31,1,0,0,0,0,0
+Ichthyoplankton,Fish,192,104,189,104,355,0,0
+Ichthyoplankton,Pink shrimp,192,104,189,104,355,0,0
+Ichthyoplankton,Dolphins,121,18,0,0,0,0,9
+Ichthyoplankton,Submerged vegetation,192,1,0,0,0,0,0
+Benthos,Fish,40,0,0,0,0,0,0
+Benthos,Pink shrimp,40,0,0,0,0,0,0
+Benthos,Dolphins,25,1,0,0,0,0,9
+Benthos,Submerged vegetation,30,4,0,0,0,0,0
+Fish,Pink shrimp,260,262,260,262,1862,0,0
+Fish,Dolphins,164,14,0,0,0,0,9
+Fish,Submerged vegetation,190,4,0,0,0,0,0
+Pink shrimp,Dolphins,147,12,0,0,0,0,9
+Pink shrimp,Submerged vegetation,190,4,0,0,0,0,0
+Dolphins,Submerged vegetation,121,7,0,0,0,9,0

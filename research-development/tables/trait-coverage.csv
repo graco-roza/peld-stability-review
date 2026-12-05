@@ -1,0 +1,85 @@
+"group","domain","source_fields","detected_species","any_annotation","varying_or_conflicting","single_profile","median_detected_fraction"
+"Phytoplankton","feeding","modo_trofico",44,42,0,42,1
+"Phytoplankton","trophic_position","",44,0,0,0,0
+"Phytoplankton","habitat","",44,0,0,0,0
+"Phytoplankton","salinity_tolerance","",44,0,0,0,0
+"Phytoplankton","mobility","",44,0,0,0,0
+"Phytoplankton","body_size","limite_inferior_um; limite_superior_um",44,0,0,0,0
+"Phytoplankton","generation_time","",44,0,0,0,0
+"Phytoplankton","reproduction","",44,0,0,0,0
+"Phytoplankton","movement_proxy","",44,0,0,0,0
+"Phytoplankton","habitat_proxy","",44,0,0,0,0
+"Phytoplankton","lifespan_proxy","",44,0,0,0,0
+"Phytoplankton","salinity_candidate","",44,0,0,0,0
+"Zooplankton","feeding","Suspensivoro_filtrador; Predador_raptorial; Onivoro; Detritivoro; Parasita",118,99,0,99,0.833333333333333
+"Zooplankton","trophic_position","",118,0,0,0,0
+"Zooplankton","habitat","Pelagico; Associado_bentos",118,97,0,97,0.833333333333333
+"Zooplankton","salinity_tolerance","",118,0,0,0,0
+"Zooplankton","mobility","Nadador_ativo",118,99,0,99,0.833333333333333
+"Zooplankton","body_size","",118,0,0,0,0
+"Zooplankton","generation_time","",118,0,0,0,0
+"Zooplankton","reproduction","Carrega_ovos_brooding",118,99,0,99,0.833333333333333
+"Zooplankton","movement_proxy","",118,0,0,0,0
+"Zooplankton","habitat_proxy","",118,0,0,0,0
+"Zooplankton","lifespan_proxy","",118,0,0,0,0
+"Zooplankton","salinity_candidate","",118,0,0,0,0
+"Ichthyoplankton","feeding","Resource_acquisition",27,27,7,20,0
+"Ichthyoplankton","trophic_position","",27,0,0,0,0
+"Ichthyoplankton","habitat","",27,0,0,0,0
+"Ichthyoplankton","salinity_tolerance","",27,0,0,0,0
+"Ichthyoplankton","mobility","Swimming_capacity",27,27,7,20,0
+"Ichthyoplankton","body_size","",27,0,0,0,0
+"Ichthyoplankton","generation_time","",27,0,0,0,0
+"Ichthyoplankton","reproduction","",27,0,0,0,0
+"Ichthyoplankton","movement_proxy","",27,0,0,0,0
+"Ichthyoplankton","habitat_proxy","",27,0,0,0,0
+"Ichthyoplankton","lifespan_proxy","",27,0,0,0,0
+"Ichthyoplankton","salinity_candidate","",27,0,0,0,0
+"Benthos","feeding","Depositívoro; Pastejador; Predador; Suspensívoro",13,13,1,12,0.875
+"Benthos","trophic_position","",13,0,0,0,0
+"Benthos","habitat","",13,0,0,0,0
+"Benthos","salinity_tolerance","",13,0,0,0,0
+"Benthos","mobility","Limitada; Semi-móvel; Móvel",13,13,1,12,0.875
+"Benthos","body_size","0 – 2 cm; 2 – 10 cm; 10 + cm",13,9,1,8,0.625
+"Benthos","generation_time","",13,0,0,0,0
+"Benthos","reproduction","",13,0,0,0,0
+"Benthos","movement_proxy","",13,0,0,0,0
+"Benthos","habitat_proxy","",13,0,0,0,0
+"Benthos","lifespan_proxy","0 – 3 anos; 3 – 5 anos; > 5 anos",13,13,0,13,1
+"Benthos","salinity_candidate","0 – 10; 10 – 20; > 20",13,13,0,13,1
+"Fish","feeding","Feed_mode",122,111,0,111,1
+"Fish","trophic_position","",122,0,0,0,0
+"Fish","habitat","Habitat",122,120,0,120,1
+"Fish","salinity_tolerance","",122,0,0,0,0
+"Fish","mobility","",122,0,0,0,0
+"Fish","body_size","",122,0,0,0,0
+"Fish","generation_time","",122,0,0,0,0
+"Fish","reproduction","Reproductive_mode",122,110,0,110,1
+"Fish","movement_proxy","Dispersion",122,122,0,122,1
+"Fish","habitat_proxy","",122,0,0,0,0
+"Fish","lifespan_proxy","",122,0,0,0,0
+"Fish","salinity_candidate","",122,0,0,0,0
+"Crustaceans","feeding","Feeding_strategy",18,17,1,16,1
+"Crustaceans","trophic_position","",18,0,0,0,0
+"Crustaceans","habitat","Habitat",18,16,0,16,1
+"Crustaceans","salinity_tolerance","",18,0,0,0,0
+"Crustaceans","mobility","",18,0,0,0,0
+"Crustaceans","body_size","",18,0,0,0,0
+"Crustaceans","generation_time","",18,0,0,0,0
+"Crustaceans","reproduction","Reproductive_mode",18,17,0,17,1
+"Crustaceans","movement_proxy","Dispersion",18,16,0,16,1
+"Crustaceans","habitat_proxy","",18,0,0,0,0
+"Crustaceans","lifespan_proxy","",18,0,0,0,0
+"Crustaceans","salinity_candidate","",18,0,0,0,0
+"Birds","feeding","Diet-Inv; Diet-Vend; Diet-Vect; Diet-Vfish; Diet-Vunk; Diet-Scav; Diet-Fruit; Diet-Nect; Diet-Seed; Diet-PlantO",157,157,0,157,1
+"Birds","trophic_position","",157,0,0,0,0
+"Birds","habitat","",157,0,0,0,0
+"Birds","salinity_tolerance","",157,0,0,0,0
+"Birds","mobility","",157,0,0,0,0
+"Birds","body_size","",157,0,0,0,0
+"Birds","generation_time","",157,0,0,0,0
+"Birds","reproduction","",157,0,0,0,0
+"Birds","movement_proxy","",157,0,0,0,0
+"Birds","habitat_proxy","PelagicSpecialist",157,157,0,157,1
+"Birds","lifespan_proxy","",157,0,0,0,0
+"Birds","salinity_candidate","",157,0,0,0,0

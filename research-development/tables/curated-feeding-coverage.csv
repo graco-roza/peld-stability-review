@@ -1,0 +1,8 @@
+"group","detected_species","mapped_species","median_coverage_on_nonempty_months","stage_aware"
+"Phytoplankton",44,20,0.7,FALSE
+"Zooplankton",118,15,0.5,FALSE
+"Ichthyoplankton",27,27,1,TRUE
+"Benthos",13,9,0.857142857142857,FALSE
+"Fish",122,21,0.846153846153846,FALSE
+"Crustaceans",18,7,1,FALSE
+"Birds",157,68,0.879393939393939,FALSE

@@ -1,0 +1,8 @@
+"group","Phytoplankton","Zooplankton","Ichthyoplankton","Benthos","Fish","Crustaceans","Birds"
+"Phytoplankton",312,53,198,43,267,259,44
+"Zooplankton",53,53,52,8,53,52,14
+"Ichthyoplankton",198,52,198,31,198,195,34
+"Benthos",43,8,31,43,43,42,6
+"Fish",267,53,198,43,331,322,63
+"Crustaceans",259,52,195,42,322,322,62
+"Birds",44,14,34,6,63,62,78

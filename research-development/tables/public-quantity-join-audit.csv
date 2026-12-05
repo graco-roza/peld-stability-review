@@ -1,0 +1,9 @@
+dataset,candidate_join_key,occurrence_rows,quantity_rows,unique_links,finite_quantities,nonpositive_or_missing_effort_events
+Phytoplankton,event ID + matching numeric occurrence/biotic suffix (candidate),75058,75058,75058,75029,0.0
+Zooplankton,full occurrence ID,18768,18768,18768,17940,0.0
+Ichthyoplankton,event ID + matching numeric occurrence/biotic suffix (candidate),2173,2173,2164,2164,126.0
+Benthos,full occurrence ID,2096,2096,2096,2096,0.0
+Fish,full occurrence ID,13554,13554,13554,13554,0.0
+Pink shrimp,event ID + matching numeric occurrence/biotic suffix (candidate),1955,1955,1955,1913,0.0
+Dolphins,full occurrence ID,1034,1034,1034,1034,
+Submerged vegetation,full occurrence ID,394,394,394,388,0.0

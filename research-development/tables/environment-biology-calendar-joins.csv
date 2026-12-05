@@ -1,0 +1,10 @@
+"group","biological_months","precipitation","precipitation_and_prior_month","ONI","temperature","salinity","n_contiguous_month_triples"
+"Phytoplankton",312,273,248,312,312,311,310
+"Zooplankton",53,39,34,53,53,53,48
+"Ichthyoplankton",198,165,147,198,195,196,188
+"Benthos",43,33,31,43,40,40,0
+"Submerged vegetation",221,187,168,221,220,216,195
+"Fish",331,291,267,331,330,330,321
+"Crustaceans",322,282,258,322,322,322,304
+"Dolphins",230,200,182,230,0,0,198
+"Birds",78,69,67,78,0,0,44
