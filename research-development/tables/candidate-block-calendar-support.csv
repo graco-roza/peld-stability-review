@@ -1,0 +1,8 @@
+"block","groups","calendar_years","shared_months","valid_monthly_rain","valid_rain_current_and_prior","same_block_contiguous_pre_during_post","same_block_pre_during_post_plus_rain"
+"plankton","Phytoplankton; Zooplankton",5,53,39,34,48,38
+"larval_and_shore_fish","Ichthyoplankton; Fish",17,198,165,147,188,157
+"fish_and_crustaceans","Fish; Crustaceans",30,322,282,258,304,265
+"benthic_and_shore","Benthos; Fish; Crustaceans",23,42,32,30,0,0
+"fixed_focal_without_zooplankton","Phytoplankton; Ichthyoplankton; Fish; Crustaceans",17,195,162,144,184,153
+"focal_plankton_and_shore","Phytoplankton; Zooplankton; Ichthyoplankton; Fish; Crustaceans",5,52,38,33,45,35
+"all_focal","Phytoplankton; Zooplankton; Ichthyoplankton; Benthos; Fish; Crustaceans; Birds",2,2,1,1,0,0

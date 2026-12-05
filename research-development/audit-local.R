@@ -141,6 +141,27 @@ joined <- do.call(rbind, lapply(names(groups), function(g) {
     n_contiguous_month_triples = sum((idx(m) - 1L) %in% idx(m) & (idx(m) + 1L) %in% idx(m)))
 }))
 write(joined, "environment-biology-calendar-joins")
+blocks <- list(plankton = c("fitoplancton", "zooplancton"),
+  larval_and_shore_fish = c("ictioplancton", "peixes"),
+  fish_and_crustaceans = c("peixes", "crustaceos"),
+  benthic_and_shore = c("macrofauna_bentonica", "peixes", "crustaceos"),
+  fixed_focal_without_zooplankton = c("fitoplancton", "ictioplancton", "peixes", "crustaceos"),
+  focal_plankton_and_shore = c("fitoplancton", "zooplancton", "ictioplancton", "peixes", "crustaceos"),
+  all_focal = focal)
+rain <- climate$month[is.finite(climate$Precip_ANA_BR_mm)]
+block_support <- do.call(rbind, lapply(names(blocks), function(block) {
+  m <- Reduce(intersect, valid_month_sets[blocks[[block]]])
+  ix <- idx(m)
+  joint_pre_post <- (ix - 1L) %in% ix & (ix + 1L) %in% ix
+  rain_now <- m %in% rain
+  data.frame(block, groups = paste(unname(groups[blocks[[block]]]), collapse = "; "),
+    calendar_years = length(unique(substr(m, 1, 4))), shared_months = length(m),
+    valid_monthly_rain = sum(rain_now), valid_rain_current_and_prior = sum(rain_now & (ix - 1L) %in% idx(rain)),
+    same_block_contiguous_pre_during_post = sum(joint_pre_post),
+    same_block_pre_during_post_plus_rain = sum(joint_pre_post & rain_now))
+}))
+write(block_support, "candidate-block-calendar-support")
+
 
 write(do.call(rbind, lapply(names(groups), function(g)
   data.frame(group = groups[[g]], month = month_sets[[g]],
