@@ -1,0 +1,342 @@
+Shared sampling calendar for candidate potential food webs
+Shared means sampled somewhere in the regional dataset in the same calendar month.
+Annual pairs are exactly twelve months apart. Counts depend on calendars only.
+Ranked by shared-month count and then annual-pair count within each number of groups.
+Food-web completeness, feeding evidence and overlap in habitat were not used to rank panels.
+
+ groups shared annual_pairs seasons complete_years   first    last
+      2    322          288      12             23 1996-08 2025-12
+      3    259          239      12             19 1996-08 2018-12
+      4    195          180      12             13 2000-01 2016-08
+      5     68           51      12              2 2009-04 2016-08
+      6     14            2      12              0 2009-04 2010-05
+      7      2            0       2              0 2009-08 2010-03
+                                                                                           panel
+                                                                              Fish + Crustaceans
+                                                              Phytoplankton + Fish + Crustaceans
+                                            Phytoplankton + Ichthyoplankton + Fish + Crustaceans
+                              Phytoplankton + Zooplankton + Ichthyoplankton + Fish + Crustaceans
+                      Phytoplankton + Zooplankton + Ichthyoplankton + Fish + Crustaceans + Birds
+ Phytoplankton + Zooplankton + Ichthyoplankton + Benthic macrofauna + Fish + Crustaceans + Birds
+
+Compositionally distinct extensions of the four-group panel
+                                      candidate shared annual_pairs seasons complete_years   first    last
+    Add zooplankton, all dates in local extract     68           51      12              2 2009-04 2016-08
+ Add zooplankton, restrict to pre-break extract     52           39      12              2 2009-04 2013-12
+                         Add benthic macrofauna     31           26       2              0 2000-03 2016-08
+                                      Add birds     34           22      12              1 2007-01 2010-05
+
+Pre-break five-group shared months by year
+
+2009 2010 2011 2012 2013
+   9   12   12   11    8
+
+Five-group benthic comparison calendar months
+
+03 08
+15 16
+
+Evidence-to-occurrence check for two species-level diet records
+Ferreira et al., Table 1, Patos Lagoon blue crab gut contents
+https://periodicos.furg.br/atlantica/article/download/2693/1469/0
+  Erodona mactroides → Callinectes sapidus: both recorded in 26 of 31 shared months.
+  Heleobia australis → Callinectes sapidus: both recorded in 30 of 31 shared months.
+  These counts describe the availability of documented links in principle, given monthly detections.
+  The diet observations were not made in all these months. Two links cannot characterize a food web.
+
+Partial coverage by group pair
+A pair of months is usable for a group pair when both groups were sampled in both months.
+The four- and five-group rows are fixed-coverage benchmarks, not summaries of the pairwise rows.
+                                         shared annual_pairs
+Four groups, long record                    193          178
+Four groups, local short calendar            55           42
+Four groups on exact five-group dates        52           39
+Five groups including zooplankton, short     52           39
+
+Long record 2000-01 to 2016-05, excludes zooplankton
+                                 pair shared annual_pairs
+      Phytoplankton ↔ Ichthyoplankton    193          178
+   Phytoplankton ↔ Benthic macrofauna     31           27
+                 Phytoplankton ↔ Fish    197          185
+          Phytoplankton ↔ Crustaceans    196          183
+                Phytoplankton ↔ Birds     34           22
+ Ichthyoplankton ↔ Benthic macrofauna     30           25
+               Ichthyoplankton ↔ Fish    193          178
+        Ichthyoplankton ↔ Crustaceans    193          178
+              Ichthyoplankton ↔ Birds     34           22
+            Benthic macrofauna ↔ Fish     31           27
+     Benthic macrofauna ↔ Crustaceans     31           27
+           Benthic macrofauna ↔ Birds      4            1
+                   Fish ↔ Crustaceans    196          183
+                         Fish ↔ Birds     34           22
+                  Crustaceans ↔ Birds     34           22
+
+Short record 2009-04 to 2013-12, includes zooplankton
+                                 pair shared annual_pairs
+          Phytoplankton ↔ Zooplankton     53           41
+      Phytoplankton ↔ Ichthyoplankton     55           42
+   Phytoplankton ↔ Benthic macrofauna      9            7
+                 Phytoplankton ↔ Fish     57           45
+          Phytoplankton ↔ Crustaceans     56           43
+                Phytoplankton ↔ Birds     14            2
+        Zooplankton ↔ Ichthyoplankton     52           39
+     Zooplankton ↔ Benthic macrofauna      8            6
+                   Zooplankton ↔ Fish     53           41
+            Zooplankton ↔ Crustaceans     52           39
+                  Zooplankton ↔ Birds     14            2
+ Ichthyoplankton ↔ Benthic macrofauna      9            7
+               Ichthyoplankton ↔ Fish     55           42
+        Ichthyoplankton ↔ Crustaceans     55           42
+              Ichthyoplankton ↔ Birds     14            2
+            Benthic macrofauna ↔ Fish      9            7
+     Benthic macrofauna ↔ Crustaceans      9            7
+           Benthic macrofauna ↔ Birds      2            0
+                   Fish ↔ Crustaceans     56           43
+                         Fish ↔ Birds     14            2
+                  Crustaceans ↔ Birds     14            2
+
+All candidate panels
+ groups shared annual_pairs seasons complete_years   first    last
+      2    322          288      12             23 1996-08 2025-12
+      2    267          253      12             21 1996-08 2018-12
+      2    259          239      12             19 1996-08 2018-12
+      2    198          183      12             13 2000-01 2016-10
+      2    198          183      12             13 2000-01 2016-10
+      2    195          180      12             13 2000-01 2016-08
+      2    127           82      12              3 2009-04 2025-12
+      2    122           77      12              2 2009-04 2025-12
+      2     87           63      12              3 2009-04 2018-12
+      2     69           51      12              2 2009-04 2016-10
+      2     63           34      12              1 2007-01 2023-11
+      2     62           34      12              1 2007-01 2023-11
+      2     44           22      12              1 2007-01 2018-12
+      2     44           14      12              0 2009-04 2026-02
+      2     43           39       2              0 1996-08 2018-08
+      2     43           39       2              0 1996-08 2018-08
+      2     42           37       2              0 1996-08 2018-08
+      2     34           22      12              1 2007-01 2010-05
+      2     31           26       2              0 2000-03 2016-08
+      2     15           11       2              0 2009-08 2018-03
+      2      6            1       2              0 2007-03 2018-08
+      3    259          239      12             19 1996-08 2018-12
+      3    198          183      12             13 2000-01 2016-10
+      3    195          180      12             13 2000-01 2016-08
+      3    195          180      12             13 2000-01 2016-08
+      3    122           77      12              2 2009-04 2025-12
+      3     86           61      12              3 2009-04 2018-12
+      3     82           57      12              2 2009-04 2018-12
+      3     69           51      12              2 2009-04 2016-10
+      3     69           51      12              2 2009-04 2016-10
+      3     68           51      12              2 2009-04 2016-08
+      3     62           34      12              1 2007-01 2023-11
+      3     44           22      12              1 2007-01 2018-12
+      3     44           22      12              1 2007-01 2018-12
+      3     43           39       2              0 1996-08 2018-08
+      3     42           37       2              0 1996-08 2018-08
+      3     42           37       2              0 1996-08 2018-08
+      3     34           22      12              1 2007-01 2010-05
+      3     34           22      12              1 2007-01 2010-05
+      3     34           22      12              1 2007-01 2010-05
+      3     34            8      12              0 2009-04 2023-09
+      3     33            8      12              0 2009-04 2023-09
+      3     31           26       2              0 2000-03 2016-08
+      3     31           26       2              0 2000-03 2016-08
+      3     31           26       2              0 2000-03 2016-08
+      3     21            2      12              0 2009-04 2018-12
+      3     15           11       2              0 2009-08 2018-03
+      3     15           11       2              0 2009-08 2018-03
+      3     14           10       2              0 2009-08 2018-03
+      3     14            2      12              0 2009-04 2010-05
+      3     12            8       2              0 2009-08 2016-08
+      3      6            1       2              0 2007-03 2018-08
+      3      6            1       2              0 2007-03 2018-08
+      3      6            1       2              0 2007-03 2018-08
+      3      4            1       2              0 2007-03 2010-03
+      3      3            0       2              0 2009-08 2018-03
+      4    195          180      12             13 2000-01 2016-08
+      4     82           57      12              2 2009-04 2018-12
+      4     69           51      12              2 2009-04 2016-10
+      4     68           51      12              2 2009-04 2016-08
+      4     68           51      12              2 2009-04 2016-08
+      4     44           22      12              1 2007-01 2018-12
+      4     42           37       2              0 1996-08 2018-08
+      4     34           22      12              1 2007-01 2010-05
+      4     34           22      12              1 2007-01 2010-05
+      4     34           22      12              1 2007-01 2010-05
+      4     33            8      12              0 2009-04 2023-09
+      4     31           26       2              0 2000-03 2016-08
+      4     31           26       2              0 2000-03 2016-08
+      4     31           26       2              0 2000-03 2016-08
+      4     21            2      12              0 2009-04 2018-12
+      4     21            2      12              0 2009-04 2018-12
+      4     15           11       2              0 2009-08 2018-03
+      4     14           10       2              0 2009-08 2018-03
+      4     14           10       2              0 2009-08 2018-03
+      4     14            2      12              0 2009-04 2010-05
+      4     14            2      12              0 2009-04 2010-05
+      4     14            2      12              0 2009-04 2010-05
+      4     12            8       2              0 2009-08 2016-08
+      4     12            8       2              0 2009-08 2016-08
+      4     12            8       2              0 2009-08 2016-08
+      4      6            1       2              0 2007-03 2018-08
+      4      6            1       2              0 2007-03 2018-08
+      4      6            1       2              0 2007-03 2018-08
+      4      4            1       2              0 2007-03 2010-03
+      4      4            1       2              0 2007-03 2010-03
+      4      4            1       2              0 2007-03 2010-03
+      4      3            0       2              0 2009-08 2018-03
+      4      3            0       2              0 2009-08 2018-03
+      4      3            0       2              0 2009-08 2018-03
+      4      2            0       2              0 2009-08 2010-03
+      5     68           51      12              2 2009-04 2016-08
+      5     34           22      12              1 2007-01 2010-05
+      5     31           26       2              0 2000-03 2016-08
+      5     21            2      12              0 2009-04 2018-12
+      5     14           10       2              0 2009-08 2018-03
+      5     14            2      12              0 2009-04 2010-05
+      5     14            2      12              0 2009-04 2010-05
+      5     14            2      12              0 2009-04 2010-05
+      5     12            8       2              0 2009-08 2016-08
+      5     12            8       2              0 2009-08 2016-08
+      5     12            8       2              0 2009-08 2016-08
+      5      6            1       2              0 2007-03 2018-08
+      5      4            1       2              0 2007-03 2010-03
+      5      4            1       2              0 2007-03 2010-03
+      5      4            1       2              0 2007-03 2010-03
+      5      3            0       2              0 2009-08 2018-03
+      5      3            0       2              0 2009-08 2018-03
+      5      3            0       2              0 2009-08 2018-03
+      5      2            0       2              0 2009-08 2010-03
+      5      2            0       2              0 2009-08 2010-03
+      5      2            0       2              0 2009-08 2010-03
+      6     14            2      12              0 2009-04 2010-05
+      6     12            8       2              0 2009-08 2016-08
+      6      4            1       2              0 2007-03 2010-03
+      6      3            0       2              0 2009-08 2018-03
+      6      2            0       2              0 2009-08 2010-03
+      6      2            0       2              0 2009-08 2010-03
+      6      2            0       2              0 2009-08 2010-03
+      7      2            0       2              0 2009-08 2010-03
+                                                                                           panel
+                                                                              Fish + Crustaceans
+                                                                            Phytoplankton + Fish
+                                                                     Phytoplankton + Crustaceans
+                                                                          Ichthyoplankton + Fish
+                                                                 Phytoplankton + Ichthyoplankton
+                                                                   Ichthyoplankton + Crustaceans
+                                                                              Zooplankton + Fish
+                                                                       Zooplankton + Crustaceans
+                                                                     Phytoplankton + Zooplankton
+                                                                   Zooplankton + Ichthyoplankton
+                                                                                    Fish + Birds
+                                                                             Crustaceans + Birds
+                                                                           Phytoplankton + Birds
+                                                                             Zooplankton + Birds
+                                                                       Benthic macrofauna + Fish
+                                                              Phytoplankton + Benthic macrofauna
+                                                                Benthic macrofauna + Crustaceans
+                                                                         Ichthyoplankton + Birds
+                                                            Ichthyoplankton + Benthic macrofauna
+                                                                Zooplankton + Benthic macrofauna
+                                                                      Benthic macrofauna + Birds
+                                                              Phytoplankton + Fish + Crustaceans
+                                                          Phytoplankton + Ichthyoplankton + Fish
+                                                            Ichthyoplankton + Fish + Crustaceans
+                                                   Phytoplankton + Ichthyoplankton + Crustaceans
+                                                                Zooplankton + Fish + Crustaceans
+                                                              Phytoplankton + Zooplankton + Fish
+                                                       Phytoplankton + Zooplankton + Crustaceans
+                                                   Phytoplankton + Zooplankton + Ichthyoplankton
+                                                            Zooplankton + Ichthyoplankton + Fish
+                                                     Zooplankton + Ichthyoplankton + Crustaceans
+                                                                      Fish + Crustaceans + Birds
+                                                             Phytoplankton + Crustaceans + Birds
+                                                                    Phytoplankton + Fish + Birds
+                                                       Phytoplankton + Benthic macrofauna + Fish
+                                                         Benthic macrofauna + Fish + Crustaceans
+                                                Phytoplankton + Benthic macrofauna + Crustaceans
+                                                           Ichthyoplankton + Crustaceans + Birds
+                                                                  Ichthyoplankton + Fish + Birds
+                                                         Phytoplankton + Ichthyoplankton + Birds
+                                                                      Zooplankton + Fish + Birds
+                                                               Zooplankton + Crustaceans + Birds
+                                              Ichthyoplankton + Benthic macrofauna + Crustaceans
+                                                     Ichthyoplankton + Benthic macrofauna + Fish
+                                            Phytoplankton + Ichthyoplankton + Benthic macrofauna
+                                                             Phytoplankton + Zooplankton + Birds
+                                                Phytoplankton + Zooplankton + Benthic macrofauna
+                                                         Zooplankton + Benthic macrofauna + Fish
+                                                  Zooplankton + Benthic macrofauna + Crustaceans
+                                                           Zooplankton + Ichthyoplankton + Birds
+                                              Zooplankton + Ichthyoplankton + Benthic macrofauna
+                                                        Benthic macrofauna + Crustaceans + Birds
+                                                               Benthic macrofauna + Fish + Birds
+                                                      Phytoplankton + Benthic macrofauna + Birds
+                                                    Ichthyoplankton + Benthic macrofauna + Birds
+                                                        Zooplankton + Benthic macrofauna + Birds
+                                            Phytoplankton + Ichthyoplankton + Fish + Crustaceans
+                                                Phytoplankton + Zooplankton + Fish + Crustaceans
+                                            Phytoplankton + Zooplankton + Ichthyoplankton + Fish
+                                     Phytoplankton + Zooplankton + Ichthyoplankton + Crustaceans
+                                              Zooplankton + Ichthyoplankton + Fish + Crustaceans
+                                                      Phytoplankton + Fish + Crustaceans + Birds
+                                         Phytoplankton + Benthic macrofauna + Fish + Crustaceans
+                                                    Ichthyoplankton + Fish + Crustaceans + Birds
+                                           Phytoplankton + Ichthyoplankton + Crustaceans + Birds
+                                                  Phytoplankton + Ichthyoplankton + Fish + Birds
+                                                        Zooplankton + Fish + Crustaceans + Birds
+                                       Ichthyoplankton + Benthic macrofauna + Fish + Crustaceans
+                              Phytoplankton + Ichthyoplankton + Benthic macrofauna + Crustaceans
+                                     Phytoplankton + Ichthyoplankton + Benthic macrofauna + Fish
+                                               Phytoplankton + Zooplankton + Crustaceans + Birds
+                                                      Phytoplankton + Zooplankton + Fish + Birds
+                                         Phytoplankton + Zooplankton + Benthic macrofauna + Fish
+                                  Phytoplankton + Zooplankton + Benthic macrofauna + Crustaceans
+                                           Zooplankton + Benthic macrofauna + Fish + Crustaceans
+                                           Phytoplankton + Zooplankton + Ichthyoplankton + Birds
+                                             Zooplankton + Ichthyoplankton + Crustaceans + Birds
+                                                    Zooplankton + Ichthyoplankton + Fish + Birds
+                              Phytoplankton + Zooplankton + Ichthyoplankton + Benthic macrofauna
+                                Zooplankton + Ichthyoplankton + Benthic macrofauna + Crustaceans
+                                       Zooplankton + Ichthyoplankton + Benthic macrofauna + Fish
+                                                 Benthic macrofauna + Fish + Crustaceans + Birds
+                                        Phytoplankton + Benthic macrofauna + Crustaceans + Birds
+                                               Phytoplankton + Benthic macrofauna + Fish + Birds
+                                      Ichthyoplankton + Benthic macrofauna + Crustaceans + Birds
+                                             Ichthyoplankton + Benthic macrofauna + Fish + Birds
+                                    Phytoplankton + Ichthyoplankton + Benthic macrofauna + Birds
+                                        Phytoplankton + Zooplankton + Benthic macrofauna + Birds
+                                          Zooplankton + Benthic macrofauna + Crustaceans + Birds
+                                                 Zooplankton + Benthic macrofauna + Fish + Birds
+                                      Zooplankton + Ichthyoplankton + Benthic macrofauna + Birds
+                              Phytoplankton + Zooplankton + Ichthyoplankton + Fish + Crustaceans
+                                    Phytoplankton + Ichthyoplankton + Fish + Crustaceans + Birds
+                       Phytoplankton + Ichthyoplankton + Benthic macrofauna + Fish + Crustaceans
+                                        Phytoplankton + Zooplankton + Fish + Crustaceans + Birds
+                           Phytoplankton + Zooplankton + Benthic macrofauna + Fish + Crustaceans
+                             Phytoplankton + Zooplankton + Ichthyoplankton + Crustaceans + Birds
+                                    Phytoplankton + Zooplankton + Ichthyoplankton + Fish + Birds
+                                      Zooplankton + Ichthyoplankton + Fish + Crustaceans + Birds
+                Phytoplankton + Zooplankton + Ichthyoplankton + Benthic macrofauna + Crustaceans
+                       Phytoplankton + Zooplankton + Ichthyoplankton + Benthic macrofauna + Fish
+                         Zooplankton + Ichthyoplankton + Benthic macrofauna + Fish + Crustaceans
+                                 Phytoplankton + Benthic macrofauna + Fish + Crustaceans + Birds
+                               Ichthyoplankton + Benthic macrofauna + Fish + Crustaceans + Birds
+                      Phytoplankton + Ichthyoplankton + Benthic macrofauna + Crustaceans + Birds
+                             Phytoplankton + Ichthyoplankton + Benthic macrofauna + Fish + Birds
+                          Phytoplankton + Zooplankton + Benthic macrofauna + Crustaceans + Birds
+                                 Phytoplankton + Zooplankton + Benthic macrofauna + Fish + Birds
+                                   Zooplankton + Benthic macrofauna + Fish + Crustaceans + Birds
+                      Phytoplankton + Zooplankton + Ichthyoplankton + Benthic macrofauna + Birds
+                        Zooplankton + Ichthyoplankton + Benthic macrofauna + Crustaceans + Birds
+                               Zooplankton + Ichthyoplankton + Benthic macrofauna + Fish + Birds
+                      Phytoplankton + Zooplankton + Ichthyoplankton + Fish + Crustaceans + Birds
+         Phytoplankton + Zooplankton + Ichthyoplankton + Benthic macrofauna + Fish + Crustaceans
+               Phytoplankton + Ichthyoplankton + Benthic macrofauna + Fish + Crustaceans + Birds
+                   Phytoplankton + Zooplankton + Benthic macrofauna + Fish + Crustaceans + Birds
+        Phytoplankton + Zooplankton + Ichthyoplankton + Benthic macrofauna + Crustaceans + Birds
+               Phytoplankton + Zooplankton + Ichthyoplankton + Benthic macrofauna + Fish + Birds
+                 Zooplankton + Ichthyoplankton + Benthic macrofauna + Fish + Crustaceans + Birds
+ Phytoplankton + Zooplankton + Ichthyoplankton + Benthic macrofauna + Fish + Crustaceans + Birds
+
+Source: Análises R/archive/estrutura_original_2026_11_16/Ecologicals trajectories/Ecological_trajectories_feasibility_2026-11-13/01_data_audit/PREPARED_DATA.rds

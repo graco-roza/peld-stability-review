@@ -1,0 +1,143 @@
+Linear time trends in Patos Lagoon potential food webs
+
+L is the number of available literature-supported links. S counts detected taxa with at least one
+available link. L/S is undefined for empty networks. Sørensen compares the same month of
+successive years and is dated to the second year. Links use regional monthly co-detections.
+Raw slope and pointwise 95% confidence band use simple OLS. The sensitivity fits calendar-month
+fixed effects and HAC standard errors with Bartlett windows of 12 calendar months for structure
+and 24 calendar months for overlapping annual comparisons. Sparse panels are exploratory.
+The short time window is matched exactly. The benthic subweb uses only months when benthos,
+fish and crustaceans were all surveyed. Its sensitivity excludes estuary-plus-coast diet evidence.
+The four raw metrics share the same link states and some are mathematically dependent.
+P values are unadjusted and descriptive across this collection of models.
+The inventory supports link counts and linkage density for the subwebs. Whole-web connectance,
+interaction strength and observed interaction rewiring were unestimated.
+
+Number of eligible catalogue links (fixed within each network time series)
+           long   short_without      short_with         benthos benthos_estuary
+              3               3               4              12              10
+
+OLS, per calendar year
+           panel   metric   n range_low range_high      slope     lower
+            long    links 193    0.0000     3.0000 -0.0121841 -0.034045
+            long    nodes 193    0.0000     4.0000 -0.0184243 -0.044751
+            long  density 183    0.5000     0.7500 -0.0003377 -0.002843
+            long turnover 177    0.0000     1.0000  0.0145715  0.003403
+   short_without    links  52    0.0000     3.0000 -0.0612432 -0.250671
+   short_without    nodes  52    0.0000     4.0000 -0.0362065 -0.279863
+   short_without  density  46    0.5000     0.7500 -0.0135034 -0.033838
+   short_without turnover  38    0.0000     1.0000 -0.0386857 -0.155777
+      short_with    links  52    0.0000     3.0000 -0.0440965 -0.237819
+      short_with    nodes  52    0.0000     5.0000 -0.0019133 -0.256268
+      short_with  density  46    0.5000     0.7500 -0.0147374 -0.034993
+      short_with turnover  38    0.0000     1.0000 -0.0242516 -0.140402
+         benthos    links  31    2.0000     8.0000 -0.1447853 -0.235437
+         benthos    nodes  31    3.0000     8.0000 -0.1470389 -0.227832
+         benthos  density  31    0.6667     1.0000 -0.0049923 -0.010440
+         benthos turnover  27    0.0000     0.4545  0.0211483  0.011750
+ benthos_estuary    links  31    2.0000     6.0000 -0.1493970 -0.228153
+ benthos_estuary    nodes  31    3.0000     7.0000 -0.1514130 -0.230009
+ benthos_estuary  density  31    0.6667     1.0000 -0.0055651 -0.010120
+ benthos_estuary turnover  27    0.0000     0.4545  0.0195589  0.010736
+            crab     fdis  31    0.4607     0.5449 -0.0016948 -0.003025
+            crab    shift  27    0.0000     0.3333  0.0153650  0.008772
+      upper         p        r2
+  0.0096768 2.730e-01 6.288e-03
+  0.0079027 1.691e-01 9.878e-03
+  0.0021676 7.905e-01 3.907e-04
+  0.0257395 1.085e-02 3.651e-02
+  0.1281847 5.191e-01 8.363e-03
+  0.2074498 7.666e-01 1.778e-03
+  0.0068316 1.877e-01 3.911e-02
+  0.0784056 5.071e-01 1.232e-02
+  0.1496257 6.495e-01 4.163e-03
+  0.2524411 9.880e-01 4.565e-06
+  0.0055184 1.497e-01 4.659e-02
+  0.0918985 6.745e-01 4.956e-03
+ -0.0541338 2.798e-03 2.690e-01
+ -0.0662454 8.458e-04 3.233e-01
+  0.0004558 7.102e-02 1.080e-01
+  0.0305462 9.606e-05 4.621e-01
+ -0.0706414 5.540e-04 3.417e-01
+ -0.0728174 4.706e-04 3.487e-01
+ -0.0010101 1.838e-02 1.772e-01
+  0.0283821 1.149e-04 4.547e-01
+ -0.0003642 1.434e-02 1.896e-01
+  0.0219577 6.256e-05 4.796e-01
+
+Calendar-month effects and calendar HAC, per calendar year
+           panel   metric   n seasonal_slope seasonal_lower seasonal_upper
+            long    links 193     -0.0122859      -0.042427      0.0178549
+            long    nodes 193     -0.0186064      -0.052616      0.0154027
+            long  density 183     -0.0004315      -0.003928      0.0030652
+            long turnover 177      0.0153190       0.002153      0.0284854
+   short_without    links  52     -0.0597015      -0.217548      0.0981453
+   short_without    nodes  52     -0.0298507      -0.224037      0.1643351
+   short_without  density  46     -0.0129918      -0.037994      0.0120102
+   short_without turnover  38     -0.0043902      -0.064723      0.0559423
+      short_with    links  52     -0.0477612      -0.205098      0.1095756
+      short_with    nodes  52     -0.0059701      -0.194809      0.1828686
+      short_with  density  46     -0.0138827      -0.038282      0.0105162
+      short_with turnover  38      0.0058537      -0.054323      0.0660308
+         benthos    links  31     -0.1449043      -0.252001     -0.0378078
+         benthos    nodes  31     -0.1471253      -0.246466     -0.0477845
+         benthos  density  31     -0.0049996      -0.010226      0.0002271
+         benthos turnover  27      0.0211329       0.014449      0.0278167
+ benthos_estuary    links  31     -0.1493407      -0.245975     -0.0527061
+ benthos_estuary    nodes  31     -0.1513942      -0.249021     -0.0537678
+ benthos_estuary  density  31     -0.0055586      -0.009652     -0.0014651
+ benthos_estuary turnover  27      0.0195548       0.012143      0.0269668
+            crab     fdis  31     -0.0016922      -0.003332     -0.0000528
+            crab    shift  27      0.0153551       0.010646      0.0200642
+ seasonal_p
+  4.223e-01
+  2.818e-01
+  8.078e-01
+  2.286e-02
+  4.489e-01
+  7.575e-01
+  2.981e-01
+  8.821e-01
+  5.428e-01
+  9.493e-01
+  2.553e-01
+  8.428e-01
+  9.803e-03
+  5.167e-03
+  6.009e-02
+  9.494e-07
+  3.714e-03
+  3.613e-03
+  9.570e-03
+  1.353e-05
+  4.352e-02
+  5.830e-07
+
+Matched short-period sensitivity. Trends in paired differences (with minus without zooplankton)
+   metric  n changed difference_slope
+    links 52       1         0.017147
+    nodes 52       1         0.034293
+  density 46       1        -0.001234
+ turnover 38       2         0.014434
+
+Season-adjusted sensitivity to leaving out a calendar year of observations
+            metric minimum_slope maximum_slope
+benthos.1    links     -0.175902    -0.1201997
+benthos.2 turnover      0.020005     0.0230942
+crab.1        fdis     -0.002041    -0.0009967
+crab.2       shift      0.014466     0.0166397
+
+Contributions to the season-adjusted benthic link-count slope, per year
+The coefficients sum to the fitted slope for the total.
+-0.0522 macrofauna_bentonica::Uromunna peterseni -> crustaceos::Callinectes sapidus
+-0.0422 macrofauna_bentonica::Sinelobus stanfordi -> crustaceos::Callinectes sapidus
+-0.0338 macrofauna_bentonica::Erodona mactroides -> crustaceos::Callinectes sapidus
+-0.0253 macrofauna_bentonica::Monokalliapseudes schubarti -> peixes::Micropogonias furnieri
+ 0.0000 macrofauna_bentonica::Uromunna peterseni -> peixes::Syngnathus folletti
+ 0.0000 macrofauna_bentonica::Sinelobus stanfordi -> peixes::Syngnathus folletti
+ 0.0000 macrofauna_bentonica::Monokalliapseudes schubarti -> crustaceos::Callinectes sapidus
+ 0.0000 macrofauna_bentonica::Heleobia australis -> crustaceos::Callinectes sapidus
+ 0.0002 macrofauna_bentonica::Erodona mactroides -> peixes::Pogonias cromis
+ 0.0021 macrofauna_bentonica::Monokalliapseudes schubarti -> peixes::Syngnathus folletti
+ 0.0021 macrofauna_bentonica::Heleobia australis -> peixes::Syngnathus folletti
+ 0.0043 macrofauna_bentonica::Heleobia australis -> peixes::Pogonias cromis

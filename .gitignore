@@ -1,0 +1,7 @@
+/An* R/
+*.rds
+*.xlsx
+*.xls
+*.zip
+.DS_Store
+__pycache__/

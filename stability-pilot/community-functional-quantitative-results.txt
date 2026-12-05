@@ -1,0 +1,80 @@
+Feeding composition and quantitative data audit
+
+Feeding-trait profiles apply equal weight per detected, annotated taxon. A taxon with multiple
+recorded ichthyoplankton feeding stages in a month contributes equal weight to its observed stages.
+Distances are total variation between relative profiles, or Bray–Curtis on normalized data.
+Each date in a pair must meet the specified annotated fraction of detected species.
+The species comparison uses exactly those same species and dates. Trait resolution differs
+among groups and pooling taxa into traits can itself reduce dissimilarity.
+
+              group cutoff median_coverage pairs functional species_same_taxa
+      Phytoplankton    0.6          0.7000   182    0.12955            0.5366
+      Phytoplankton    0.7          0.7000    82    0.13403            0.5163
+      Phytoplankton    0.8          0.7000    29    0.13084            0.5422
+        Zooplankton    0.6          0.5000     2    0.87500            0.9167
+        Zooplankton    0.7          0.5000     0         NA                NA
+        Zooplankton    0.8          0.5000     0         NA                NA
+    Ichthyoplankton    0.6          1.0000   154    0.32432            0.5221
+    Ichthyoplankton    0.7          1.0000   154    0.32432            0.5221
+    Ichthyoplankton    0.8          1.0000   154    0.32432            0.5221
+ Benthic macrofauna    0.6          0.8571    39    0.07870            0.1787
+ Benthic macrofauna    0.7          0.8571    37    0.07395            0.1775
+ Benthic macrofauna    0.8          0.8571    28    0.06824            0.1535
+               Fish    0.6          0.8462   294    0.20555            0.2903
+               Fish    0.7          0.8462   249    0.20716            0.2967
+               Fish    0.8          0.8462   139    0.21248            0.3031
+        Crustaceans    0.6          1.0000   288    0.11132            0.4103
+        Crustaceans    0.7          1.0000   284    0.11171            0.4125
+        Crustaceans    0.8          1.0000   278    0.11119            0.4133
+              Birds    0.6          0.8794    45    0.10491            0.3413
+              Birds    0.7          0.8794    44    0.10650            0.3446
+              Birds    0.8          0.8794    34    0.11299            0.3160
+
+Function-composition trends per year at the 70% coverage threshold
+              group   n      slope     lower      upper seasonal_slope
+      Phytoplankton  82  0.0069320  0.004032  0.0098316      0.0067494
+    Ichthyoplankton 154  0.0133012  0.003428  0.0231744      0.0147586
+ Benthic macrofauna  37  0.0021571 -0.000994  0.0053082      0.0021691
+               Fish 249  0.0001617 -0.001289  0.0016124      0.0004617
+        Crustaceans 284 -0.0024786 -0.004127 -0.0008305     -0.0024126
+              Birds  44  0.0093241  0.005111  0.0135368      0.0086246
+ seasonal_lower seasonal_upper      BH_q
+       0.003861      0.0096384 0.0000893
+       0.005241      0.0242764 0.0074388
+      -0.001269      0.0056072 0.2501614
+      -0.001893      0.0028167 0.6996369
+      -0.004319     -0.0005062 0.0199796
+       0.003011      0.0142378 0.0074388
+
+Sensitivity to minimum trait coverage, season-adjusted slopes per year
+              group cutoff   n seasonal_slope seasonal_lower seasonal_upper
+      Phytoplankton    0.6 182      0.0058588       0.004118      0.0075993
+      Phytoplankton    0.7  82      0.0067494       0.003861      0.0096384
+      Phytoplankton    0.8  29      0.0074567      -0.000282      0.0151953
+    Ichthyoplankton    0.6 154      0.0147586       0.005241      0.0242764
+    Ichthyoplankton    0.7 154      0.0147586       0.005241      0.0242764
+    Ichthyoplankton    0.8 154      0.0147586       0.005241      0.0242764
+ Benthic macrofauna    0.6  39      0.0025297      -0.001153      0.0062128
+ Benthic macrofauna    0.7  37      0.0021691      -0.001269      0.0056072
+ Benthic macrofauna    0.8  28      0.0022801      -0.002861      0.0074215
+               Fish    0.6 294      0.0004507      -0.001844      0.0027458
+               Fish    0.7 249      0.0004617      -0.001893      0.0028167
+               Fish    0.8 139      0.0017097      -0.002189      0.0056080
+        Crustaceans    0.6 288     -0.0022688      -0.004239     -0.0002986
+        Crustaceans    0.7 284     -0.0024126      -0.004319     -0.0005062
+        Crustaceans    0.8 278     -0.0024026      -0.004312     -0.0004929
+              Birds    0.6  45      0.0086148       0.003038      0.0141920
+              Birds    0.7  44      0.0086246       0.003011      0.0142378
+              Birds    0.8  34      0.0099259       0.003909      0.0159426
+
+Months with underlying quantitative fields, restricted to each occurrence calendar
+              group               field months
+      Phytoplankton                   —      0
+        Zooplankton           Abundance     53
+    Ichthyoplankton           Abundance    179
+ Benthic macrofauna Contagem_individual     43
+               Fish           Abundance    331
+        Crustaceans           Abundance    322
+              Birds           Abundance     78
+Quantitative candidate fields lack a consistent event/effort denominator in the harmonized table.
+These are coverage counts, with quantitative animal and plankton trends held for protocol auditing.

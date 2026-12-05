@@ -1,0 +1,145 @@
+Patos Lagoon | Temporal availability of documented feeding links
+
+Regional month-level occurrence gates an independent, directed feeding-link inventory.
+Both endpoints sampled: 1 if both recorded, 0 otherwise. Either endpoint unsampled: NA.
+Annual comparisons use the same calendar month and the links observable on both dates.
+A comparison with zero available links on both dates has undefined Sørensen dissimilarity.
+The pilot measures temporal link availability. Realized feeding, rewiring, and whole-web connectance remain unestimated.
+Regional detections do not establish local co-occurrence, prey size, or interaction strength.
+The short period follows the 2009–2013 coverage in the local zooplankton record.
+The scope sensitivity retains estuary diet studies and excludes pooled coast records and the enclosure study.
+
+              panel          evidence months links annual_pairs informative_pairs median_available_links median_link_turnover median_linked_taxon_turnover
+          long_four        documented    193     3          178               177                      2                0.333                        0.200
+          long_four estuary_diet_only    193     3          178               177                      2                0.333                        0.200
+ short_matched_four        documented     52     3           39                38                      2                0.333                        0.200
+ short_matched_four estuary_diet_only     52     3           39                38                      2                0.333                        0.200
+ short_matched_five        documented     52     4           39                38                      2                0.333                        0.143
+ short_matched_five estuary_diet_only     52     3           39                38                      2                0.333                        0.200
+       long_partial        documented    197    27          185               182                      2                0.333                        0.143
+       long_partial estuary_diet_only    197    15          185               182                      2                0.333                        0.200
+      short_partial        documented     57    28           45                42                      2                0.333                        0.200
+      short_partial estuary_diet_only     57    15           45                42                      2                0.333                        0.200
+ median_sampled_taxon_turnover
+                         0.387
+                         0.387
+                         0.406
+                         0.406
+                         0.435
+                         0.435
+                         0.371
+                         0.371
+                         0.435
+                         0.435
+
+Matched zooplankton contrast: 38 jointly informative pairs; 2 changed Sørensen values; median paired change 0.000.
+
+Inventory, including evidence without an exact monitoring match
+macrofauna_bentonica::Uromunna peterseni -> crustaceos::Callinectes sapidus [estuary_diet, matched]
+  Table 1; Tanais stanfordi and Kalliapseudes schubartii mapped to monitoring names. https://www.scielo.br/j/isz/a/P5sbdM56sLQqS3DxRpHtKJQ/?format=pdf&lang=pt#page=3
+macrofauna_bentonica::Sinelobus stanfordi -> crustaceos::Callinectes sapidus [estuary_diet, matched]
+  Table 1; Tanais stanfordi and Kalliapseudes schubartii mapped to monitoring names. https://www.scielo.br/j/isz/a/P5sbdM56sLQqS3DxRpHtKJQ/?format=pdf&lang=pt#page=3
+macrofauna_bentonica::Monokalliapseudes schubarti -> crustaceos::Callinectes sapidus [estuary_diet, matched]
+  Table 1; Tanais stanfordi and Kalliapseudes schubartii mapped to monitoring names. https://www.scielo.br/j/isz/a/P5sbdM56sLQqS3DxRpHtKJQ/?format=pdf&lang=pt#page=3
+crustaceos::Penaeus paulensis -> crustaceos::Callinectes sapidus [estuary_diet, matched]
+  Table 1; Farfantepenaeus paulensis and Palaemonetes argentinus mapped to monitoring names. https://www.scielo.br/j/isz/a/P5sbdM56sLQqS3DxRpHtKJQ/?format=pdf&lang=pt#page=3
+crustaceos::Palaemon argentinus -> crustaceos::Callinectes sapidus [estuary_diet, matched]
+  Table 1; Farfantepenaeus paulensis and Palaemonetes argentinus mapped to monitoring names. https://www.scielo.br/j/isz/a/P5sbdM56sLQqS3DxRpHtKJQ/?format=pdf&lang=pt#page=3
+peixes::Micropogonias furnieri -> crustaceos::Callinectes sapidus [estuary_diet, matched]
+  Discussion identifies croaker from fish remains in crab gut contents. https://www.scielo.br/j/isz/a/P5sbdM56sLQqS3DxRpHtKJQ/?format=pdf&lang=pt#page=3
+crustaceos::Penaeus paulensis -> aves::Egretta caerulea [estuary_diet, matched]
+  Tables II and III, regurgitations at an estuary breeding colony. https://www.scielo.br/j/isz/a/VnFVd4C4RLPCrSpJSdtjxxH/?lang=en
+crustaceos::Callinectes sapidus -> aves::Egretta caerulea [estuary_diet, matched]
+  Tables II and III, regurgitations at an estuary breeding colony. https://www.scielo.br/j/isz/a/VnFVd4C4RLPCrSpJSdtjxxH/?lang=en
+macrofauna_bentonica::Erodona mactroides -> crustaceos::Callinectes sapidus [estuary_diet, matched]
+  Table 1, blue crab gut contents. https://periodicos.furg.br/atlantica/article/download/2693/1469/0
+macrofauna_bentonica::Heleobia australis -> crustaceos::Callinectes sapidus [estuary_diet, matched]
+  Table 1, blue crab gut contents. https://periodicos.furg.br/atlantica/article/download/2693/1469/0
+macrofauna_bentonica::Uromunna peterseni -> peixes::Syngnathus folletti [estuary_diet, matched]
+  Results and Fig. 3; historical Kalliapseudes schubartii and Tanais stanfordi mapped to monitoring names. https://www.scielo.br/j/ni/a/LRV49ZSfnVdddnKXzWjZhnG/?lang=en
+macrofauna_bentonica::Monokalliapseudes schubarti -> peixes::Syngnathus folletti [estuary_diet, matched]
+  Results and Fig. 3; historical Kalliapseudes schubartii and Tanais stanfordi mapped to monitoring names. https://www.scielo.br/j/ni/a/LRV49ZSfnVdddnKXzWjZhnG/?lang=en
+macrofauna_bentonica::Heleobia australis -> peixes::Syngnathus folletti [estuary_diet, matched]
+  Results and Fig. 3; historical Kalliapseudes schubartii and Tanais stanfordi mapped to monitoring names. https://www.scielo.br/j/ni/a/LRV49ZSfnVdddnKXzWjZhnG/?lang=en
+macrofauna_bentonica::Sinelobus stanfordi -> peixes::Syngnathus folletti [estuary_diet, matched]
+  Results and Fig. 3; historical Kalliapseudes schubartii and Tanais stanfordi mapped to monitoring names. https://www.scielo.br/j/ni/a/LRV49ZSfnVdddnKXzWjZhnG/?lang=en
+macrofauna_bentonica::Dies fluminensis -> peixes::Syngnathus folletti [estuary_diet, unmatched]
+  Results and Fig. 3; historical Kalliapseudes schubartii and Tanais stanfordi mapped to monitoring names. https://www.scielo.br/j/ni/a/LRV49ZSfnVdddnKXzWjZhnG/?lang=en
+macrofauna_bentonica::Mellita mangrovi -> peixes::Syngnathus folletti [estuary_diet, unmatched]
+  Results and Fig. 3; historical Kalliapseudes schubartii and Tanais stanfordi mapped to monitoring names. https://www.scielo.br/j/ni/a/LRV49ZSfnVdddnKXzWjZhnG/?lang=en
+macrofauna_bentonica::Monokalliapseudes schubarti -> peixes::Micropogonias furnieri [estuary_diet, matched]
+  Stomach contents; Kalliapseudes schubartii mapped to Monokalliapseudes schubarti. https://doi.org/10.1111/j.1439-0485.2005.00048.x
+fitoplancton::Ceratoneis closterium -> zooplancton::Acartia tonsa [estuary_experiment, matched]
+  Local enclosure grazing study; diatom reported as Cylindrotheca closterium. https://doi.org/10.2307/1352405
+macrofauna_bentonica::Erodona mactroides -> peixes::Pogonias cromis [estuary_and_coast_diet, matched]
+  Stomach contents from estuary and coast. Monitoring retains the historical regional name P. cromis; locally P. courbina per doi:10.1371/journal.pone.0216280. https://repositorio.unesp.br/entities/publication/fc079eb2-8dae-4ecc-b944-c23725b8676c/full
+macrofauna_bentonica::Heleobia australis -> peixes::Pogonias cromis [estuary_and_coast_diet, matched]
+  Stomach contents from estuary and coast. Monitoring retains the historical regional name P. cromis; locally P. courbina per doi:10.1371/journal.pone.0216280. https://repositorio.unesp.br/entities/publication/fc079eb2-8dae-4ecc-b944-c23725b8676c/full
+peixes::Brevoortia pectinata -> aves::Sterna hirundo [estuary_and_coast_diet, matched]
+  Named fish prey in Table 5, pooled mouth and coastal roosts; monitoring does not resolve prey size. https://laatm.furg.br/images/pdf/articles/009-BugonieVoorenIbis146438-453DietSternaHirundo.pdf
+peixes::Anchoa marinii -> aves::Sterna hirundo [estuary_and_coast_diet, matched]
+  Named fish prey in Table 5, pooled mouth and coastal roosts; monitoring does not resolve prey size. https://laatm.furg.br/images/pdf/articles/009-BugonieVoorenIbis146438-453DietSternaHirundo.pdf
+peixes::Engraulis anchoita -> aves::Sterna hirundo [estuary_and_coast_diet, matched]
+  Named fish prey in Table 5, pooled mouth and coastal roosts; monitoring does not resolve prey size. https://laatm.furg.br/images/pdf/articles/009-BugonieVoorenIbis146438-453DietSternaHirundo.pdf
+peixes::Lycengraulis grossidens -> aves::Sterna hirundo [estuary_and_coast_diet, matched]
+  Named fish prey in Table 5, pooled mouth and coastal roosts; monitoring does not resolve prey size. https://laatm.furg.br/images/pdf/articles/009-BugonieVoorenIbis146438-453DietSternaHirundo.pdf
+peixes::Urophycis brasiliensis -> aves::Sterna hirundo [estuary_and_coast_diet, unmatched]
+  Named fish prey in Table 5, pooled mouth and coastal roosts; monitoring does not resolve prey size. https://laatm.furg.br/images/pdf/articles/009-BugonieVoorenIbis146438-453DietSternaHirundo.pdf
+peixes::Porichthys porosissimus -> aves::Sterna hirundo [estuary_and_coast_diet, matched]
+  Named fish prey in Table 5, pooled mouth and coastal roosts; monitoring does not resolve prey size. https://laatm.furg.br/images/pdf/articles/009-BugonieVoorenIbis146438-453DietSternaHirundo.pdf
+peixes::Jenynsia lineata -> aves::Sterna hirundo [estuary_and_coast_diet, matched]
+  Named fish prey in Table 5, pooled mouth and coastal roosts; monitoring does not resolve prey size. https://laatm.furg.br/images/pdf/articles/009-BugonieVoorenIbis146438-453DietSternaHirundo.pdf
+peixes::Atherinella brasiliensis -> aves::Sterna hirundo [estuary_and_coast_diet, matched]
+  Named fish prey in Table 5, pooled mouth and coastal roosts; monitoring does not resolve prey size. https://laatm.furg.br/images/pdf/articles/009-BugonieVoorenIbis146438-453DietSternaHirundo.pdf
+peixes::Prionotus punctatus -> aves::Sterna hirundo [estuary_and_coast_diet, matched]
+  Named fish prey in Table 5, pooled mouth and coastal roosts; monitoring does not resolve prey size. https://laatm.furg.br/images/pdf/articles/009-BugonieVoorenIbis146438-453DietSternaHirundo.pdf
+peixes::Ctenosciaena gracilicirrhus -> aves::Sterna hirundo [estuary_and_coast_diet, matched]
+  Named fish prey in Table 5, pooled mouth and coastal roosts; monitoring does not resolve prey size. https://laatm.furg.br/images/pdf/articles/009-BugonieVoorenIbis146438-453DietSternaHirundo.pdf
+peixes::Cynoscion guatucupa -> aves::Sterna hirundo [estuary_and_coast_diet, unmatched]
+  Named fish prey in Table 5, pooled mouth and coastal roosts; monitoring does not resolve prey size. https://laatm.furg.br/images/pdf/articles/009-BugonieVoorenIbis146438-453DietSternaHirundo.pdf
+peixes::Micropogonias furnieri -> aves::Sterna hirundo [estuary_and_coast_diet, matched]
+  Named fish prey in Table 5, pooled mouth and coastal roosts; monitoring does not resolve prey size. https://laatm.furg.br/images/pdf/articles/009-BugonieVoorenIbis146438-453DietSternaHirundo.pdf
+
+Partial coverage by documented link block
+
+long_partial
+       resource_group consumer_group catalogued annual_pairs shared_months informative_pairs median_turnover
+ macrofauna_bentonica         peixes          7           27            31                25           0.500
+ macrofauna_bentonica     crustaceos          5           27            31                27           0.111
+               peixes     crustaceos          1          183           196               170           0.000
+           crustaceos     crustaceos          2          183           196               179           0.333
+               peixes           aves         10           22            34                 7           0.000
+           crustaceos           aves          2           22            34                 5           1.000
+Groups without a matched feeding link: fitoplancton, ictioplancton
+
+short_partial
+       resource_group consumer_group catalogued annual_pairs shared_months informative_pairs median_turnover
+         fitoplancton    zooplancton          1           41            53                 2           1.000
+ macrofauna_bentonica         peixes          7            7             9                 5           1.000
+ macrofauna_bentonica     crustaceos          5            7             9                 7           0.200
+               peixes     crustaceos          1           43            56                38           0.000
+           crustaceos     crustaceos          2           43            56                41           0.333
+               peixes           aves         10            2            14                 0              NA
+           crustaceos           aves          2            2            14                 0              NA
+Groups without a matched feeding link: ictioplancton
+
+Benthos as prey | independent shape, mobility and living-habit traits
+FDis uses equal prey weights and requires two detected prey species with traits.
+Centroid shifts use trait-matched available prey, conditional on consumer detection at both dates.
+Reviewed consumer-specific prey pools are required for standardized over/underdispersion.
+Taxa with a zero or missing affinity block or conflicting profiles were omitted from the trait calculations.
+
+long_partial
+crustaceos::Callinectes sapidus: traits for 5/5 prey; 31 FDis months (median 0.542); 27 annual trait pairs (median shift 0.128); 0 SES months.
+peixes::Syngnathus folletti: traits for 4/4 prey; 1 FDis months (median 0.500); 0 annual trait pairs (median shift NA); 0 SES months.
+peixes::Micropogonias furnieri: traits for 1/1 prey; 0 FDis months (median NA); 15 annual trait pairs (median shift 0.000); 0 SES months.
+peixes::Pogonias cromis: traits for 2/2 prey; 2 FDis months (median 0.408); 0 annual trait pairs (median shift NA); 0 SES months.
+
+short_partial
+crustaceos::Callinectes sapidus: traits for 5/5 prey; 9 FDis months (median 0.534); 7 annual trait pairs (median shift 0.204); 0 SES months.
+peixes::Syngnathus folletti: traits for 4/4 prey; 1 FDis months (median 0.500); 0 annual trait pairs (median shift NA); 0 SES months.
+peixes::Micropogonias furnieri: traits for 1/1 prey; 0 FDis months (median NA); 0 annual trait pairs (median shift NA); 0 SES months.
+peixes::Pogonias cromis: traits for 2/2 prey; 0 FDis months (median NA); 0 annual trait pairs (median shift NA); 0 SES months.
+
+Monthly and yearly degree metrics are in the RDS. Annual generality and vulnerability changes use
+the same observable partners on both dates and require detection of the focal taxon at both dates.
