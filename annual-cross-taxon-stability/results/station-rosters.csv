@@ -1,0 +1,30 @@
+panel,station,roster
+benthos,Ponto 1,fixed
+benthos,Ponto 2,fixed
+benthos,Ponto 3,fixed
+benthos,Ponto 4,fixed
+fish,EMA,fixed
+fish,FRANCESES,fixed
+fish,MANGUEIRA,fixed
+fish,MOLHES,fixed
+fish,PORTO_REI,fixed
+fish,PRAINHA,fixed
+fish,TOROTAMA,fixed
+larvae,EMA,fixed
+larvae,FRANCESES,fixed
+larvae,MOLHES,fixed
+larvae,PORTO_REI,fixed
+larvae,PRAINHA,fixed
+phyto,Bar station,fixed
+phyto,Museum station,fixed
+phyto,Beach station,fixed
+zoo,Channel,fixed
+zoo,Inner estuary,fixed
+zoo_coast,Cassino beach,fixed
+shrimp,EMA,fixed
+shrimp,FRANCESES,fixed
+shrimp,MANGUEIRA,fixed
+shrimp,MOLHES,fixed
+shrimp,PORTO_REI,fixed
+shrimp,PRAINHA,fixed
+shrimp,TOROTAMA,fixed

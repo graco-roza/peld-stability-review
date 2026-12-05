@@ -1,0 +1,11 @@
+group,primary_quantity,decision
+phyto,cells/L,Public quantitative bucket Utermöhl cell concentration
+zoo,ind./m³,Publisher reports sorted 200 µm fraction in ind./m³; decimals support density; no volume redivision
+larvae,,Raw count versus published ind./100 m³ scale unresolved; 126 nonpositive or missing effort events
+eggs,,Egg quantities have same unresolved scale; no egg-density estimate
+benthos,,"Paper reports counts per fixed corer, but 62 fractional source quantities and incompatible effort label prevent conversion"
+fish,ind./haul,Pooled nominal five-haul event quantity confirmed by event packaging and published protocol; date conflicts excluded
+shrimp,ind./haul,Single-population five-haul event quantity; date conflicts excluded
+crust,,"Multispecies survey completion, station identity and effort unavailable; no occurrence series judged consistently exhaustive"
+birds_early,,2007–2010; checklist effort and completion rules unavailable
+birds_late,,2018–2026; checklist effort and completion rules unavailable; 2024 month fields missing

@@ -1,0 +1,127 @@
+group_x,group_y,metric,monthly_scope,annual_years,monthly_comparisons,year_list,annual,annual_lower,annual_upper,monthly,monthly_lower,monthly_upper,annual_minus_monthly,difference_lower,difference_upper,spatial_comparison,status
+phyto,zoo,taxonomic_turnover,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,unsupported
+phyto,zoo,taxonomic_turnover,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,unsupported
+phyto,zoo,quantitative_turnover,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,unsupported
+phyto,zoo,quantitative_turnover,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,unsupported
+phyto,zoo,absolute_abundance_change,regional_fixed,2,23,2011;2012,,,,,,,,,,both regional; event and station availability may differ,unsupported
+phyto,zoo,absolute_abundance_change,station_fixed,2,24,2011;2012,,,,,,,,,,local station pairs versus regional footprints,unsupported
+phyto,larvae,taxonomic_turnover,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,unsupported
+phyto,larvae,taxonomic_turnover,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+phyto,larvae,quantitative_turnover,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,unsupported
+phyto,larvae,quantitative_turnover,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+phyto,larvae,absolute_abundance_change,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,unsupported
+phyto,larvae,absolute_abundance_change,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+phyto,benthos,taxonomic_turnover,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,unsupported
+phyto,benthos,taxonomic_turnover,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+phyto,benthos,quantitative_turnover,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,unsupported
+phyto,benthos,quantitative_turnover,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+phyto,benthos,absolute_abundance_change,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,unsupported
+phyto,benthos,absolute_abundance_change,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+phyto,fish,taxonomic_turnover,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,unsupported
+phyto,fish,taxonomic_turnover,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+phyto,fish,quantitative_turnover,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,unsupported
+phyto,fish,quantitative_turnover,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+phyto,fish,absolute_abundance_change,regional_fixed,11,109,2004;2005;2006;2007;2008;2009;2010;2011;2012;2015;2016,0.109090909090909,-0.850467289719626,0.774700539686718,-0.0628672041516078,-0.298076370268642,0.145521315705912,0.171958113242517,-0.767940695160922,0.875612083597398,both regional; event and station availability may differ,limited support
+phyto,fish,absolute_abundance_change,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+phyto,crust,taxonomic_turnover,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,matching monthly series unavailable
+phyto,crust,taxonomic_turnover,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+phyto,crust,quantitative_turnover,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,matching monthly series unavailable
+phyto,crust,quantitative_turnover,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+phyto,crust,absolute_abundance_change,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,matching monthly series unavailable
+phyto,crust,absolute_abundance_change,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+phyto,birds,taxonomic_turnover,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,matching monthly series unavailable
+phyto,birds,taxonomic_turnover,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+phyto,birds,quantitative_turnover,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,matching monthly series unavailable
+phyto,birds,quantitative_turnover,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+phyto,birds,absolute_abundance_change,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,matching monthly series unavailable
+phyto,birds,absolute_abundance_change,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+zoo,larvae,taxonomic_turnover,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,unsupported
+zoo,larvae,taxonomic_turnover,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+zoo,larvae,quantitative_turnover,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,unsupported
+zoo,larvae,quantitative_turnover,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+zoo,larvae,absolute_abundance_change,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,unsupported
+zoo,larvae,absolute_abundance_change,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+zoo,benthos,taxonomic_turnover,regional_fixed,2,3,2011;2012,,,,,,,,,,both regional; event and station availability may differ,unsupported
+zoo,benthos,taxonomic_turnover,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+zoo,benthos,quantitative_turnover,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,unsupported
+zoo,benthos,quantitative_turnover,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+zoo,benthos,absolute_abundance_change,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,unsupported
+zoo,benthos,absolute_abundance_change,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+zoo,fish,taxonomic_turnover,regional_fixed,2,16,2011;2012,,,,,,,,,,both regional; event and station availability may differ,unsupported
+zoo,fish,taxonomic_turnover,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+zoo,fish,quantitative_turnover,regional_fixed,2,16,2011;2012,,,,,,,,,,both regional; event and station availability may differ,unsupported
+zoo,fish,quantitative_turnover,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+zoo,fish,absolute_abundance_change,regional_fixed,2,15,2011;2012,,,,,,,,,,both regional; event and station availability may differ,unsupported
+zoo,fish,absolute_abundance_change,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+zoo,crust,taxonomic_turnover,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,matching monthly series unavailable
+zoo,crust,taxonomic_turnover,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+zoo,crust,quantitative_turnover,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,matching monthly series unavailable
+zoo,crust,quantitative_turnover,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+zoo,crust,absolute_abundance_change,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,matching monthly series unavailable
+zoo,crust,absolute_abundance_change,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+zoo,birds,taxonomic_turnover,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,matching monthly series unavailable
+zoo,birds,taxonomic_turnover,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+zoo,birds,quantitative_turnover,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,matching monthly series unavailable
+zoo,birds,quantitative_turnover,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+zoo,birds,absolute_abundance_change,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,matching monthly series unavailable
+zoo,birds,absolute_abundance_change,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+larvae,benthos,taxonomic_turnover,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,matching monthly series unavailable
+larvae,benthos,taxonomic_turnover,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+larvae,benthos,quantitative_turnover,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,matching monthly series unavailable
+larvae,benthos,quantitative_turnover,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+larvae,benthos,absolute_abundance_change,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,matching monthly series unavailable
+larvae,benthos,absolute_abundance_change,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+larvae,fish,taxonomic_turnover,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,unsupported
+larvae,fish,taxonomic_turnover,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,unsupported
+larvae,fish,quantitative_turnover,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,unsupported
+larvae,fish,quantitative_turnover,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,unsupported
+larvae,fish,absolute_abundance_change,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,unsupported
+larvae,fish,absolute_abundance_change,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,unsupported
+larvae,crust,taxonomic_turnover,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,matching monthly series unavailable
+larvae,crust,taxonomic_turnover,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+larvae,crust,quantitative_turnover,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,matching monthly series unavailable
+larvae,crust,quantitative_turnover,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+larvae,crust,absolute_abundance_change,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,matching monthly series unavailable
+larvae,crust,absolute_abundance_change,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+larvae,birds,taxonomic_turnover,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,matching monthly series unavailable
+larvae,birds,taxonomic_turnover,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+larvae,birds,quantitative_turnover,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,matching monthly series unavailable
+larvae,birds,quantitative_turnover,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+larvae,birds,absolute_abundance_change,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,matching monthly series unavailable
+larvae,birds,absolute_abundance_change,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+benthos,fish,taxonomic_turnover,regional_fixed,8,14,2004;2005;2006;2007;2011;2012;2015;2016,,,,,,,,,,both regional; event and station availability may differ,unsupported
+benthos,fish,taxonomic_turnover,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+benthos,fish,quantitative_turnover,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,unsupported
+benthos,fish,quantitative_turnover,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+benthos,fish,absolute_abundance_change,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,unsupported
+benthos,fish,absolute_abundance_change,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+benthos,crust,taxonomic_turnover,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,matching monthly series unavailable
+benthos,crust,taxonomic_turnover,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+benthos,crust,quantitative_turnover,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,matching monthly series unavailable
+benthos,crust,quantitative_turnover,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+benthos,crust,absolute_abundance_change,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,matching monthly series unavailable
+benthos,crust,absolute_abundance_change,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+benthos,birds,taxonomic_turnover,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,matching monthly series unavailable
+benthos,birds,taxonomic_turnover,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+benthos,birds,quantitative_turnover,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,matching monthly series unavailable
+benthos,birds,quantitative_turnover,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+benthos,birds,absolute_abundance_change,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,matching monthly series unavailable
+benthos,birds,absolute_abundance_change,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+fish,crust,taxonomic_turnover,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,matching monthly series unavailable
+fish,crust,taxonomic_turnover,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+fish,crust,quantitative_turnover,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,matching monthly series unavailable
+fish,crust,quantitative_turnover,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+fish,crust,absolute_abundance_change,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,matching monthly series unavailable
+fish,crust,absolute_abundance_change,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+fish,birds,taxonomic_turnover,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,matching monthly series unavailable
+fish,birds,taxonomic_turnover,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+fish,birds,quantitative_turnover,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,matching monthly series unavailable
+fish,birds,quantitative_turnover,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+fish,birds,absolute_abundance_change,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,matching monthly series unavailable
+fish,birds,absolute_abundance_change,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+crust,birds,taxonomic_turnover,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,matching monthly series unavailable
+crust,birds,taxonomic_turnover,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+crust,birds,quantitative_turnover,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,matching monthly series unavailable
+crust,birds,quantitative_turnover,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable
+crust,birds,absolute_abundance_change,regional_fixed,0,0,"",,,,,,,,,,both regional; event and station availability may differ,matching monthly series unavailable
+crust,birds,absolute_abundance_change,station_fixed,0,0,"",,,,,,,,,,local station pairs versus regional footprints,matching monthly series unavailable

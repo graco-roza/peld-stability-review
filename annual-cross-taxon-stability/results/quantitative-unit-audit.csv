@@ -1,0 +1,10 @@
+group,protocol,quantity_unit,sampleSizeUnit,records,events,effort_min,effort_max
+phyto,bucket_Utermohl,cells/L,liter,75029,923,1,1
+zoo,estuary_200um_bongo,individuals/m³,m3,11998,93,1,1
+zoo,estuary_200um_bongo_larvae,individuals/m³,m3,744,93,1,1
+zoo,estuary_200um_bongo_egg,individuals/m³,m3,93,93,1,1
+zoo,coastal_200um_frame,individuals/m³,m3,4772,37,1,1
+zoo,coastal_200um_frame_larvae,individuals/m³,m3,296,37,1,1
+zoo,coastal_200um_frame_egg,individuals/m³,m3,37,37,1,1
+fish,beach_seine_five_hauls,individuals/haul,m2,13212,2061,60,60
+shrimp,beach_seine_five_hauls,individuals/haul,m2,1865,1865,60,60

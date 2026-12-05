@@ -1,0 +1,2017 @@
+group_x,group_y,response,model,validation,metric,years,overlap_before_environment,status,estimate,lower,upper,events_x,events_y
+phyto,zoo,total,salinity,in sample,observed,2,3,insufficient complete years,,,,72,48
+phyto,zoo,total,salinity,in sample,predicted,2,3,insufficient complete years,,,,72,48
+phyto,zoo,total,salinity,in sample,residual,2,3,insufficient complete years,,,,72,48
+phyto,zoo,total,salinity,in sample,observed minus residual,2,3,insufficient complete years,,,,72,48
+phyto,zoo,total,salinity,out of sample,observed,2,3,insufficient complete years,,,,72,48
+phyto,zoo,total,salinity,out of sample,predicted,2,3,insufficient complete years,,,,72,48
+phyto,zoo,total,salinity,out of sample,residual,2,3,insufficient complete years,,,,72,48
+phyto,zoo,total,salinity,out of sample,observed minus residual,2,3,insufficient complete years,,,,72,48
+phyto,zoo,total,temperature,in sample,observed,2,3,insufficient complete years,,,,72,48
+phyto,zoo,total,temperature,in sample,predicted,2,3,insufficient complete years,,,,72,48
+phyto,zoo,total,temperature,in sample,residual,2,3,insufficient complete years,,,,72,48
+phyto,zoo,total,temperature,in sample,observed minus residual,2,3,insufficient complete years,,,,72,48
+phyto,zoo,total,temperature,out of sample,observed,2,3,insufficient complete years,,,,72,48
+phyto,zoo,total,temperature,out of sample,predicted,2,3,insufficient complete years,,,,72,48
+phyto,zoo,total,temperature,out of sample,residual,2,3,insufficient complete years,,,,72,48
+phyto,zoo,total,temperature,out of sample,observed minus residual,2,3,insufficient complete years,,,,72,48
+phyto,zoo,total,precipitation,in sample,observed,2,3,insufficient complete years,,,,72,48
+phyto,zoo,total,precipitation,in sample,predicted,2,3,insufficient complete years,,,,72,48
+phyto,zoo,total,precipitation,in sample,residual,2,3,insufficient complete years,,,,72,48
+phyto,zoo,total,precipitation,in sample,observed minus residual,2,3,insufficient complete years,,,,72,48
+phyto,zoo,total,precipitation,out of sample,observed,2,3,insufficient complete years,,,,72,48
+phyto,zoo,total,precipitation,out of sample,predicted,2,3,insufficient complete years,,,,72,48
+phyto,zoo,total,precipitation,out of sample,residual,2,3,insufficient complete years,,,,72,48
+phyto,zoo,total,precipitation,out of sample,observed minus residual,2,3,insufficient complete years,,,,72,48
+phyto,zoo,q0,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q0,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q0,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q0,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q0,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q0,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q0,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q0,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q0,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q0,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q0,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q0,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q0,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q0,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q0,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q0,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q0,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q0,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q0,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q0,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q0,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q0,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q0,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q0,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q1,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q1,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q1,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q1,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q1,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q1,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q1,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q1,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q1,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q1,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q1,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q1,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q1,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q1,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q1,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q1,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q1,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q1,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q1,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q1,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q1,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q1,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q1,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q1,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q2,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q2,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q2,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q2,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q2,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q2,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q2,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q2,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q2,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q2,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q2,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q2,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q2,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q2,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q2,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q2,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q2,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q2,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q2,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q2,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q2,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q2,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q2,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,zoo,q2,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,larvae,total,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,larvae,total,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,larvae,total,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,larvae,total,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,larvae,total,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,larvae,total,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,larvae,total,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,larvae,total,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,larvae,total,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,larvae,total,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,larvae,total,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,larvae,total,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,larvae,total,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,larvae,total,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,larvae,total,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,larvae,total,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,larvae,total,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,larvae,total,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,larvae,total,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,larvae,total,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,larvae,total,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,larvae,total,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,larvae,total,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,larvae,total,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q0,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q0,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q0,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q0,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q0,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q0,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q0,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q0,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q0,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q0,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q0,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q0,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q0,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q0,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q0,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q0,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q0,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q0,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q0,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q0,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q0,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q0,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q0,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q0,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q1,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q1,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q1,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q1,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q1,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q1,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q1,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q1,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q1,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q1,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q1,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q1,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q1,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q1,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q1,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q1,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q1,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q1,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q1,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q1,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q1,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q1,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q1,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q1,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q2,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q2,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q2,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q2,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q2,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q2,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q2,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q2,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q2,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q2,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q2,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q2,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q2,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q2,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q2,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q2,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q2,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q2,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q2,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q2,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q2,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q2,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q2,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,larvae,q2,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,benthos,total,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,benthos,total,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,benthos,total,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,benthos,total,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,benthos,total,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,benthos,total,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,benthos,total,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,benthos,total,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,benthos,total,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,benthos,total,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,benthos,total,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,benthos,total,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,benthos,total,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,benthos,total,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,benthos,total,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,benthos,total,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,benthos,total,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,benthos,total,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,benthos,total,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,benthos,total,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,benthos,total,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,benthos,total,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,benthos,total,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,benthos,total,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q0,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q0,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q0,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q0,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q0,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q0,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q0,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q0,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q0,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q0,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q0,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q0,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q0,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q0,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q0,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q0,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q0,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q0,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q0,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q0,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q0,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q0,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q0,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q0,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q1,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q1,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q1,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q1,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q1,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q1,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q1,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q1,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q1,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q1,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q1,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q1,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q1,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q1,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q1,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q1,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q1,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q1,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q1,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q1,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q1,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q1,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q1,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q1,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q2,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q2,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q2,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q2,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q2,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q2,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q2,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q2,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q2,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q2,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q2,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q2,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q2,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q2,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q2,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q2,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q2,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q2,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q2,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q2,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q2,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q2,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q2,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,benthos,q2,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,fish,total,salinity,in sample,observed,9,14,insufficient complete years,,,,323,744
+phyto,fish,total,salinity,in sample,predicted,9,14,insufficient complete years,,,,323,744
+phyto,fish,total,salinity,in sample,residual,9,14,insufficient complete years,,,,323,744
+phyto,fish,total,salinity,in sample,observed minus residual,9,14,insufficient complete years,,,,323,744
+phyto,fish,total,salinity,out of sample,observed,9,14,insufficient complete years,,,,323,744
+phyto,fish,total,salinity,out of sample,predicted,9,14,insufficient complete years,,,,323,744
+phyto,fish,total,salinity,out of sample,residual,9,14,insufficient complete years,,,,323,744
+phyto,fish,total,salinity,out of sample,observed minus residual,9,14,insufficient complete years,,,,323,744
+phyto,fish,total,temperature,in sample,observed,9,14,insufficient complete years,,,,323,744
+phyto,fish,total,temperature,in sample,predicted,9,14,insufficient complete years,,,,323,744
+phyto,fish,total,temperature,in sample,residual,9,14,insufficient complete years,,,,323,744
+phyto,fish,total,temperature,in sample,observed minus residual,9,14,insufficient complete years,,,,323,744
+phyto,fish,total,temperature,out of sample,observed,9,14,insufficient complete years,,,,323,744
+phyto,fish,total,temperature,out of sample,predicted,9,14,insufficient complete years,,,,323,744
+phyto,fish,total,temperature,out of sample,residual,9,14,insufficient complete years,,,,323,744
+phyto,fish,total,temperature,out of sample,observed minus residual,9,14,insufficient complete years,,,,323,744
+phyto,fish,total,precipitation,in sample,observed,9,14,insufficient complete years,,,,323,744
+phyto,fish,total,precipitation,in sample,predicted,9,14,insufficient complete years,,,,323,744
+phyto,fish,total,precipitation,in sample,residual,9,14,insufficient complete years,,,,323,744
+phyto,fish,total,precipitation,in sample,observed minus residual,9,14,insufficient complete years,,,,323,744
+phyto,fish,total,precipitation,out of sample,observed,9,14,insufficient complete years,,,,323,744
+phyto,fish,total,precipitation,out of sample,predicted,9,14,insufficient complete years,,,,323,744
+phyto,fish,total,precipitation,out of sample,residual,9,14,insufficient complete years,,,,323,744
+phyto,fish,total,precipitation,out of sample,observed minus residual,9,14,insufficient complete years,,,,323,744
+phyto,fish,q0,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,fish,q0,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,fish,q0,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,fish,q0,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,fish,q0,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,fish,q0,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,fish,q0,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,fish,q0,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,fish,q0,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,fish,q0,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,fish,q0,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,fish,q0,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,fish,q0,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,fish,q0,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,fish,q0,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,fish,q0,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,fish,q0,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,fish,q0,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,fish,q0,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,fish,q0,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,fish,q0,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,fish,q0,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,fish,q0,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,fish,q0,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,fish,q1,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,fish,q1,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,fish,q1,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,fish,q1,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,fish,q1,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,fish,q1,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,fish,q1,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,fish,q1,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,fish,q1,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,fish,q1,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,fish,q1,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,fish,q1,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,fish,q1,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,fish,q1,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,fish,q1,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,fish,q1,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,fish,q1,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,fish,q1,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,fish,q1,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,fish,q1,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,fish,q1,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,fish,q1,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,fish,q1,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,fish,q1,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,fish,q2,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,fish,q2,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,fish,q2,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,fish,q2,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,fish,q2,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,fish,q2,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,fish,q2,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,fish,q2,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,fish,q2,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,fish,q2,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,fish,q2,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,fish,q2,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,fish,q2,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,fish,q2,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,fish,q2,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,fish,q2,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,fish,q2,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,fish,q2,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,fish,q2,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,fish,q2,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,fish,q2,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,fish,q2,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,fish,q2,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,fish,q2,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,crust,total,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,crust,total,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,crust,total,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,crust,total,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,crust,total,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,crust,total,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,crust,total,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,crust,total,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,crust,total,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,crust,total,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,crust,total,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,crust,total,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,crust,total,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,crust,total,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,crust,total,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,crust,total,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,crust,total,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,crust,total,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,crust,total,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,crust,total,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,crust,total,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,crust,total,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,crust,total,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,crust,total,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,crust,q0,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,crust,q0,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,crust,q0,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,crust,q0,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,crust,q0,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,crust,q0,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,crust,q0,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,crust,q0,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,crust,q0,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,crust,q0,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,crust,q0,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,crust,q0,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,crust,q0,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,crust,q0,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,crust,q0,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,crust,q0,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,crust,q0,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,crust,q0,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,crust,q0,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,crust,q0,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,crust,q0,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,crust,q0,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,crust,q0,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,crust,q0,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,crust,q1,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,crust,q1,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,crust,q1,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,crust,q1,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,crust,q1,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,crust,q1,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,crust,q1,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,crust,q1,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,crust,q1,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,crust,q1,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,crust,q1,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,crust,q1,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,crust,q1,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,crust,q1,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,crust,q1,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,crust,q1,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,crust,q1,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,crust,q1,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,crust,q1,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,crust,q1,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,crust,q1,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,crust,q1,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,crust,q1,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,crust,q1,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,crust,q2,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,crust,q2,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,crust,q2,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,crust,q2,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,crust,q2,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,crust,q2,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,crust,q2,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,crust,q2,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,crust,q2,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,crust,q2,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,crust,q2,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,crust,q2,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,crust,q2,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,crust,q2,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,crust,q2,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,crust,q2,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,crust,q2,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,crust,q2,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,crust,q2,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,crust,q2,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,crust,q2,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,crust,q2,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,crust,q2,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,crust,q2,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,birds,total,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,birds,total,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,birds,total,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,birds,total,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,birds,total,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,birds,total,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,birds,total,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,birds,total,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,birds,total,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,birds,total,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,birds,total,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,birds,total,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,birds,total,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,birds,total,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,birds,total,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,birds,total,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,birds,total,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,birds,total,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,birds,total,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,birds,total,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,birds,total,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,birds,total,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,birds,total,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,birds,total,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,birds,q0,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,birds,q0,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,birds,q0,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,birds,q0,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,birds,q0,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,birds,q0,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,birds,q0,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,birds,q0,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,birds,q0,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,birds,q0,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,birds,q0,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,birds,q0,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,birds,q0,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,birds,q0,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,birds,q0,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,birds,q0,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,birds,q0,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,birds,q0,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,birds,q0,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,birds,q0,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,birds,q0,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,birds,q0,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,birds,q0,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,birds,q0,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,birds,q1,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,birds,q1,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,birds,q1,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,birds,q1,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,birds,q1,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,birds,q1,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,birds,q1,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,birds,q1,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,birds,q1,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,birds,q1,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,birds,q1,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,birds,q1,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,birds,q1,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,birds,q1,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,birds,q1,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,birds,q1,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,birds,q1,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,birds,q1,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,birds,q1,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,birds,q1,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,birds,q1,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,birds,q1,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,birds,q1,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,birds,q1,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,birds,q2,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,birds,q2,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,birds,q2,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,birds,q2,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,birds,q2,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,birds,q2,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,birds,q2,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,birds,q2,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,birds,q2,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,birds,q2,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,birds,q2,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,birds,q2,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,birds,q2,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,birds,q2,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,birds,q2,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,birds,q2,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,birds,q2,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,birds,q2,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,birds,q2,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,birds,q2,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+phyto,birds,q2,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+phyto,birds,q2,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+phyto,birds,q2,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+phyto,birds,q2,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,larvae,total,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,larvae,total,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,larvae,total,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,larvae,total,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,larvae,total,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,larvae,total,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,larvae,total,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,larvae,total,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,larvae,total,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,larvae,total,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,larvae,total,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,larvae,total,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,larvae,total,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,larvae,total,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,larvae,total,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,larvae,total,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,larvae,total,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,larvae,total,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,larvae,total,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,larvae,total,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,larvae,total,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,larvae,total,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,larvae,total,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,larvae,total,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q0,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q0,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q0,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q0,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q0,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q0,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q0,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q0,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q0,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q0,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q0,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q0,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q0,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q0,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q0,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q0,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q0,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q0,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q0,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q0,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q0,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q0,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q0,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q0,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q1,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q1,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q1,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q1,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q1,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q1,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q1,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q1,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q1,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q1,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q1,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q1,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q1,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q1,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q1,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q1,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q1,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q1,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q1,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q1,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q1,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q1,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q1,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q1,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q2,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q2,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q2,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q2,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q2,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q2,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q2,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q2,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q2,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q2,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q2,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q2,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q2,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q2,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q2,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q2,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q2,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q2,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q2,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q2,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q2,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q2,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q2,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,larvae,q2,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,benthos,total,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,benthos,total,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,benthos,total,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,benthos,total,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,benthos,total,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,benthos,total,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,benthos,total,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,benthos,total,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,benthos,total,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,benthos,total,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,benthos,total,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,benthos,total,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,benthos,total,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,benthos,total,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,benthos,total,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,benthos,total,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,benthos,total,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,benthos,total,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,benthos,total,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,benthos,total,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,benthos,total,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,benthos,total,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,benthos,total,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,benthos,total,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,benthos,q0,salinity,in sample,observed,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q0,salinity,in sample,predicted,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q0,salinity,in sample,residual,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q0,salinity,in sample,observed minus residual,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q0,salinity,out of sample,observed,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q0,salinity,out of sample,predicted,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q0,salinity,out of sample,residual,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q0,salinity,out of sample,observed minus residual,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q0,temperature,in sample,observed,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q0,temperature,in sample,predicted,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q0,temperature,in sample,residual,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q0,temperature,in sample,observed minus residual,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q0,temperature,out of sample,observed,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q0,temperature,out of sample,predicted,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q0,temperature,out of sample,residual,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q0,temperature,out of sample,observed minus residual,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q0,precipitation,in sample,observed,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q0,precipitation,in sample,predicted,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q0,precipitation,in sample,residual,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q0,precipitation,in sample,observed minus residual,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q0,precipitation,out of sample,observed,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q0,precipitation,out of sample,predicted,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q0,precipitation,out of sample,residual,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q0,precipitation,out of sample,observed minus residual,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q1,salinity,in sample,observed,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q1,salinity,in sample,predicted,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q1,salinity,in sample,residual,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q1,salinity,in sample,observed minus residual,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q1,salinity,out of sample,observed,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q1,salinity,out of sample,predicted,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q1,salinity,out of sample,residual,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q1,salinity,out of sample,observed minus residual,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q1,temperature,in sample,observed,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q1,temperature,in sample,predicted,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q1,temperature,in sample,residual,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q1,temperature,in sample,observed minus residual,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q1,temperature,out of sample,observed,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q1,temperature,out of sample,predicted,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q1,temperature,out of sample,residual,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q1,temperature,out of sample,observed minus residual,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q1,precipitation,in sample,observed,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q1,precipitation,in sample,predicted,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q1,precipitation,in sample,residual,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q1,precipitation,in sample,observed minus residual,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q1,precipitation,out of sample,observed,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q1,precipitation,out of sample,predicted,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q1,precipitation,out of sample,residual,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q1,precipitation,out of sample,observed minus residual,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q2,salinity,in sample,observed,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q2,salinity,in sample,predicted,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q2,salinity,in sample,residual,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q2,salinity,in sample,observed minus residual,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q2,salinity,out of sample,observed,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q2,salinity,out of sample,predicted,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q2,salinity,out of sample,residual,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q2,salinity,out of sample,observed minus residual,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q2,temperature,in sample,observed,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q2,temperature,in sample,predicted,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q2,temperature,in sample,residual,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q2,temperature,in sample,observed minus residual,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q2,temperature,out of sample,observed,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q2,temperature,out of sample,predicted,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q2,temperature,out of sample,residual,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q2,temperature,out of sample,observed minus residual,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q2,precipitation,in sample,observed,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q2,precipitation,in sample,predicted,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q2,precipitation,in sample,residual,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q2,precipitation,in sample,observed minus residual,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q2,precipitation,out of sample,observed,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q2,precipitation,out of sample,predicted,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q2,precipitation,out of sample,residual,0,3,insufficient complete years,,,,0,0
+zoo,benthos,q2,precipitation,out of sample,observed minus residual,0,3,insufficient complete years,,,,0,0
+zoo,fish,total,salinity,in sample,observed,2,3,insufficient complete years,,,,48,162
+zoo,fish,total,salinity,in sample,predicted,2,3,insufficient complete years,,,,48,162
+zoo,fish,total,salinity,in sample,residual,2,3,insufficient complete years,,,,48,162
+zoo,fish,total,salinity,in sample,observed minus residual,2,3,insufficient complete years,,,,48,162
+zoo,fish,total,salinity,out of sample,observed,2,3,insufficient complete years,,,,48,162
+zoo,fish,total,salinity,out of sample,predicted,2,3,insufficient complete years,,,,48,162
+zoo,fish,total,salinity,out of sample,residual,2,3,insufficient complete years,,,,48,162
+zoo,fish,total,salinity,out of sample,observed minus residual,2,3,insufficient complete years,,,,48,162
+zoo,fish,total,temperature,in sample,observed,2,3,insufficient complete years,,,,48,162
+zoo,fish,total,temperature,in sample,predicted,2,3,insufficient complete years,,,,48,162
+zoo,fish,total,temperature,in sample,residual,2,3,insufficient complete years,,,,48,162
+zoo,fish,total,temperature,in sample,observed minus residual,2,3,insufficient complete years,,,,48,162
+zoo,fish,total,temperature,out of sample,observed,2,3,insufficient complete years,,,,48,162
+zoo,fish,total,temperature,out of sample,predicted,2,3,insufficient complete years,,,,48,162
+zoo,fish,total,temperature,out of sample,residual,2,3,insufficient complete years,,,,48,162
+zoo,fish,total,temperature,out of sample,observed minus residual,2,3,insufficient complete years,,,,48,162
+zoo,fish,total,precipitation,in sample,observed,2,3,insufficient complete years,,,,48,162
+zoo,fish,total,precipitation,in sample,predicted,2,3,insufficient complete years,,,,48,162
+zoo,fish,total,precipitation,in sample,residual,2,3,insufficient complete years,,,,48,162
+zoo,fish,total,precipitation,in sample,observed minus residual,2,3,insufficient complete years,,,,48,162
+zoo,fish,total,precipitation,out of sample,observed,2,3,insufficient complete years,,,,48,162
+zoo,fish,total,precipitation,out of sample,predicted,2,3,insufficient complete years,,,,48,162
+zoo,fish,total,precipitation,out of sample,residual,2,3,insufficient complete years,,,,48,162
+zoo,fish,total,precipitation,out of sample,observed minus residual,2,3,insufficient complete years,,,,48,162
+zoo,fish,q0,salinity,in sample,observed,2,3,insufficient complete years,,,,48,162
+zoo,fish,q0,salinity,in sample,predicted,2,3,insufficient complete years,,,,48,162
+zoo,fish,q0,salinity,in sample,residual,2,3,insufficient complete years,,,,48,162
+zoo,fish,q0,salinity,in sample,observed minus residual,2,3,insufficient complete years,,,,48,162
+zoo,fish,q0,salinity,out of sample,observed,2,3,insufficient complete years,,,,48,162
+zoo,fish,q0,salinity,out of sample,predicted,2,3,insufficient complete years,,,,48,162
+zoo,fish,q0,salinity,out of sample,residual,2,3,insufficient complete years,,,,48,162
+zoo,fish,q0,salinity,out of sample,observed minus residual,2,3,insufficient complete years,,,,48,162
+zoo,fish,q0,temperature,in sample,observed,2,3,insufficient complete years,,,,48,162
+zoo,fish,q0,temperature,in sample,predicted,2,3,insufficient complete years,,,,48,162
+zoo,fish,q0,temperature,in sample,residual,2,3,insufficient complete years,,,,48,162
+zoo,fish,q0,temperature,in sample,observed minus residual,2,3,insufficient complete years,,,,48,162
+zoo,fish,q0,temperature,out of sample,observed,2,3,insufficient complete years,,,,48,162
+zoo,fish,q0,temperature,out of sample,predicted,2,3,insufficient complete years,,,,48,162
+zoo,fish,q0,temperature,out of sample,residual,2,3,insufficient complete years,,,,48,162
+zoo,fish,q0,temperature,out of sample,observed minus residual,2,3,insufficient complete years,,,,48,162
+zoo,fish,q0,precipitation,in sample,observed,2,3,insufficient complete years,,,,48,162
+zoo,fish,q0,precipitation,in sample,predicted,2,3,insufficient complete years,,,,48,162
+zoo,fish,q0,precipitation,in sample,residual,2,3,insufficient complete years,,,,48,162
+zoo,fish,q0,precipitation,in sample,observed minus residual,2,3,insufficient complete years,,,,48,162
+zoo,fish,q0,precipitation,out of sample,observed,2,3,insufficient complete years,,,,48,162
+zoo,fish,q0,precipitation,out of sample,predicted,2,3,insufficient complete years,,,,48,162
+zoo,fish,q0,precipitation,out of sample,residual,2,3,insufficient complete years,,,,48,162
+zoo,fish,q0,precipitation,out of sample,observed minus residual,2,3,insufficient complete years,,,,48,162
+zoo,fish,q1,salinity,in sample,observed,2,3,insufficient complete years,,,,48,162
+zoo,fish,q1,salinity,in sample,predicted,2,3,insufficient complete years,,,,48,162
+zoo,fish,q1,salinity,in sample,residual,2,3,insufficient complete years,,,,48,162
+zoo,fish,q1,salinity,in sample,observed minus residual,2,3,insufficient complete years,,,,48,162
+zoo,fish,q1,salinity,out of sample,observed,2,3,insufficient complete years,,,,48,162
+zoo,fish,q1,salinity,out of sample,predicted,2,3,insufficient complete years,,,,48,162
+zoo,fish,q1,salinity,out of sample,residual,2,3,insufficient complete years,,,,48,162
+zoo,fish,q1,salinity,out of sample,observed minus residual,2,3,insufficient complete years,,,,48,162
+zoo,fish,q1,temperature,in sample,observed,2,3,insufficient complete years,,,,48,162
+zoo,fish,q1,temperature,in sample,predicted,2,3,insufficient complete years,,,,48,162
+zoo,fish,q1,temperature,in sample,residual,2,3,insufficient complete years,,,,48,162
+zoo,fish,q1,temperature,in sample,observed minus residual,2,3,insufficient complete years,,,,48,162
+zoo,fish,q1,temperature,out of sample,observed,2,3,insufficient complete years,,,,48,162
+zoo,fish,q1,temperature,out of sample,predicted,2,3,insufficient complete years,,,,48,162
+zoo,fish,q1,temperature,out of sample,residual,2,3,insufficient complete years,,,,48,162
+zoo,fish,q1,temperature,out of sample,observed minus residual,2,3,insufficient complete years,,,,48,162
+zoo,fish,q1,precipitation,in sample,observed,2,3,insufficient complete years,,,,48,162
+zoo,fish,q1,precipitation,in sample,predicted,2,3,insufficient complete years,,,,48,162
+zoo,fish,q1,precipitation,in sample,residual,2,3,insufficient complete years,,,,48,162
+zoo,fish,q1,precipitation,in sample,observed minus residual,2,3,insufficient complete years,,,,48,162
+zoo,fish,q1,precipitation,out of sample,observed,2,3,insufficient complete years,,,,48,162
+zoo,fish,q1,precipitation,out of sample,predicted,2,3,insufficient complete years,,,,48,162
+zoo,fish,q1,precipitation,out of sample,residual,2,3,insufficient complete years,,,,48,162
+zoo,fish,q1,precipitation,out of sample,observed minus residual,2,3,insufficient complete years,,,,48,162
+zoo,fish,q2,salinity,in sample,observed,2,3,insufficient complete years,,,,48,162
+zoo,fish,q2,salinity,in sample,predicted,2,3,insufficient complete years,,,,48,162
+zoo,fish,q2,salinity,in sample,residual,2,3,insufficient complete years,,,,48,162
+zoo,fish,q2,salinity,in sample,observed minus residual,2,3,insufficient complete years,,,,48,162
+zoo,fish,q2,salinity,out of sample,observed,2,3,insufficient complete years,,,,48,162
+zoo,fish,q2,salinity,out of sample,predicted,2,3,insufficient complete years,,,,48,162
+zoo,fish,q2,salinity,out of sample,residual,2,3,insufficient complete years,,,,48,162
+zoo,fish,q2,salinity,out of sample,observed minus residual,2,3,insufficient complete years,,,,48,162
+zoo,fish,q2,temperature,in sample,observed,2,3,insufficient complete years,,,,48,162
+zoo,fish,q2,temperature,in sample,predicted,2,3,insufficient complete years,,,,48,162
+zoo,fish,q2,temperature,in sample,residual,2,3,insufficient complete years,,,,48,162
+zoo,fish,q2,temperature,in sample,observed minus residual,2,3,insufficient complete years,,,,48,162
+zoo,fish,q2,temperature,out of sample,observed,2,3,insufficient complete years,,,,48,162
+zoo,fish,q2,temperature,out of sample,predicted,2,3,insufficient complete years,,,,48,162
+zoo,fish,q2,temperature,out of sample,residual,2,3,insufficient complete years,,,,48,162
+zoo,fish,q2,temperature,out of sample,observed minus residual,2,3,insufficient complete years,,,,48,162
+zoo,fish,q2,precipitation,in sample,observed,2,3,insufficient complete years,,,,48,162
+zoo,fish,q2,precipitation,in sample,predicted,2,3,insufficient complete years,,,,48,162
+zoo,fish,q2,precipitation,in sample,residual,2,3,insufficient complete years,,,,48,162
+zoo,fish,q2,precipitation,in sample,observed minus residual,2,3,insufficient complete years,,,,48,162
+zoo,fish,q2,precipitation,out of sample,observed,2,3,insufficient complete years,,,,48,162
+zoo,fish,q2,precipitation,out of sample,predicted,2,3,insufficient complete years,,,,48,162
+zoo,fish,q2,precipitation,out of sample,residual,2,3,insufficient complete years,,,,48,162
+zoo,fish,q2,precipitation,out of sample,observed minus residual,2,3,insufficient complete years,,,,48,162
+zoo,crust,total,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,crust,total,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,crust,total,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,crust,total,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,crust,total,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,crust,total,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,crust,total,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,crust,total,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,crust,total,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,crust,total,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,crust,total,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,crust,total,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,crust,total,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,crust,total,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,crust,total,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,crust,total,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,crust,total,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,crust,total,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,crust,total,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,crust,total,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,crust,total,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,crust,total,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,crust,total,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,crust,total,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,crust,q0,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,crust,q0,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,crust,q0,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,crust,q0,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,crust,q0,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,crust,q0,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,crust,q0,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,crust,q0,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,crust,q0,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,crust,q0,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,crust,q0,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,crust,q0,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,crust,q0,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,crust,q0,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,crust,q0,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,crust,q0,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,crust,q0,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,crust,q0,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,crust,q0,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,crust,q0,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,crust,q0,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,crust,q0,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,crust,q0,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,crust,q0,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,crust,q1,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,crust,q1,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,crust,q1,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,crust,q1,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,crust,q1,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,crust,q1,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,crust,q1,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,crust,q1,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,crust,q1,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,crust,q1,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,crust,q1,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,crust,q1,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,crust,q1,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,crust,q1,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,crust,q1,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,crust,q1,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,crust,q1,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,crust,q1,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,crust,q1,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,crust,q1,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,crust,q1,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,crust,q1,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,crust,q1,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,crust,q1,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,crust,q2,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,crust,q2,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,crust,q2,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,crust,q2,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,crust,q2,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,crust,q2,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,crust,q2,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,crust,q2,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,crust,q2,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,crust,q2,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,crust,q2,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,crust,q2,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,crust,q2,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,crust,q2,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,crust,q2,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,crust,q2,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,crust,q2,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,crust,q2,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,crust,q2,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,crust,q2,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,crust,q2,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,crust,q2,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,crust,q2,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,crust,q2,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,birds,total,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,birds,total,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,birds,total,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,birds,total,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,birds,total,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,birds,total,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,birds,total,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,birds,total,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,birds,total,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,birds,total,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,birds,total,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,birds,total,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,birds,total,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,birds,total,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,birds,total,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,birds,total,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,birds,total,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,birds,total,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,birds,total,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,birds,total,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,birds,total,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,birds,total,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,birds,total,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,birds,total,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,birds,q0,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,birds,q0,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,birds,q0,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,birds,q0,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,birds,q0,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,birds,q0,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,birds,q0,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,birds,q0,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,birds,q0,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,birds,q0,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,birds,q0,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,birds,q0,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,birds,q0,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,birds,q0,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,birds,q0,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,birds,q0,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,birds,q0,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,birds,q0,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,birds,q0,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,birds,q0,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,birds,q0,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,birds,q0,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,birds,q0,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,birds,q0,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,birds,q1,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,birds,q1,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,birds,q1,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,birds,q1,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,birds,q1,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,birds,q1,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,birds,q1,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,birds,q1,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,birds,q1,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,birds,q1,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,birds,q1,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,birds,q1,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,birds,q1,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,birds,q1,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,birds,q1,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,birds,q1,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,birds,q1,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,birds,q1,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,birds,q1,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,birds,q1,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,birds,q1,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,birds,q1,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,birds,q1,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,birds,q1,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,birds,q2,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,birds,q2,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,birds,q2,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,birds,q2,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,birds,q2,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,birds,q2,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,birds,q2,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,birds,q2,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,birds,q2,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,birds,q2,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,birds,q2,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,birds,q2,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,birds,q2,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,birds,q2,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,birds,q2,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,birds,q2,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,birds,q2,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,birds,q2,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,birds,q2,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,birds,q2,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+zoo,birds,q2,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+zoo,birds,q2,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+zoo,birds,q2,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+zoo,birds,q2,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,benthos,total,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,benthos,total,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,benthos,total,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,benthos,total,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,benthos,total,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,benthos,total,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,benthos,total,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,benthos,total,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,benthos,total,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,benthos,total,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,benthos,total,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,benthos,total,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,benthos,total,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,benthos,total,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,benthos,total,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,benthos,total,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,benthos,total,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,benthos,total,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,benthos,total,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,benthos,total,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,benthos,total,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,benthos,total,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,benthos,total,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,benthos,total,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q0,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q0,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q0,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q0,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q0,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q0,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q0,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q0,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q0,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q0,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q0,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q0,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q0,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q0,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q0,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q0,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q0,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q0,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q0,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q0,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q0,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q0,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q0,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q0,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q1,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q1,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q1,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q1,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q1,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q1,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q1,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q1,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q1,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q1,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q1,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q1,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q1,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q1,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q1,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q1,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q1,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q1,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q1,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q1,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q1,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q1,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q1,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q1,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q2,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q2,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q2,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q2,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q2,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q2,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q2,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q2,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q2,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q2,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q2,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q2,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q2,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q2,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q2,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q2,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q2,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q2,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q2,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q2,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q2,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q2,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q2,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,benthos,q2,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,fish,total,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,fish,total,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,fish,total,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,fish,total,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,fish,total,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,fish,total,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,fish,total,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,fish,total,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,fish,total,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,fish,total,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,fish,total,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,fish,total,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,fish,total,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,fish,total,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,fish,total,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,fish,total,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,fish,total,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,fish,total,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,fish,total,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,fish,total,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,fish,total,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,fish,total,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,fish,total,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,fish,total,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,fish,q0,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,fish,q0,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,fish,q0,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,fish,q0,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,fish,q0,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,fish,q0,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,fish,q0,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,fish,q0,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,fish,q0,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,fish,q0,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,fish,q0,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,fish,q0,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,fish,q0,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,fish,q0,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,fish,q0,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,fish,q0,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,fish,q0,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,fish,q0,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,fish,q0,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,fish,q0,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,fish,q0,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,fish,q0,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,fish,q0,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,fish,q0,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,fish,q1,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,fish,q1,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,fish,q1,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,fish,q1,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,fish,q1,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,fish,q1,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,fish,q1,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,fish,q1,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,fish,q1,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,fish,q1,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,fish,q1,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,fish,q1,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,fish,q1,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,fish,q1,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,fish,q1,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,fish,q1,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,fish,q1,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,fish,q1,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,fish,q1,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,fish,q1,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,fish,q1,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,fish,q1,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,fish,q1,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,fish,q1,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,fish,q2,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,fish,q2,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,fish,q2,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,fish,q2,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,fish,q2,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,fish,q2,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,fish,q2,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,fish,q2,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,fish,q2,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,fish,q2,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,fish,q2,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,fish,q2,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,fish,q2,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,fish,q2,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,fish,q2,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,fish,q2,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,fish,q2,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,fish,q2,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,fish,q2,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,fish,q2,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,fish,q2,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,fish,q2,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,fish,q2,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,fish,q2,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,crust,total,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,crust,total,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,crust,total,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,crust,total,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,crust,total,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,crust,total,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,crust,total,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,crust,total,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,crust,total,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,crust,total,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,crust,total,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,crust,total,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,crust,total,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,crust,total,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,crust,total,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,crust,total,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,crust,total,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,crust,total,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,crust,total,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,crust,total,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,crust,total,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,crust,total,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,crust,total,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,crust,total,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,crust,q0,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,crust,q0,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,crust,q0,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,crust,q0,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,crust,q0,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,crust,q0,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,crust,q0,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,crust,q0,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,crust,q0,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,crust,q0,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,crust,q0,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,crust,q0,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,crust,q0,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,crust,q0,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,crust,q0,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,crust,q0,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,crust,q0,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,crust,q0,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,crust,q0,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,crust,q0,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,crust,q0,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,crust,q0,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,crust,q0,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,crust,q0,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,crust,q1,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,crust,q1,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,crust,q1,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,crust,q1,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,crust,q1,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,crust,q1,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,crust,q1,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,crust,q1,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,crust,q1,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,crust,q1,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,crust,q1,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,crust,q1,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,crust,q1,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,crust,q1,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,crust,q1,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,crust,q1,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,crust,q1,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,crust,q1,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,crust,q1,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,crust,q1,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,crust,q1,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,crust,q1,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,crust,q1,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,crust,q1,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,crust,q2,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,crust,q2,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,crust,q2,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,crust,q2,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,crust,q2,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,crust,q2,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,crust,q2,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,crust,q2,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,crust,q2,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,crust,q2,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,crust,q2,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,crust,q2,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,crust,q2,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,crust,q2,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,crust,q2,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,crust,q2,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,crust,q2,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,crust,q2,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,crust,q2,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,crust,q2,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,crust,q2,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,crust,q2,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,crust,q2,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,crust,q2,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,birds,total,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,birds,total,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,birds,total,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,birds,total,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,birds,total,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,birds,total,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,birds,total,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,birds,total,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,birds,total,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,birds,total,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,birds,total,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,birds,total,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,birds,total,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,birds,total,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,birds,total,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,birds,total,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,birds,total,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,birds,total,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,birds,total,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,birds,total,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,birds,total,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,birds,total,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,birds,total,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,birds,total,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,birds,q0,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,birds,q0,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,birds,q0,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,birds,q0,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,birds,q0,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,birds,q0,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,birds,q0,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,birds,q0,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,birds,q0,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,birds,q0,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,birds,q0,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,birds,q0,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,birds,q0,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,birds,q0,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,birds,q0,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,birds,q0,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,birds,q0,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,birds,q0,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,birds,q0,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,birds,q0,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,birds,q0,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,birds,q0,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,birds,q0,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,birds,q0,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,birds,q1,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,birds,q1,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,birds,q1,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,birds,q1,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,birds,q1,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,birds,q1,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,birds,q1,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,birds,q1,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,birds,q1,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,birds,q1,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,birds,q1,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,birds,q1,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,birds,q1,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,birds,q1,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,birds,q1,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,birds,q1,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,birds,q1,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,birds,q1,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,birds,q1,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,birds,q1,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,birds,q1,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,birds,q1,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,birds,q1,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,birds,q1,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,birds,q2,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,birds,q2,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,birds,q2,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,birds,q2,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,birds,q2,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,birds,q2,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,birds,q2,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,birds,q2,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,birds,q2,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,birds,q2,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,birds,q2,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,birds,q2,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,birds,q2,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,birds,q2,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,birds,q2,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,birds,q2,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,birds,q2,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,birds,q2,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,birds,q2,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,birds,q2,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+larvae,birds,q2,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+larvae,birds,q2,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+larvae,birds,q2,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+larvae,birds,q2,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,fish,total,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,fish,total,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,fish,total,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,fish,total,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,fish,total,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,fish,total,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,fish,total,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,fish,total,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,fish,total,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,fish,total,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,fish,total,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,fish,total,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,fish,total,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,fish,total,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,fish,total,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,fish,total,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,fish,total,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,fish,total,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,fish,total,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,fish,total,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,fish,total,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,fish,total,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,fish,total,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,fish,total,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,fish,q0,salinity,in sample,observed,0,12,insufficient complete years,,,,0,0
+benthos,fish,q0,salinity,in sample,predicted,0,12,insufficient complete years,,,,0,0
+benthos,fish,q0,salinity,in sample,residual,0,12,insufficient complete years,,,,0,0
+benthos,fish,q0,salinity,in sample,observed minus residual,0,12,insufficient complete years,,,,0,0
+benthos,fish,q0,salinity,out of sample,observed,0,12,insufficient complete years,,,,0,0
+benthos,fish,q0,salinity,out of sample,predicted,0,12,insufficient complete years,,,,0,0
+benthos,fish,q0,salinity,out of sample,residual,0,12,insufficient complete years,,,,0,0
+benthos,fish,q0,salinity,out of sample,observed minus residual,0,12,insufficient complete years,,,,0,0
+benthos,fish,q0,temperature,in sample,observed,0,12,insufficient complete years,,,,0,0
+benthos,fish,q0,temperature,in sample,predicted,0,12,insufficient complete years,,,,0,0
+benthos,fish,q0,temperature,in sample,residual,0,12,insufficient complete years,,,,0,0
+benthos,fish,q0,temperature,in sample,observed minus residual,0,12,insufficient complete years,,,,0,0
+benthos,fish,q0,temperature,out of sample,observed,0,12,insufficient complete years,,,,0,0
+benthos,fish,q0,temperature,out of sample,predicted,0,12,insufficient complete years,,,,0,0
+benthos,fish,q0,temperature,out of sample,residual,0,12,insufficient complete years,,,,0,0
+benthos,fish,q0,temperature,out of sample,observed minus residual,0,12,insufficient complete years,,,,0,0
+benthos,fish,q0,precipitation,in sample,observed,0,12,insufficient complete years,,,,0,0
+benthos,fish,q0,precipitation,in sample,predicted,0,12,insufficient complete years,,,,0,0
+benthos,fish,q0,precipitation,in sample,residual,0,12,insufficient complete years,,,,0,0
+benthos,fish,q0,precipitation,in sample,observed minus residual,0,12,insufficient complete years,,,,0,0
+benthos,fish,q0,precipitation,out of sample,observed,0,12,insufficient complete years,,,,0,0
+benthos,fish,q0,precipitation,out of sample,predicted,0,12,insufficient complete years,,,,0,0
+benthos,fish,q0,precipitation,out of sample,residual,0,12,insufficient complete years,,,,0,0
+benthos,fish,q0,precipitation,out of sample,observed minus residual,0,12,insufficient complete years,,,,0,0
+benthos,fish,q1,salinity,in sample,observed,0,12,insufficient complete years,,,,0,0
+benthos,fish,q1,salinity,in sample,predicted,0,12,insufficient complete years,,,,0,0
+benthos,fish,q1,salinity,in sample,residual,0,12,insufficient complete years,,,,0,0
+benthos,fish,q1,salinity,in sample,observed minus residual,0,12,insufficient complete years,,,,0,0
+benthos,fish,q1,salinity,out of sample,observed,0,12,insufficient complete years,,,,0,0
+benthos,fish,q1,salinity,out of sample,predicted,0,12,insufficient complete years,,,,0,0
+benthos,fish,q1,salinity,out of sample,residual,0,12,insufficient complete years,,,,0,0
+benthos,fish,q1,salinity,out of sample,observed minus residual,0,12,insufficient complete years,,,,0,0
+benthos,fish,q1,temperature,in sample,observed,0,12,insufficient complete years,,,,0,0
+benthos,fish,q1,temperature,in sample,predicted,0,12,insufficient complete years,,,,0,0
+benthos,fish,q1,temperature,in sample,residual,0,12,insufficient complete years,,,,0,0
+benthos,fish,q1,temperature,in sample,observed minus residual,0,12,insufficient complete years,,,,0,0
+benthos,fish,q1,temperature,out of sample,observed,0,12,insufficient complete years,,,,0,0
+benthos,fish,q1,temperature,out of sample,predicted,0,12,insufficient complete years,,,,0,0
+benthos,fish,q1,temperature,out of sample,residual,0,12,insufficient complete years,,,,0,0
+benthos,fish,q1,temperature,out of sample,observed minus residual,0,12,insufficient complete years,,,,0,0
+benthos,fish,q1,precipitation,in sample,observed,0,12,insufficient complete years,,,,0,0
+benthos,fish,q1,precipitation,in sample,predicted,0,12,insufficient complete years,,,,0,0
+benthos,fish,q1,precipitation,in sample,residual,0,12,insufficient complete years,,,,0,0
+benthos,fish,q1,precipitation,in sample,observed minus residual,0,12,insufficient complete years,,,,0,0
+benthos,fish,q1,precipitation,out of sample,observed,0,12,insufficient complete years,,,,0,0
+benthos,fish,q1,precipitation,out of sample,predicted,0,12,insufficient complete years,,,,0,0
+benthos,fish,q1,precipitation,out of sample,residual,0,12,insufficient complete years,,,,0,0
+benthos,fish,q1,precipitation,out of sample,observed minus residual,0,12,insufficient complete years,,,,0,0
+benthos,fish,q2,salinity,in sample,observed,0,12,insufficient complete years,,,,0,0
+benthos,fish,q2,salinity,in sample,predicted,0,12,insufficient complete years,,,,0,0
+benthos,fish,q2,salinity,in sample,residual,0,12,insufficient complete years,,,,0,0
+benthos,fish,q2,salinity,in sample,observed minus residual,0,12,insufficient complete years,,,,0,0
+benthos,fish,q2,salinity,out of sample,observed,0,12,insufficient complete years,,,,0,0
+benthos,fish,q2,salinity,out of sample,predicted,0,12,insufficient complete years,,,,0,0
+benthos,fish,q2,salinity,out of sample,residual,0,12,insufficient complete years,,,,0,0
+benthos,fish,q2,salinity,out of sample,observed minus residual,0,12,insufficient complete years,,,,0,0
+benthos,fish,q2,temperature,in sample,observed,0,12,insufficient complete years,,,,0,0
+benthos,fish,q2,temperature,in sample,predicted,0,12,insufficient complete years,,,,0,0
+benthos,fish,q2,temperature,in sample,residual,0,12,insufficient complete years,,,,0,0
+benthos,fish,q2,temperature,in sample,observed minus residual,0,12,insufficient complete years,,,,0,0
+benthos,fish,q2,temperature,out of sample,observed,0,12,insufficient complete years,,,,0,0
+benthos,fish,q2,temperature,out of sample,predicted,0,12,insufficient complete years,,,,0,0
+benthos,fish,q2,temperature,out of sample,residual,0,12,insufficient complete years,,,,0,0
+benthos,fish,q2,temperature,out of sample,observed minus residual,0,12,insufficient complete years,,,,0,0
+benthos,fish,q2,precipitation,in sample,observed,0,12,insufficient complete years,,,,0,0
+benthos,fish,q2,precipitation,in sample,predicted,0,12,insufficient complete years,,,,0,0
+benthos,fish,q2,precipitation,in sample,residual,0,12,insufficient complete years,,,,0,0
+benthos,fish,q2,precipitation,in sample,observed minus residual,0,12,insufficient complete years,,,,0,0
+benthos,fish,q2,precipitation,out of sample,observed,0,12,insufficient complete years,,,,0,0
+benthos,fish,q2,precipitation,out of sample,predicted,0,12,insufficient complete years,,,,0,0
+benthos,fish,q2,precipitation,out of sample,residual,0,12,insufficient complete years,,,,0,0
+benthos,fish,q2,precipitation,out of sample,observed minus residual,0,12,insufficient complete years,,,,0,0
+benthos,crust,total,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,crust,total,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,crust,total,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,crust,total,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,crust,total,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,crust,total,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,crust,total,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,crust,total,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,crust,total,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,crust,total,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,crust,total,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,crust,total,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,crust,total,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,crust,total,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,crust,total,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,crust,total,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,crust,total,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,crust,total,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,crust,total,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,crust,total,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,crust,total,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,crust,total,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,crust,total,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,crust,total,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,crust,q0,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,crust,q0,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,crust,q0,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,crust,q0,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,crust,q0,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,crust,q0,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,crust,q0,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,crust,q0,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,crust,q0,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,crust,q0,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,crust,q0,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,crust,q0,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,crust,q0,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,crust,q0,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,crust,q0,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,crust,q0,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,crust,q0,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,crust,q0,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,crust,q0,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,crust,q0,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,crust,q0,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,crust,q0,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,crust,q0,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,crust,q0,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,crust,q1,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,crust,q1,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,crust,q1,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,crust,q1,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,crust,q1,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,crust,q1,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,crust,q1,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,crust,q1,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,crust,q1,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,crust,q1,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,crust,q1,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,crust,q1,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,crust,q1,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,crust,q1,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,crust,q1,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,crust,q1,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,crust,q1,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,crust,q1,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,crust,q1,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,crust,q1,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,crust,q1,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,crust,q1,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,crust,q1,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,crust,q1,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,crust,q2,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,crust,q2,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,crust,q2,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,crust,q2,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,crust,q2,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,crust,q2,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,crust,q2,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,crust,q2,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,crust,q2,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,crust,q2,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,crust,q2,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,crust,q2,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,crust,q2,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,crust,q2,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,crust,q2,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,crust,q2,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,crust,q2,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,crust,q2,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,crust,q2,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,crust,q2,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,crust,q2,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,crust,q2,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,crust,q2,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,crust,q2,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,birds,total,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,birds,total,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,birds,total,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,birds,total,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,birds,total,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,birds,total,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,birds,total,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,birds,total,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,birds,total,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,birds,total,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,birds,total,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,birds,total,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,birds,total,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,birds,total,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,birds,total,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,birds,total,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,birds,total,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,birds,total,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,birds,total,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,birds,total,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,birds,total,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,birds,total,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,birds,total,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,birds,total,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,birds,q0,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,birds,q0,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,birds,q0,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,birds,q0,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,birds,q0,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,birds,q0,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,birds,q0,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,birds,q0,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,birds,q0,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,birds,q0,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,birds,q0,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,birds,q0,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,birds,q0,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,birds,q0,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,birds,q0,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,birds,q0,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,birds,q0,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,birds,q0,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,birds,q0,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,birds,q0,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,birds,q0,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,birds,q0,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,birds,q0,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,birds,q0,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,birds,q1,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,birds,q1,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,birds,q1,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,birds,q1,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,birds,q1,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,birds,q1,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,birds,q1,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,birds,q1,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,birds,q1,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,birds,q1,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,birds,q1,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,birds,q1,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,birds,q1,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,birds,q1,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,birds,q1,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,birds,q1,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,birds,q1,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,birds,q1,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,birds,q1,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,birds,q1,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,birds,q1,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,birds,q1,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,birds,q1,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,birds,q1,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,birds,q2,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,birds,q2,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,birds,q2,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,birds,q2,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,birds,q2,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,birds,q2,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,birds,q2,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,birds,q2,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,birds,q2,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,birds,q2,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,birds,q2,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,birds,q2,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,birds,q2,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,birds,q2,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,birds,q2,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,birds,q2,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,birds,q2,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,birds,q2,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,birds,q2,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,birds,q2,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+benthos,birds,q2,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+benthos,birds,q2,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+benthos,birds,q2,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+benthos,birds,q2,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+fish,crust,total,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+fish,crust,total,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+fish,crust,total,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+fish,crust,total,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+fish,crust,total,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+fish,crust,total,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+fish,crust,total,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+fish,crust,total,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+fish,crust,total,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+fish,crust,total,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+fish,crust,total,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+fish,crust,total,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+fish,crust,total,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+fish,crust,total,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+fish,crust,total,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+fish,crust,total,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+fish,crust,total,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+fish,crust,total,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+fish,crust,total,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+fish,crust,total,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+fish,crust,total,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+fish,crust,total,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+fish,crust,total,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+fish,crust,total,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+fish,crust,q0,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+fish,crust,q0,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+fish,crust,q0,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+fish,crust,q0,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+fish,crust,q0,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+fish,crust,q0,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+fish,crust,q0,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+fish,crust,q0,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+fish,crust,q0,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+fish,crust,q0,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+fish,crust,q0,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+fish,crust,q0,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+fish,crust,q0,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+fish,crust,q0,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+fish,crust,q0,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+fish,crust,q0,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+fish,crust,q0,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+fish,crust,q0,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+fish,crust,q0,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+fish,crust,q0,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+fish,crust,q0,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+fish,crust,q0,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+fish,crust,q0,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+fish,crust,q0,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+fish,crust,q1,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+fish,crust,q1,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+fish,crust,q1,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+fish,crust,q1,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+fish,crust,q1,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+fish,crust,q1,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+fish,crust,q1,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+fish,crust,q1,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+fish,crust,q1,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+fish,crust,q1,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+fish,crust,q1,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+fish,crust,q1,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+fish,crust,q1,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+fish,crust,q1,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+fish,crust,q1,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+fish,crust,q1,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+fish,crust,q1,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+fish,crust,q1,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+fish,crust,q1,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+fish,crust,q1,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+fish,crust,q1,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+fish,crust,q1,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+fish,crust,q1,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+fish,crust,q1,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+fish,crust,q2,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+fish,crust,q2,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+fish,crust,q2,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+fish,crust,q2,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+fish,crust,q2,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+fish,crust,q2,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+fish,crust,q2,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+fish,crust,q2,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+fish,crust,q2,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+fish,crust,q2,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+fish,crust,q2,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+fish,crust,q2,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+fish,crust,q2,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+fish,crust,q2,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+fish,crust,q2,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+fish,crust,q2,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+fish,crust,q2,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+fish,crust,q2,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+fish,crust,q2,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+fish,crust,q2,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+fish,crust,q2,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+fish,crust,q2,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+fish,crust,q2,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+fish,crust,q2,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+fish,birds,total,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+fish,birds,total,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+fish,birds,total,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+fish,birds,total,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+fish,birds,total,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+fish,birds,total,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+fish,birds,total,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+fish,birds,total,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+fish,birds,total,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+fish,birds,total,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+fish,birds,total,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+fish,birds,total,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+fish,birds,total,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+fish,birds,total,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+fish,birds,total,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+fish,birds,total,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+fish,birds,total,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+fish,birds,total,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+fish,birds,total,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+fish,birds,total,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+fish,birds,total,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+fish,birds,total,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+fish,birds,total,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+fish,birds,total,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+fish,birds,q0,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+fish,birds,q0,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+fish,birds,q0,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+fish,birds,q0,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+fish,birds,q0,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+fish,birds,q0,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+fish,birds,q0,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+fish,birds,q0,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+fish,birds,q0,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+fish,birds,q0,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+fish,birds,q0,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+fish,birds,q0,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+fish,birds,q0,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+fish,birds,q0,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+fish,birds,q0,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+fish,birds,q0,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+fish,birds,q0,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+fish,birds,q0,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+fish,birds,q0,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+fish,birds,q0,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+fish,birds,q0,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+fish,birds,q0,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+fish,birds,q0,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+fish,birds,q0,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+fish,birds,q1,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+fish,birds,q1,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+fish,birds,q1,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+fish,birds,q1,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+fish,birds,q1,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+fish,birds,q1,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+fish,birds,q1,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+fish,birds,q1,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+fish,birds,q1,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+fish,birds,q1,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+fish,birds,q1,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+fish,birds,q1,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+fish,birds,q1,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+fish,birds,q1,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+fish,birds,q1,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+fish,birds,q1,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+fish,birds,q1,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+fish,birds,q1,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+fish,birds,q1,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+fish,birds,q1,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+fish,birds,q1,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+fish,birds,q1,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+fish,birds,q1,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+fish,birds,q1,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+fish,birds,q2,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+fish,birds,q2,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+fish,birds,q2,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+fish,birds,q2,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+fish,birds,q2,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+fish,birds,q2,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+fish,birds,q2,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+fish,birds,q2,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+fish,birds,q2,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+fish,birds,q2,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+fish,birds,q2,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+fish,birds,q2,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+fish,birds,q2,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+fish,birds,q2,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+fish,birds,q2,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+fish,birds,q2,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+fish,birds,q2,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+fish,birds,q2,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+fish,birds,q2,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+fish,birds,q2,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+fish,birds,q2,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+fish,birds,q2,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+fish,birds,q2,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+fish,birds,q2,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+crust,birds,total,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+crust,birds,total,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+crust,birds,total,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+crust,birds,total,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+crust,birds,total,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+crust,birds,total,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+crust,birds,total,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+crust,birds,total,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+crust,birds,total,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+crust,birds,total,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+crust,birds,total,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+crust,birds,total,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+crust,birds,total,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+crust,birds,total,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+crust,birds,total,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+crust,birds,total,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+crust,birds,total,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+crust,birds,total,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+crust,birds,total,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+crust,birds,total,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+crust,birds,total,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+crust,birds,total,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+crust,birds,total,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+crust,birds,total,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+crust,birds,q0,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+crust,birds,q0,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+crust,birds,q0,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+crust,birds,q0,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+crust,birds,q0,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+crust,birds,q0,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+crust,birds,q0,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+crust,birds,q0,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+crust,birds,q0,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+crust,birds,q0,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+crust,birds,q0,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+crust,birds,q0,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+crust,birds,q0,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+crust,birds,q0,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+crust,birds,q0,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+crust,birds,q0,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+crust,birds,q0,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+crust,birds,q0,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+crust,birds,q0,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+crust,birds,q0,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+crust,birds,q0,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+crust,birds,q0,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+crust,birds,q0,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+crust,birds,q0,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+crust,birds,q1,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+crust,birds,q1,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+crust,birds,q1,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+crust,birds,q1,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+crust,birds,q1,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+crust,birds,q1,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+crust,birds,q1,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+crust,birds,q1,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+crust,birds,q1,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+crust,birds,q1,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+crust,birds,q1,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+crust,birds,q1,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+crust,birds,q1,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+crust,birds,q1,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+crust,birds,q1,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+crust,birds,q1,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+crust,birds,q1,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+crust,birds,q1,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+crust,birds,q1,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+crust,birds,q1,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+crust,birds,q1,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+crust,birds,q1,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+crust,birds,q1,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+crust,birds,q1,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+crust,birds,q2,salinity,in sample,observed,0,0,insufficient complete years,,,,0,0
+crust,birds,q2,salinity,in sample,predicted,0,0,insufficient complete years,,,,0,0
+crust,birds,q2,salinity,in sample,residual,0,0,insufficient complete years,,,,0,0
+crust,birds,q2,salinity,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+crust,birds,q2,salinity,out of sample,observed,0,0,insufficient complete years,,,,0,0
+crust,birds,q2,salinity,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+crust,birds,q2,salinity,out of sample,residual,0,0,insufficient complete years,,,,0,0
+crust,birds,q2,salinity,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+crust,birds,q2,temperature,in sample,observed,0,0,insufficient complete years,,,,0,0
+crust,birds,q2,temperature,in sample,predicted,0,0,insufficient complete years,,,,0,0
+crust,birds,q2,temperature,in sample,residual,0,0,insufficient complete years,,,,0,0
+crust,birds,q2,temperature,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+crust,birds,q2,temperature,out of sample,observed,0,0,insufficient complete years,,,,0,0
+crust,birds,q2,temperature,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+crust,birds,q2,temperature,out of sample,residual,0,0,insufficient complete years,,,,0,0
+crust,birds,q2,temperature,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+crust,birds,q2,precipitation,in sample,observed,0,0,insufficient complete years,,,,0,0
+crust,birds,q2,precipitation,in sample,predicted,0,0,insufficient complete years,,,,0,0
+crust,birds,q2,precipitation,in sample,residual,0,0,insufficient complete years,,,,0,0
+crust,birds,q2,precipitation,in sample,observed minus residual,0,0,insufficient complete years,,,,0,0
+crust,birds,q2,precipitation,out of sample,observed,0,0,insufficient complete years,,,,0,0
+crust,birds,q2,precipitation,out of sample,predicted,0,0,insufficient complete years,,,,0,0
+crust,birds,q2,precipitation,out of sample,residual,0,0,insufficient complete years,,,,0,0
+crust,birds,q2,precipitation,out of sample,observed minus residual,0,0,insufficient complete years,,,,0,0

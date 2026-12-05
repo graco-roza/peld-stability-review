@@ -1,0 +1,15 @@
+series,panel,site,years,longest_block,status,start,end,observed,null_mean,lower,upper,SES
+zoo/abundance/primary_9/combined/region,zoo,region,3,3,no complete contiguous block of ten years,,,,,,,
+zoo/abundance/primary_9/combined/Channel,zoo,Channel,3,3,no complete contiguous block of ten years,,,,,,,
+zoo/abundance/primary_9/combined/Inner estuary,zoo,Inner estuary,3,3,no complete contiguous block of ten years,,,,,,,
+zoo_coast/abundance/primary_9/combined/region,zoo_coast,region,3,3,no complete contiguous block of ten years,,,,,,,
+zoo_coast/abundance/primary_9/combined/Cassino beach,zoo_coast,Cassino beach,3,3,no complete contiguous block of ten years,,,,,,,
+fish/abundance/primary_9/combined/region,fish,region,10,10,estimated,2003,2012,0.264316860831787,0.149459564037352,0.0354167068659846,0.27964879030133,1.72937379076356
+fish/abundance/primary_9/combined/FRANCESES,fish,FRANCESES,14,14,estimated,2003,2016,0.226356808519424,0.189576036324853,0.0882141280515906,0.306359196399287,0.636707595751721
+fish/abundance/primary_9/combined/MARAMBAIA,fish,MARAMBAIA,10,10,estimated,2003,2012,0.361409213612682,0.177567426067192,0.0695903753671748,0.358972800631841,2.43878754248023
+fish/abundance/primary_9/combined/MOLHES,fish,MOLHES,14,14,estimated,2003,2016,0.373047636888953,0.199572929652969,0.0988855964212657,0.323538675509946,2.89086375317364
+fish/abundance/primary_9/combined/PORTO_REI,fish,PORTO_REI,14,14,estimated,2003,2016,0.219367847609441,0.159157498503513,0.0738355522554752,0.271479694086148,1.16113391613496
+fish/abundance/primary_9/combined/PRAINHA,fish,PRAINHA,14,14,estimated,2003,2016,0.493146252213768,0.220995138923448,0.109625901416669,0.366226181737929,4.07072508378781
+fish/abundance/primary_9/combined/TOROTAMA,fish,TOROTAMA,14,14,estimated,2003,2016,0.302606327371714,0.158798212792408,0.0717519717934696,0.280598811650957,2.68792508141455
+fish/abundance/primary_9/combined/MANGUEIRA,fish,MANGUEIRA,10,10,estimated,2003,2012,0.178718819046652,0.223949525881315,0.112155352399962,0.379355633063106,-0.63428708359022
+fish/abundance/primary_9/combined/EMA,fish,EMA,14,14,estimated,2003,2016,0.382458055343667,0.176917367333408,0.0791420496702905,0.30135392812367,3.55497886987871

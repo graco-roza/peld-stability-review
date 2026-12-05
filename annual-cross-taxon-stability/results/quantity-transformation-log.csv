@@ -1,0 +1,11 @@
+group,transformation,order
+phyto,Retain verified quantitative archive cells/L; independently sum all measured identification bins for aggregate concentration,1
+zoo,Retain published 200 µm bongo densities as individuals/m³,2
+zoo_coast,Retain published 200 µm coastal-frame densities as individuals/m³,3
+larvae,Retain identified larval incidence only; never divide an unresolved abundance field by volume,4
+eggs,Preserve egg-stage provenance; aggregate density blocked by unresolved quantity scale,5
+benthos,Retain fixed corer incidence by March and August; density blocked by unresolved sampled area and pooling,6
+fish,Divide documented pooled five-haul count by five; reject event-date conflicts,7
+shrimp,Divide documented pooled five-haul count by five; separate single-population series,8
+birds,Keep both monitoring periods separate; visits and census effort unverified,9
+crust,Retain feasibility audit; completed multispecies surveys unverified,10

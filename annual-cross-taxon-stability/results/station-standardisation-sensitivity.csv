@@ -1,0 +1,28 @@
+panel,scenario,years,stations,events,largest_ratio_to_observed_station_year,species_exceeding_observed_max,metric,estimate,lower,upper,status
+phyto,75pct_fixed_roster,0,3,0,,,community stability decomposition,,,,insufficient eligible years
+zoo,75pct_fixed_roster,3,2,72,,,community stability decomposition,,,,insufficient eligible years
+zoo_coast,75pct_fixed_roster,3,1,35,,,community stability decomposition,,,,insufficient eligible years
+fish,75pct_fixed_roster,16,7,1296,0.475626997787066,0,community_stability,2.37671690107626,1.99078083344703,3.72326478335816,estimated; interval conditional on station effects
+fish,75pct_fixed_roster,16,7,1296,0.475626997787066,0,community_cv,0.420748470104776,0.268581493173172,0.502315474935697,estimated; interval conditional on station effects
+fish,75pct_fixed_roster,16,7,1296,0.475626997787066,0,population_stability,1.36555329531805,1.31335950813763,1.84504508614192,estimated; interval conditional on station effects
+fish,75pct_fixed_roster,16,7,1296,0.475626997787066,0,synchrony,0.330112827335371,0.210623711714531,0.470078182809113,estimated; interval conditional on station effects
+fish,75pct_fixed_roster,16,7,1296,0.475626997787066,0,asynchrony,0.669887172664629,0.529921817190887,0.789376288285469,estimated; interval conditional on station effects
+fish,75pct_fixed_roster,16,7,1296,0.475626997787066,0,pop_variance,645.900399447604,325.649437677811,823.838753602664,estimated; interval conditional on station effects
+fish,75pct_fixed_roster,16,7,1296,0.475626997787066,0,pairwise_covariance,471.723870039597,102.510810630061,747.320833522293,estimated; interval conditional on station effects
+fish,75pct_fixed_roster,16,7,1296,0.475626997787066,0,aggregate_variance,1589.3481395268,552.865184407617,2304.00388974197,estimated; interval conditional on station effects
+fish,75pct_fixed_roster,16,7,1296,0.475626997787066,0,covariance_fraction,0.593606722539776,0.366130505778471,0.665368621747766,estimated; interval conditional on station effects
+fish,75pct_fixed_roster,16,7,1296,0.475626997787066,0,mean_total,94.7516918782557,78.2834450727218,113.534314050433,estimated; interval conditional on station effects
+fish,75pct_fixed_roster,16,7,1296,0.475626997787066,0,species,111,111,111,estimated; interval conditional on station effects
+fish,75pct_fixed_roster,16,7,1296,0.475626997787066,0,years,16,16,16,estimated; interval conditional on station effects
+fish,75pct_expanded_fish_roster,16,8,1423,25486449.327403,1,community_stability,0.250297492331784,0.250262413515145,3.58911868713523,estimated; high extrapolation under expanded station effects
+fish,75pct_expanded_fish_roster,16,8,1423,25486449.327403,1,community_cv,3.99524578006735,0.278619949996683,3.99580578623131,estimated; high extrapolation under expanded station effects
+fish,75pct_expanded_fish_roster,16,8,1423,25486449.327403,1,population_stability,0.250233648021477,0.250207621699011,1.84548372241838,estimated; high extrapolation under expanded station effects
+fish,75pct_expanded_fish_roster,16,8,1423,25486449.327403,1,synchrony,0.999489917639925,0.224120016190579,0.999628248440677,estimated; high extrapolation under expanded station effects
+fish,75pct_expanded_fish_roster,16,8,1423,25486449.327403,1,asynchrony,0.000510082360074993,0.000371751559323469,0.775879983809421,estimated; high extrapolation under expanded station effects
+fish,75pct_expanded_fish_roster,16,8,1423,25486449.327403,1,pop_variance,101493609791.662,291.794139966318,189454737957.661,estimated; high extrapolation under expanded station effects
+fish,75pct_expanded_fish_roster,16,8,1423,25486449.327403,1,pairwise_covariance,-4491190.53033447,-10898999.9901619,539.682625425974,estimated; high extrapolation under expanded station effects
+fish,75pct_expanded_fish_roster,16,8,1423,25486449.327403,1,aggregate_variance,101484627410.601,539.224035846401,189438862172.559,estimated; high extrapolation under expanded station effects
+fish,75pct_expanded_fish_roster,16,8,1423,25486449.327403,1,covariance_fraction,-8.85097702958177e-05,-0.000117466243547937,0.63795991176099,estimated; high extrapolation under expanded station effects
+fish,75pct_expanded_fish_roster,16,8,1423,25486449.327403,1,mean_total,79736.4009969577,75.5701604610622,159393.349476721,estimated; high extrapolation under expanded station effects
+fish,75pct_expanded_fish_roster,16,8,1423,25486449.327403,1,species,112,112,112,estimated; high extrapolation under expanded station effects
+fish,75pct_expanded_fish_roster,16,8,1423,25486449.327403,1,years,16,16,16,estimated; high extrapolation under expanded station effects

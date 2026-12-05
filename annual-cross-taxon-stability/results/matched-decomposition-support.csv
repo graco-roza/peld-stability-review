@@ -1,0 +1,5 @@
+comparison,shared_years,first,last,eligible
+zoo + zoo_coast,3,2010,2012,FALSE
+zoo + fish,3,2010,2012,FALSE
+zoo_coast + fish,3,2010,2012,FALSE
+longest common three-quantitative-community block,3,,,FALSE

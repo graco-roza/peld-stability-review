@@ -1,0 +1,32 @@
+panel,rule,years,status,stations,first,last,events,metric,estimate
+zoo,six,4,unsupported,2,2009,2012,90,community stability decomposition,
+zoo,ten,3,unsupported,2,2010,2012,72,community stability decomposition,
+zoo,complete_12,3,unsupported,2,2010,2012,72,community stability decomposition,
+zoo_coast,six,3,unsupported,1,2010,2012,35,community stability decomposition,
+zoo_coast,ten,3,unsupported,1,2010,2012,35,community stability decomposition,
+zoo_coast,complete_12,2,unsupported,1,2011,2012,24,community stability decomposition,
+fish,six,16,stronger support,7,2000,2022,1296,community_stability,2.56025423839963
+fish,six,16,stronger support,7,2000,2022,1296,community_cv,0.390586210151177
+fish,six,16,stronger support,7,2000,2022,1296,population_stability,1.38910161550712
+fish,six,16,stronger support,7,2000,2022,1296,synchrony,0.294375624122398
+fish,six,16,stronger support,7,2000,2022,1296,asynchrony,0.705624375877602
+fish,six,16,stronger support,7,2000,2022,1296,pop_variance,635.272859439957
+fish,six,16,stronger support,7,2000,2022,1296,pairwise_covariance,400.036608873063
+fish,six,16,stronger support,7,2000,2022,1296,aggregate_variance,1435.34607718608
+fish,six,16,stronger support,7,2000,2022,1296,covariance_fraction,0.55740788264432
+fish,six,16,stronger support,7,2000,2022,1296,mean_total,96.997693452381
+fish,six,16,stronger support,7,2000,2022,1296,species,111
+fish,six,16,stronger support,7,2000,2022,1296,years,16
+fish,ten,14,limited support,7,2000,2016,1159,community_stability,2.43171458182101
+fish,ten,14,limited support,7,2000,2016,1159,community_cv,0.411232472542539
+fish,ten,14,limited support,7,2000,2016,1159,population_stability,1.42738217899375
+fish,ten,14,limited support,7,2000,2016,1159,synchrony,0.344552450004643
+fish,ten,14,limited support,7,2000,2016,1159,asynchrony,0.655447549995357
+fish,ten,14,limited support,7,2000,2016,1159,pop_variance,682.03455302634
+fish,ten,14,limited support,7,2000,2016,1159,pairwise_covariance,478.1237062215
+fish,ten,14,limited support,7,2000,2016,1159,aggregate_variance,1638.28196546934
+fish,ten,14,limited support,7,2000,2016,1159,covariance_fraction,0.583689152782104
+fish,ten,14,limited support,7,2000,2016,1159,mean_total,98.4253401360544
+fish,ten,14,limited support,7,2000,2016,1159,species,107
+fish,ten,14,limited support,7,2000,2016,1159,years,14
+fish,complete_12,7,unsupported,7,2003,2014,588,community stability decomposition,

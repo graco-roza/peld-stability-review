@@ -1,0 +1,15 @@
+group_x,group_y,site_pair,layer,years,consecutive_intervals,year_list,events_x,events_y,status
+phyto,zoo,Museum station/Inner estuary,incidence,0,0,"",0,0,unsupported
+phyto,zoo,Museum station/Inner estuary,abundance,0,0,"",0,0,unsupported
+larvae,fish,EMA/EMA,incidence,0,0,"",0,0,unsupported
+larvae,fish,EMA/EMA,abundance,0,0,"",0,0,unsupported
+larvae,fish,FRANCESES/FRANCESES,incidence,1,0,2012,9,11,unsupported
+larvae,fish,FRANCESES/FRANCESES,abundance,0,0,"",0,0,unsupported
+larvae,fish,MANGUEIRA/MANGUEIRA,incidence,0,0,"",0,0,unsupported
+larvae,fish,MANGUEIRA/MANGUEIRA,abundance,0,0,"",0,0,unsupported
+larvae,fish,MOLHES/MOLHES,incidence,0,0,"",0,0,unsupported
+larvae,fish,MOLHES/MOLHES,abundance,0,0,"",0,0,unsupported
+larvae,fish,PORTO_REI/PORTO_REI,incidence,1,0,2007,9,12,unsupported
+larvae,fish,PORTO_REI/PORTO_REI,abundance,0,0,"",0,0,unsupported
+larvae,fish,PRAINHA/PRAINHA,incidence,1,0,2000,9,11,unsupported
+larvae,fish,PRAINHA/PRAINHA,abundance,0,0,"",0,0,unsupported

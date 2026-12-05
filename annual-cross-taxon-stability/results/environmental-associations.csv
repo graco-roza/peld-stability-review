@@ -1,0 +1,73 @@
+panel,response,model,predictor,years,events,stations,estimate,lower,upper,status
+benthos,total,salinity,salinity,0,0,,,,,insufficient complete years
+benthos,total,temperature,temperature,0,0,,,,,insufficient complete years
+benthos,total,precipitation,precipitation,0,0,,,,,insufficient complete years
+benthos,q0,salinity,salinity,0,0,,,,,insufficient complete years
+benthos,q0,temperature,temperature,0,0,,,,,insufficient complete years
+benthos,q0,precipitation,precipitation,12,96,4,0.711270461062787,0.545055645309441,0.839586543897792,estimated
+benthos,q1,salinity,salinity,0,0,,,,,insufficient complete years
+benthos,q1,temperature,temperature,0,0,,,,,insufficient complete years
+benthos,q1,precipitation,precipitation,12,96,4,0.695509601480329,0.262855872451726,0.873028507516402,estimated
+benthos,q2,salinity,salinity,0,0,,,,,insufficient complete years
+benthos,q2,temperature,temperature,0,0,,,,,insufficient complete years
+benthos,q2,precipitation,precipitation,12,96,4,0.658342350799705,0.0320779871954004,0.865775719810869,estimated
+fish,total,salinity,salinity,14,1159,7,0.12812393309396,-0.21943398996133,0.577095258912713,estimated
+fish,total,temperature,temperature,14,1159,7,0.115969315207041,-0.0821019925430746,0.877809409044417,estimated
+fish,total,precipitation,precipitation,9,744,7,,,,insufficient complete years
+fish,q0,salinity,salinity,14,1159,7,-0.520375258349744,-0.733381091286403,0.084099763046181,estimated
+fish,q0,temperature,temperature,14,1159,7,0.29910526823797,-0.617336010233433,0.7484954204946,estimated
+fish,q0,precipitation,precipitation,9,744,7,,,,insufficient complete years
+fish,q1,salinity,salinity,14,1159,7,-0.702848453014216,-0.858577203906794,-0.437024557332617,estimated
+fish,q1,temperature,temperature,14,1159,7,0.467841604987253,-0.137075851986945,0.830282789070813,estimated
+fish,q1,precipitation,precipitation,9,744,7,,,,insufficient complete years
+fish,q2,salinity,salinity,14,1159,7,-0.727360043332731,-0.875086756042847,-0.460448572267541,estimated
+fish,q2,temperature,temperature,14,1159,7,0.528067723531137,0.0667859457062459,0.84354308303866,estimated
+fish,q2,precipitation,precipitation,9,744,7,,,,insufficient complete years
+phyto,total,salinity,salinity,25,894,3,-0.350056768998816,-0.667392215807472,-0.151351886229974,estimated
+phyto,total,temperature,temperature,25,894,3,0.021816419495657,-0.296867170088578,0.287127729616563,estimated
+phyto,total,precipitation,precipitation,15,538,3,0.2058691929456,-0.124592149858919,0.927212353354133,estimated
+phyto,q0,salinity,salinity,0,0,,,,,insufficient complete years
+phyto,q0,temperature,temperature,0,0,,,,,insufficient complete years
+phyto,q0,precipitation,precipitation,0,0,,,,,insufficient complete years
+phyto,q1,salinity,salinity,0,0,,,,,insufficient complete years
+phyto,q1,temperature,temperature,0,0,,,,,insufficient complete years
+phyto,q1,precipitation,precipitation,0,0,,,,,insufficient complete years
+phyto,q2,salinity,salinity,0,0,,,,,insufficient complete years
+phyto,q2,temperature,temperature,0,0,,,,,insufficient complete years
+phyto,q2,precipitation,precipitation,0,0,,,,,insufficient complete years
+shrimp,total,salinity,salinity,15,1239,7,0.311905692143202,0.048188015366669,0.754637108706378,estimated
+shrimp,total,temperature,temperature,15,1239,7,-0.294853944810023,-0.571327573722608,0.7399108649703,estimated
+shrimp,total,precipitation,precipitation,11,906,7,-0.014596749967041,-0.739362479007841,0.641372325975129,estimated
+shrimp,q0,salinity,salinity,0,0,,,,,insufficient complete years
+shrimp,q0,temperature,temperature,0,0,,,,,insufficient complete years
+shrimp,q0,precipitation,precipitation,0,0,,,,,insufficient complete years
+shrimp,q1,salinity,salinity,0,0,,,,,insufficient complete years
+shrimp,q1,temperature,temperature,0,0,,,,,insufficient complete years
+shrimp,q1,precipitation,precipitation,0,0,,,,,insufficient complete years
+shrimp,q2,salinity,salinity,0,0,,,,,insufficient complete years
+shrimp,q2,temperature,temperature,0,0,,,,,insufficient complete years
+shrimp,q2,precipitation,precipitation,0,0,,,,,insufficient complete years
+zoo,total,salinity,salinity,3,72,2,,,,insufficient complete years
+zoo,total,temperature,temperature,3,72,2,,,,insufficient complete years
+zoo,total,precipitation,precipitation,2,48,2,,,,insufficient complete years
+zoo,q0,salinity,salinity,3,72,2,,,,insufficient complete years
+zoo,q0,temperature,temperature,3,72,2,,,,insufficient complete years
+zoo,q0,precipitation,precipitation,2,48,2,,,,insufficient complete years
+zoo,q1,salinity,salinity,3,72,2,,,,insufficient complete years
+zoo,q1,temperature,temperature,3,72,2,,,,insufficient complete years
+zoo,q1,precipitation,precipitation,2,48,2,,,,insufficient complete years
+zoo,q2,salinity,salinity,3,72,2,,,,insufficient complete years
+zoo,q2,temperature,temperature,3,72,2,,,,insufficient complete years
+zoo,q2,precipitation,precipitation,2,48,2,,,,insufficient complete years
+zoo_coast,total,salinity,salinity,3,35,1,,,,insufficient complete years
+zoo_coast,total,temperature,temperature,3,35,1,,,,insufficient complete years
+zoo_coast,total,precipitation,precipitation,2,24,1,,,,insufficient complete years
+zoo_coast,q0,salinity,salinity,3,35,1,,,,insufficient complete years
+zoo_coast,q0,temperature,temperature,3,35,1,,,,insufficient complete years
+zoo_coast,q0,precipitation,precipitation,2,24,1,,,,insufficient complete years
+zoo_coast,q1,salinity,salinity,3,35,1,,,,insufficient complete years
+zoo_coast,q1,temperature,temperature,3,35,1,,,,insufficient complete years
+zoo_coast,q1,precipitation,precipitation,2,24,1,,,,insufficient complete years
+zoo_coast,q2,salinity,salinity,3,35,1,,,,insufficient complete years
+zoo_coast,q2,temperature,temperature,3,35,1,,,,insufficient complete years
+zoo_coast,q2,precipitation,precipitation,2,24,1,,,,insufficient complete years

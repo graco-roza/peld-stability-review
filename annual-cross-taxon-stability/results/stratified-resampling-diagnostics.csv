@@ -1,0 +1,9 @@
+panel,layer,years,stations,seasons,min_events_per_stratum,original_events,balanced_events,events_lost,iterations,low_minimum
+zoo,incidence,3,2,4,3,72,72,0,999,FALSE
+zoo,abundance,3,2,4,3,72,72,0,999,FALSE
+zoo_coast,incidence,3,1,4,2,35,24,11,999,FALSE
+zoo_coast,abundance,3,1,4,2,35,24,11,999,FALSE
+benthos,incidence,19,4,2,1,152,152,0,999,TRUE
+fish,incidence,14,7,4,2,1159,784,375,999,FALSE
+fish,abundance,14,7,4,2,1159,784,375,999,FALSE
+shrimp,abundance,16,7,4,2,1323,896,427,999,FALSE
