@@ -1,6 +1,6 @@
 # Patos Lagoon stability pilot
 
-This private review package contains code, figures and aggregate results for the PELD Patos Lagoon stability pilot. It covers phytoplankton, zooplankton, ichthyoplankton, benthic macrofauna, fish, crustaceans and birds. The original monitoring data remain in the project workspace.
+This review package contains code, figures and aggregate results for the PELD Patos Lagoon stability pilot. It covers phytoplankton, zooplankton, ichthyoplankton, benthic macrofauna, fish, crustaceans and birds. The original monitoring data remain in the project workspace.
 
 ## Community analyses
 
