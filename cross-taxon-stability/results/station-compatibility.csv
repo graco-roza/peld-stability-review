@@ -1,0 +1,372 @@
+group_a,group_b,station_a,station_b,protocol_a,protocol_b,distance_m,habitat_a,habitat_b,compatible,primary_station,protocol_reason
+phyto,zoo,Bar station,Channel,bucket_Utermohl,estuary_200um_bongo,188.300840417887,estuary,estuary,FALSE,FALSE,Beyond 100 m
+phyto,zoo,Bar station,Channel,bucket_Utermohl,estuary_200um_bongo_larvae,188.300840417887,estuary,estuary,FALSE,FALSE,Beyond 100 m
+phyto,zoo,Bar station,Channel,bucket_Utermohl,estuary_200um_bongo_egg,188.300840417887,estuary,estuary,FALSE,FALSE,Beyond 100 m
+phyto,zoo,Bar station,Inner estuary,bucket_Utermohl,estuary_200um_bongo,13682.7907181761,estuary,estuary,FALSE,FALSE,Beyond 100 m
+phyto,zoo,Bar station,Inner estuary,bucket_Utermohl,estuary_200um_bongo_larvae,13682.7907181761,estuary,estuary,FALSE,FALSE,Beyond 100 m
+phyto,zoo,Bar station,Inner estuary,bucket_Utermohl,estuary_200um_bongo_egg,13682.7907181761,estuary,estuary,FALSE,FALSE,Beyond 100 m
+phyto,zoo,Bar station,Cassino beach,bucket_Utermohl,coastal_200um_frame,9492.49003339403,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+phyto,zoo,Bar station,Cassino beach,bucket_Utermohl,coastal_200um_frame_larvae,9492.49003339403,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+phyto,zoo,Bar station,Cassino beach,bucket_Utermohl,coastal_200um_frame_egg,9492.49003339403,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+phyto,larvae,Bar station,MARAMBAIA,bucket_Utermohl,shore_surface_tow_larvae,17237.0302967289,estuary,estuary,FALSE,FALSE,Beyond 100 m
+phyto,larvae,Bar station,MOLHES,bucket_Utermohl,shore_surface_tow_larvae,1472.93132833613,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+phyto,larvae,Bar station,PRAINHA,bucket_Utermohl,shore_surface_tow_larvae,333.600000000013,estuary,estuary,FALSE,FALSE,Beyond 100 m
+phyto,larvae,Bar station,EMA,bucket_Utermohl,shore_surface_tow_larvae,9492.49003339403,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+phyto,larvae,Bar station,FRANCESES,bucket_Utermohl,shore_surface_tow_larvae,9763.8658252369,estuary,estuary,FALSE,FALSE,Beyond 100 m
+phyto,larvae,Bar station,MANGUEIRA,bucket_Utermohl,shore_surface_tow_larvae,6279.47726902118,estuary,estuary,FALSE,FALSE,Beyond 100 m
+phyto,larvae,Bar station,PORTO_REI,bucket_Utermohl,shore_surface_tow_larvae,15004.0867770843,estuary,estuary,FALSE,FALSE,Beyond 100 m
+phyto,benthos,Bar station,Ponto 1,bucket_Utermohl,PVC_core_March_August,14098.1481296233,estuary,estuary,FALSE,FALSE,Beyond 100 m
+phyto,benthos,Bar station,Ponto 2,bucket_Utermohl,PVC_core_March_August,14098.1481296233,estuary,estuary,FALSE,FALSE,Beyond 100 m
+phyto,benthos,Bar station,Ponto 3,bucket_Utermohl,PVC_core_March_August,14333.2757130177,estuary,estuary,FALSE,FALSE,Beyond 100 m
+phyto,benthos,Bar station,Ponto 4,bucket_Utermohl,PVC_core_March_August,14442.8544797381,estuary,estuary,FALSE,FALSE,Beyond 100 m
+phyto,fish,Bar station,FRANCESES,bucket_Utermohl,beach_seine_five_hauls,9763.8658252369,estuary,estuary,FALSE,FALSE,Beyond 100 m
+phyto,fish,Bar station,MARAMBAIA,bucket_Utermohl,beach_seine_five_hauls,17237.0302967289,estuary,estuary,FALSE,FALSE,Beyond 100 m
+phyto,fish,Bar station,MOLHES,bucket_Utermohl,beach_seine_five_hauls,1472.93132833613,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+phyto,fish,Bar station,PORTO_REI,bucket_Utermohl,beach_seine_five_hauls,15004.0867770843,estuary,estuary,FALSE,FALSE,Beyond 100 m
+phyto,fish,Bar station,PRAINHA,bucket_Utermohl,beach_seine_five_hauls,333.600000000013,estuary,estuary,FALSE,FALSE,Beyond 100 m
+phyto,fish,Bar station,TOROTAMA,bucket_Utermohl,beach_seine_five_hauls,26706.9544676906,estuary,estuary,FALSE,FALSE,Beyond 100 m
+phyto,fish,Bar station,MANGUEIRA,bucket_Utermohl,beach_seine_five_hauls,6279.47726902118,estuary,estuary,FALSE,FALSE,Beyond 100 m
+phyto,fish,Bar station,EMA,bucket_Utermohl,beach_seine_five_hauls,9492.49003339403,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+phyto,zoo,Museum station,Channel,bucket_Utermohl,estuary_200um_bongo,13689.2763480815,estuary,estuary,FALSE,FALSE,Beyond 100 m
+phyto,zoo,Museum station,Channel,bucket_Utermohl,estuary_200um_bongo_larvae,13689.2763480815,estuary,estuary,FALSE,FALSE,Beyond 100 m
+phyto,zoo,Museum station,Channel,bucket_Utermohl,estuary_200um_bongo_egg,13689.2763480815,estuary,estuary,FALSE,FALSE,Beyond 100 m
+phyto,zoo,Museum station,Inner estuary,bucket_Utermohl,estuary_200um_bongo,0,estuary,estuary,TRUE,TRUE,Shared estuarine surface station; quantitative bucket and 200 µm tow
+phyto,zoo,Museum station,Inner estuary,bucket_Utermohl,estuary_200um_bongo_larvae,0,estuary,estuary,FALSE,FALSE,No reviewed depth/habitat crosswalk
+phyto,zoo,Museum station,Inner estuary,bucket_Utermohl,estuary_200um_bongo_egg,0,estuary,estuary,FALSE,FALSE,No reviewed depth/habitat crosswalk
+phyto,zoo,Museum station,Cassino beach,bucket_Utermohl,coastal_200um_frame,21179.4763245485,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+phyto,zoo,Museum station,Cassino beach,bucket_Utermohl,coastal_200um_frame_larvae,21179.4763245485,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+phyto,zoo,Museum station,Cassino beach,bucket_Utermohl,coastal_200um_frame_egg,21179.4763245485,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+phyto,larvae,Museum station,MARAMBAIA,bucket_Utermohl,shore_surface_tow_larvae,3603.09552539596,estuary,estuary,FALSE,FALSE,Beyond 100 m
+phyto,larvae,Museum station,MOLHES,bucket_Utermohl,shore_surface_tow_larvae,15137.5709032754,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+phyto,larvae,Museum station,PRAINHA,bucket_Utermohl,shore_surface_tow_larvae,14016.2670085547,estuary,estuary,FALSE,FALSE,Beyond 100 m
+phyto,larvae,Museum station,EMA,bucket_Utermohl,shore_surface_tow_larvae,21179.4763245485,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+phyto,larvae,Museum station,FRANCESES,bucket_Utermohl,shore_surface_tow_larvae,4347.90221899647,estuary,estuary,FALSE,FALSE,Beyond 100 m
+phyto,larvae,Museum station,MANGUEIRA,bucket_Utermohl,shore_surface_tow_larvae,8162.88762733851,estuary,estuary,FALSE,FALSE,Beyond 100 m
+phyto,larvae,Museum station,PORTO_REI,bucket_Utermohl,shore_surface_tow_larvae,2911.58162410565,estuary,estuary,FALSE,FALSE,Beyond 100 m
+phyto,benthos,Museum station,Ponto 1,bucket_Utermohl,PVC_core_March_August,1992.29556389794,estuary,estuary,FALSE,FALSE,Beyond 100 m
+phyto,benthos,Museum station,Ponto 2,bucket_Utermohl,PVC_core_March_August,1992.29556389794,estuary,estuary,FALSE,FALSE,Beyond 100 m
+phyto,benthos,Museum station,Ponto 3,bucket_Utermohl,PVC_core_March_August,2121.30185791296,estuary,estuary,FALSE,FALSE,Beyond 100 m
+phyto,benthos,Museum station,Ponto 4,bucket_Utermohl,PVC_core_March_August,2147.38387174939,estuary,estuary,FALSE,FALSE,Beyond 100 m
+phyto,fish,Museum station,FRANCESES,bucket_Utermohl,beach_seine_five_hauls,4347.90221899647,estuary,estuary,FALSE,FALSE,Beyond 100 m
+phyto,fish,Museum station,MARAMBAIA,bucket_Utermohl,beach_seine_five_hauls,3603.09552539596,estuary,estuary,FALSE,FALSE,Beyond 100 m
+phyto,fish,Museum station,MOLHES,bucket_Utermohl,beach_seine_five_hauls,15137.5709032754,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+phyto,fish,Museum station,PORTO_REI,bucket_Utermohl,beach_seine_five_hauls,2911.58162410565,estuary,estuary,FALSE,FALSE,Beyond 100 m
+phyto,fish,Museum station,PRAINHA,bucket_Utermohl,beach_seine_five_hauls,14016.2670085547,estuary,estuary,FALSE,FALSE,Beyond 100 m
+phyto,fish,Museum station,TOROTAMA,bucket_Utermohl,beach_seine_five_hauls,13184.1037195357,estuary,estuary,FALSE,FALSE,Beyond 100 m
+phyto,fish,Museum station,MANGUEIRA,bucket_Utermohl,beach_seine_five_hauls,8162.88762733851,estuary,estuary,FALSE,FALSE,Beyond 100 m
+phyto,fish,Museum station,EMA,bucket_Utermohl,beach_seine_five_hauls,21179.4763245485,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+phyto,zoo,Beach station,Channel,bucket_Utermohl,estuary_200um_bongo,9423.64811989136,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+phyto,zoo,Beach station,Channel,bucket_Utermohl,estuary_200um_bongo_larvae,9423.64811989136,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+phyto,zoo,Beach station,Channel,bucket_Utermohl,estuary_200um_bongo_egg,9423.64811989136,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+phyto,zoo,Beach station,Inner estuary,bucket_Utermohl,estuary_200um_bongo,21093.2309663674,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+phyto,zoo,Beach station,Inner estuary,bucket_Utermohl,estuary_200um_bongo_larvae,21093.2309663674,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+phyto,zoo,Beach station,Inner estuary,bucket_Utermohl,estuary_200um_bongo_egg,21093.2309663674,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+phyto,zoo,Beach station,Cassino beach,bucket_Utermohl,coastal_200um_frame,282.271422900613,sandy beach,sandy beach,FALSE,FALSE,Beyond 100 m
+phyto,zoo,Beach station,Cassino beach,bucket_Utermohl,coastal_200um_frame_larvae,282.271422900613,sandy beach,sandy beach,FALSE,FALSE,Beyond 100 m
+phyto,zoo,Beach station,Cassino beach,bucket_Utermohl,coastal_200um_frame_egg,282.271422900613,sandy beach,sandy beach,FALSE,FALSE,Beyond 100 m
+phyto,larvae,Beach station,MARAMBAIA,bucket_Utermohl,shore_surface_tow_larvae,24663.6524085885,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+phyto,larvae,Beach station,MOLHES,bucket_Utermohl,shore_surface_tow_larvae,8575.72839210059,sandy beach,sandy beach,FALSE,FALSE,Beyond 100 m
+phyto,larvae,Beach station,PRAINHA,bucket_Utermohl,shore_surface_tow_larvae,9058.72475807754,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+phyto,larvae,Beach station,EMA,bucket_Utermohl,shore_surface_tow_larvae,282.271422900613,sandy beach,sandy beach,FALSE,FALSE,Beyond 100 m
+phyto,larvae,Beach station,FRANCESES,bucket_Utermohl,shore_surface_tow_larvae,18001.3423128577,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+phyto,larvae,Beach station,MANGUEIRA,bucket_Utermohl,shore_surface_tow_larvae,12944.916122041,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+phyto,larvae,Beach station,PORTO_REI,bucket_Utermohl,shore_surface_tow_larvae,21429.0182234048,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+phyto,benthos,Beach station,Ponto 1,bucket_Utermohl,PVC_core_March_August,20805.6930462544,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+phyto,benthos,Beach station,Ponto 2,bucket_Utermohl,PVC_core_March_August,20805.6930462544,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+phyto,benthos,Beach station,Ponto 3,bucket_Utermohl,PVC_core_March_August,21004.0704730571,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+phyto,benthos,Beach station,Ponto 4,bucket_Utermohl,PVC_core_March_August,21112.9995844879,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+phyto,fish,Beach station,FRANCESES,bucket_Utermohl,beach_seine_five_hauls,18001.3423128577,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+phyto,fish,Beach station,MARAMBAIA,bucket_Utermohl,beach_seine_five_hauls,24663.6524085885,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+phyto,fish,Beach station,MOLHES,bucket_Utermohl,beach_seine_five_hauls,8575.72839210059,sandy beach,sandy beach,FALSE,FALSE,Beyond 100 m
+phyto,fish,Beach station,PORTO_REI,bucket_Utermohl,beach_seine_five_hauls,21429.0182234048,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+phyto,fish,Beach station,PRAINHA,bucket_Utermohl,beach_seine_five_hauls,9058.72475807754,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+phyto,fish,Beach station,TOROTAMA,bucket_Utermohl,beach_seine_five_hauls,33061.8006204663,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+phyto,fish,Beach station,MANGUEIRA,bucket_Utermohl,beach_seine_five_hauls,12944.916122041,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+phyto,fish,Beach station,EMA,bucket_Utermohl,beach_seine_five_hauls,282.271422900613,sandy beach,sandy beach,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Channel,MARAMBAIA,estuary_200um_bongo,shore_surface_tow_larvae,17236.0000000005,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Channel,MOLHES,estuary_200um_bongo,shore_surface_tow_larvae,1448.66227864,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Channel,PRAINHA,estuary_200um_bongo,shore_surface_tow_larvae,383.073099703815,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Channel,EMA,estuary_200um_bongo,shore_surface_tow_larvae,9631.45707005629,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Channel,FRANCESES,estuary_200um_bongo,shore_surface_tow_larvae,9740.2100827995,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Channel,MANGUEIRA,estuary_200um_bongo,shore_surface_tow_larvae,6355.29112449226,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Channel,PORTO_REI,estuary_200um_bongo,shore_surface_tow_larvae,15044.2650054742,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,benthos,Channel,Ponto 1,estuary_200um_bongo,PVC_core_March_August,14130.8503420972,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,benthos,Channel,Ponto 2,estuary_200um_bongo,PVC_core_March_August,14130.8503420972,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,benthos,Channel,Ponto 3,estuary_200um_bongo,PVC_core_March_August,14366.6791621204,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,benthos,Channel,Ponto 4,estuary_200um_bongo,PVC_core_March_August,14476.0054398468,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Channel,FRANCESES,estuary_200um_bongo,beach_seine_five_hauls,9740.2100827995,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Channel,MARAMBAIA,estuary_200um_bongo,beach_seine_five_hauls,17236.0000000005,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Channel,MOLHES,estuary_200um_bongo,beach_seine_five_hauls,1448.66227864,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+zoo,fish,Channel,PORTO_REI,estuary_200um_bongo,beach_seine_five_hauls,15044.2650054742,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Channel,PRAINHA,estuary_200um_bongo,beach_seine_five_hauls,383.073099703815,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Channel,TOROTAMA,estuary_200um_bongo,beach_seine_five_hauls,26732.89835319,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Channel,MANGUEIRA,estuary_200um_bongo,beach_seine_five_hauls,6355.29112449226,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Channel,EMA,estuary_200um_bongo,beach_seine_five_hauls,9631.45707005629,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Channel,MARAMBAIA,estuary_200um_bongo_larvae,shore_surface_tow_larvae,17236.0000000005,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Channel,MOLHES,estuary_200um_bongo_larvae,shore_surface_tow_larvae,1448.66227864,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Channel,PRAINHA,estuary_200um_bongo_larvae,shore_surface_tow_larvae,383.073099703815,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Channel,EMA,estuary_200um_bongo_larvae,shore_surface_tow_larvae,9631.45707005629,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Channel,FRANCESES,estuary_200um_bongo_larvae,shore_surface_tow_larvae,9740.2100827995,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Channel,MANGUEIRA,estuary_200um_bongo_larvae,shore_surface_tow_larvae,6355.29112449226,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Channel,PORTO_REI,estuary_200um_bongo_larvae,shore_surface_tow_larvae,15044.2650054742,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,benthos,Channel,Ponto 1,estuary_200um_bongo_larvae,PVC_core_March_August,14130.8503420972,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,benthos,Channel,Ponto 2,estuary_200um_bongo_larvae,PVC_core_March_August,14130.8503420972,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,benthos,Channel,Ponto 3,estuary_200um_bongo_larvae,PVC_core_March_August,14366.6791621204,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,benthos,Channel,Ponto 4,estuary_200um_bongo_larvae,PVC_core_March_August,14476.0054398468,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Channel,FRANCESES,estuary_200um_bongo_larvae,beach_seine_five_hauls,9740.2100827995,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Channel,MARAMBAIA,estuary_200um_bongo_larvae,beach_seine_five_hauls,17236.0000000005,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Channel,MOLHES,estuary_200um_bongo_larvae,beach_seine_five_hauls,1448.66227864,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+zoo,fish,Channel,PORTO_REI,estuary_200um_bongo_larvae,beach_seine_five_hauls,15044.2650054742,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Channel,PRAINHA,estuary_200um_bongo_larvae,beach_seine_five_hauls,383.073099703815,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Channel,TOROTAMA,estuary_200um_bongo_larvae,beach_seine_five_hauls,26732.89835319,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Channel,MANGUEIRA,estuary_200um_bongo_larvae,beach_seine_five_hauls,6355.29112449226,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Channel,EMA,estuary_200um_bongo_larvae,beach_seine_five_hauls,9631.45707005629,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Channel,MARAMBAIA,estuary_200um_bongo_egg,shore_surface_tow_larvae,17236.0000000005,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Channel,MOLHES,estuary_200um_bongo_egg,shore_surface_tow_larvae,1448.66227864,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Channel,PRAINHA,estuary_200um_bongo_egg,shore_surface_tow_larvae,383.073099703815,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Channel,EMA,estuary_200um_bongo_egg,shore_surface_tow_larvae,9631.45707005629,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Channel,FRANCESES,estuary_200um_bongo_egg,shore_surface_tow_larvae,9740.2100827995,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Channel,MANGUEIRA,estuary_200um_bongo_egg,shore_surface_tow_larvae,6355.29112449226,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Channel,PORTO_REI,estuary_200um_bongo_egg,shore_surface_tow_larvae,15044.2650054742,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,benthos,Channel,Ponto 1,estuary_200um_bongo_egg,PVC_core_March_August,14130.8503420972,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,benthos,Channel,Ponto 2,estuary_200um_bongo_egg,PVC_core_March_August,14130.8503420972,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,benthos,Channel,Ponto 3,estuary_200um_bongo_egg,PVC_core_March_August,14366.6791621204,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,benthos,Channel,Ponto 4,estuary_200um_bongo_egg,PVC_core_March_August,14476.0054398468,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Channel,FRANCESES,estuary_200um_bongo_egg,beach_seine_five_hauls,9740.2100827995,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Channel,MARAMBAIA,estuary_200um_bongo_egg,beach_seine_five_hauls,17236.0000000005,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Channel,MOLHES,estuary_200um_bongo_egg,beach_seine_five_hauls,1448.66227864,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+zoo,fish,Channel,PORTO_REI,estuary_200um_bongo_egg,beach_seine_five_hauls,15044.2650054742,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Channel,PRAINHA,estuary_200um_bongo_egg,beach_seine_five_hauls,383.073099703815,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Channel,TOROTAMA,estuary_200um_bongo_egg,beach_seine_five_hauls,26732.89835319,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Channel,MANGUEIRA,estuary_200um_bongo_egg,beach_seine_five_hauls,6355.29112449226,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Channel,EMA,estuary_200um_bongo_egg,beach_seine_five_hauls,9631.45707005629,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Inner estuary,MARAMBAIA,estuary_200um_bongo,shore_surface_tow_larvae,3603.09552539596,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Inner estuary,MOLHES,estuary_200um_bongo,shore_surface_tow_larvae,15137.5709032754,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Inner estuary,PRAINHA,estuary_200um_bongo,shore_surface_tow_larvae,14016.2670085547,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Inner estuary,EMA,estuary_200um_bongo,shore_surface_tow_larvae,21179.4763245485,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Inner estuary,FRANCESES,estuary_200um_bongo,shore_surface_tow_larvae,4347.90221899647,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Inner estuary,MANGUEIRA,estuary_200um_bongo,shore_surface_tow_larvae,8162.88762733851,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Inner estuary,PORTO_REI,estuary_200um_bongo,shore_surface_tow_larvae,2911.58162410565,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,benthos,Inner estuary,Ponto 1,estuary_200um_bongo,PVC_core_March_August,1992.29556389794,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,benthos,Inner estuary,Ponto 2,estuary_200um_bongo,PVC_core_March_August,1992.29556389794,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,benthos,Inner estuary,Ponto 3,estuary_200um_bongo,PVC_core_March_August,2121.30185791296,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,benthos,Inner estuary,Ponto 4,estuary_200um_bongo,PVC_core_March_August,2147.38387174939,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Inner estuary,FRANCESES,estuary_200um_bongo,beach_seine_five_hauls,4347.90221899647,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Inner estuary,MARAMBAIA,estuary_200um_bongo,beach_seine_five_hauls,3603.09552539596,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Inner estuary,MOLHES,estuary_200um_bongo,beach_seine_five_hauls,15137.5709032754,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+zoo,fish,Inner estuary,PORTO_REI,estuary_200um_bongo,beach_seine_five_hauls,2911.58162410565,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Inner estuary,PRAINHA,estuary_200um_bongo,beach_seine_five_hauls,14016.2670085547,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Inner estuary,TOROTAMA,estuary_200um_bongo,beach_seine_five_hauls,13184.1037195357,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Inner estuary,MANGUEIRA,estuary_200um_bongo,beach_seine_five_hauls,8162.88762733851,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Inner estuary,EMA,estuary_200um_bongo,beach_seine_five_hauls,21179.4763245485,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Inner estuary,MARAMBAIA,estuary_200um_bongo_larvae,shore_surface_tow_larvae,3603.09552539596,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Inner estuary,MOLHES,estuary_200um_bongo_larvae,shore_surface_tow_larvae,15137.5709032754,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Inner estuary,PRAINHA,estuary_200um_bongo_larvae,shore_surface_tow_larvae,14016.2670085547,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Inner estuary,EMA,estuary_200um_bongo_larvae,shore_surface_tow_larvae,21179.4763245485,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Inner estuary,FRANCESES,estuary_200um_bongo_larvae,shore_surface_tow_larvae,4347.90221899647,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Inner estuary,MANGUEIRA,estuary_200um_bongo_larvae,shore_surface_tow_larvae,8162.88762733851,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Inner estuary,PORTO_REI,estuary_200um_bongo_larvae,shore_surface_tow_larvae,2911.58162410565,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,benthos,Inner estuary,Ponto 1,estuary_200um_bongo_larvae,PVC_core_March_August,1992.29556389794,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,benthos,Inner estuary,Ponto 2,estuary_200um_bongo_larvae,PVC_core_March_August,1992.29556389794,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,benthos,Inner estuary,Ponto 3,estuary_200um_bongo_larvae,PVC_core_March_August,2121.30185791296,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,benthos,Inner estuary,Ponto 4,estuary_200um_bongo_larvae,PVC_core_March_August,2147.38387174939,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Inner estuary,FRANCESES,estuary_200um_bongo_larvae,beach_seine_five_hauls,4347.90221899647,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Inner estuary,MARAMBAIA,estuary_200um_bongo_larvae,beach_seine_five_hauls,3603.09552539596,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Inner estuary,MOLHES,estuary_200um_bongo_larvae,beach_seine_five_hauls,15137.5709032754,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+zoo,fish,Inner estuary,PORTO_REI,estuary_200um_bongo_larvae,beach_seine_five_hauls,2911.58162410565,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Inner estuary,PRAINHA,estuary_200um_bongo_larvae,beach_seine_five_hauls,14016.2670085547,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Inner estuary,TOROTAMA,estuary_200um_bongo_larvae,beach_seine_five_hauls,13184.1037195357,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Inner estuary,MANGUEIRA,estuary_200um_bongo_larvae,beach_seine_five_hauls,8162.88762733851,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Inner estuary,EMA,estuary_200um_bongo_larvae,beach_seine_five_hauls,21179.4763245485,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Inner estuary,MARAMBAIA,estuary_200um_bongo_egg,shore_surface_tow_larvae,3603.09552539596,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Inner estuary,MOLHES,estuary_200um_bongo_egg,shore_surface_tow_larvae,15137.5709032754,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Inner estuary,PRAINHA,estuary_200um_bongo_egg,shore_surface_tow_larvae,14016.2670085547,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Inner estuary,EMA,estuary_200um_bongo_egg,shore_surface_tow_larvae,21179.4763245485,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Inner estuary,FRANCESES,estuary_200um_bongo_egg,shore_surface_tow_larvae,4347.90221899647,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Inner estuary,MANGUEIRA,estuary_200um_bongo_egg,shore_surface_tow_larvae,8162.88762733851,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Inner estuary,PORTO_REI,estuary_200um_bongo_egg,shore_surface_tow_larvae,2911.58162410565,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,benthos,Inner estuary,Ponto 1,estuary_200um_bongo_egg,PVC_core_March_August,1992.29556389794,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,benthos,Inner estuary,Ponto 2,estuary_200um_bongo_egg,PVC_core_March_August,1992.29556389794,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,benthos,Inner estuary,Ponto 3,estuary_200um_bongo_egg,PVC_core_March_August,2121.30185791296,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,benthos,Inner estuary,Ponto 4,estuary_200um_bongo_egg,PVC_core_March_August,2147.38387174939,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Inner estuary,FRANCESES,estuary_200um_bongo_egg,beach_seine_five_hauls,4347.90221899647,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Inner estuary,MARAMBAIA,estuary_200um_bongo_egg,beach_seine_five_hauls,3603.09552539596,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Inner estuary,MOLHES,estuary_200um_bongo_egg,beach_seine_five_hauls,15137.5709032754,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+zoo,fish,Inner estuary,PORTO_REI,estuary_200um_bongo_egg,beach_seine_five_hauls,2911.58162410565,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Inner estuary,PRAINHA,estuary_200um_bongo_egg,beach_seine_five_hauls,14016.2670085547,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Inner estuary,TOROTAMA,estuary_200um_bongo_egg,beach_seine_five_hauls,13184.1037195357,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Inner estuary,MANGUEIRA,estuary_200um_bongo_egg,beach_seine_five_hauls,8162.88762733851,estuary,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Inner estuary,EMA,estuary_200um_bongo_egg,beach_seine_five_hauls,21179.4763245485,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Cassino beach,MARAMBAIA,coastal_200um_frame,shore_surface_tow_larvae,24743.9347532428,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Cassino beach,MOLHES,coastal_200um_frame,shore_surface_tow_larvae,8806.56107242887,sandy beach,sandy beach,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Cassino beach,PRAINHA,coastal_200um_frame,shore_surface_tow_larvae,9268.97431042994,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Cassino beach,EMA,coastal_200um_frame,shore_surface_tow_larvae,0,sandy beach,sandy beach,FALSE,FALSE,No reviewed depth/habitat crosswalk
+zoo,larvae,Cassino beach,FRANCESES,coastal_200um_frame,shore_surface_tow_larvae,18128.7164700694,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Cassino beach,MANGUEIRA,coastal_200um_frame,shore_surface_tow_larvae,13040.085536207,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Cassino beach,PORTO_REI,coastal_200um_frame,shore_surface_tow_larvae,21478.0205374963,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+zoo,benthos,Cassino beach,Ponto 1,coastal_200um_frame,PVC_core_March_August,20866.3615706995,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+zoo,benthos,Cassino beach,Ponto 2,coastal_200um_frame,PVC_core_March_August,20866.3615706995,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+zoo,benthos,Cassino beach,Ponto 3,coastal_200um_frame,PVC_core_March_August,21062.9054937727,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+zoo,benthos,Cassino beach,Ponto 4,coastal_200um_frame,PVC_core_March_August,21171.532537079,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Cassino beach,FRANCESES,coastal_200um_frame,beach_seine_five_hauls,18128.7164700694,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Cassino beach,MARAMBAIA,coastal_200um_frame,beach_seine_five_hauls,24743.9347532428,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Cassino beach,MOLHES,coastal_200um_frame,beach_seine_five_hauls,8806.56107242887,sandy beach,sandy beach,FALSE,FALSE,Beyond 100 m
+zoo,fish,Cassino beach,PORTO_REI,coastal_200um_frame,beach_seine_five_hauls,21478.0205374963,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Cassino beach,PRAINHA,coastal_200um_frame,beach_seine_five_hauls,9268.97431042994,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Cassino beach,TOROTAMA,coastal_200um_frame,beach_seine_five_hauls,33089.593391001,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Cassino beach,MANGUEIRA,coastal_200um_frame,beach_seine_five_hauls,13040.085536207,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Cassino beach,EMA,coastal_200um_frame,beach_seine_five_hauls,0,sandy beach,sandy beach,FALSE,FALSE,No reviewed depth/habitat crosswalk
+zoo,larvae,Cassino beach,MARAMBAIA,coastal_200um_frame_larvae,shore_surface_tow_larvae,24743.9347532428,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Cassino beach,MOLHES,coastal_200um_frame_larvae,shore_surface_tow_larvae,8806.56107242887,sandy beach,sandy beach,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Cassino beach,PRAINHA,coastal_200um_frame_larvae,shore_surface_tow_larvae,9268.97431042994,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Cassino beach,EMA,coastal_200um_frame_larvae,shore_surface_tow_larvae,0,sandy beach,sandy beach,FALSE,FALSE,No reviewed depth/habitat crosswalk
+zoo,larvae,Cassino beach,FRANCESES,coastal_200um_frame_larvae,shore_surface_tow_larvae,18128.7164700694,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Cassino beach,MANGUEIRA,coastal_200um_frame_larvae,shore_surface_tow_larvae,13040.085536207,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Cassino beach,PORTO_REI,coastal_200um_frame_larvae,shore_surface_tow_larvae,21478.0205374963,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+zoo,benthos,Cassino beach,Ponto 1,coastal_200um_frame_larvae,PVC_core_March_August,20866.3615706995,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+zoo,benthos,Cassino beach,Ponto 2,coastal_200um_frame_larvae,PVC_core_March_August,20866.3615706995,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+zoo,benthos,Cassino beach,Ponto 3,coastal_200um_frame_larvae,PVC_core_March_August,21062.9054937727,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+zoo,benthos,Cassino beach,Ponto 4,coastal_200um_frame_larvae,PVC_core_March_August,21171.532537079,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Cassino beach,FRANCESES,coastal_200um_frame_larvae,beach_seine_five_hauls,18128.7164700694,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Cassino beach,MARAMBAIA,coastal_200um_frame_larvae,beach_seine_five_hauls,24743.9347532428,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Cassino beach,MOLHES,coastal_200um_frame_larvae,beach_seine_five_hauls,8806.56107242887,sandy beach,sandy beach,FALSE,FALSE,Beyond 100 m
+zoo,fish,Cassino beach,PORTO_REI,coastal_200um_frame_larvae,beach_seine_five_hauls,21478.0205374963,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Cassino beach,PRAINHA,coastal_200um_frame_larvae,beach_seine_five_hauls,9268.97431042994,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Cassino beach,TOROTAMA,coastal_200um_frame_larvae,beach_seine_five_hauls,33089.593391001,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Cassino beach,MANGUEIRA,coastal_200um_frame_larvae,beach_seine_five_hauls,13040.085536207,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Cassino beach,EMA,coastal_200um_frame_larvae,beach_seine_five_hauls,0,sandy beach,sandy beach,FALSE,FALSE,No reviewed depth/habitat crosswalk
+zoo,larvae,Cassino beach,MARAMBAIA,coastal_200um_frame_egg,shore_surface_tow_larvae,24743.9347532428,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Cassino beach,MOLHES,coastal_200um_frame_egg,shore_surface_tow_larvae,8806.56107242887,sandy beach,sandy beach,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Cassino beach,PRAINHA,coastal_200um_frame_egg,shore_surface_tow_larvae,9268.97431042994,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Cassino beach,EMA,coastal_200um_frame_egg,shore_surface_tow_larvae,0,sandy beach,sandy beach,FALSE,FALSE,No reviewed depth/habitat crosswalk
+zoo,larvae,Cassino beach,FRANCESES,coastal_200um_frame_egg,shore_surface_tow_larvae,18128.7164700694,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Cassino beach,MANGUEIRA,coastal_200um_frame_egg,shore_surface_tow_larvae,13040.085536207,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+zoo,larvae,Cassino beach,PORTO_REI,coastal_200um_frame_egg,shore_surface_tow_larvae,21478.0205374963,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+zoo,benthos,Cassino beach,Ponto 1,coastal_200um_frame_egg,PVC_core_March_August,20866.3615706995,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+zoo,benthos,Cassino beach,Ponto 2,coastal_200um_frame_egg,PVC_core_March_August,20866.3615706995,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+zoo,benthos,Cassino beach,Ponto 3,coastal_200um_frame_egg,PVC_core_March_August,21062.9054937727,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+zoo,benthos,Cassino beach,Ponto 4,coastal_200um_frame_egg,PVC_core_March_August,21171.532537079,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Cassino beach,FRANCESES,coastal_200um_frame_egg,beach_seine_five_hauls,18128.7164700694,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Cassino beach,MARAMBAIA,coastal_200um_frame_egg,beach_seine_five_hauls,24743.9347532428,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Cassino beach,MOLHES,coastal_200um_frame_egg,beach_seine_five_hauls,8806.56107242887,sandy beach,sandy beach,FALSE,FALSE,Beyond 100 m
+zoo,fish,Cassino beach,PORTO_REI,coastal_200um_frame_egg,beach_seine_five_hauls,21478.0205374963,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Cassino beach,PRAINHA,coastal_200um_frame_egg,beach_seine_five_hauls,9268.97431042994,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Cassino beach,TOROTAMA,coastal_200um_frame_egg,beach_seine_five_hauls,33089.593391001,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Cassino beach,MANGUEIRA,coastal_200um_frame_egg,beach_seine_five_hauls,13040.085536207,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+zoo,fish,Cassino beach,EMA,coastal_200um_frame_egg,beach_seine_five_hauls,0,sandy beach,sandy beach,FALSE,FALSE,No reviewed depth/habitat crosswalk
+larvae,benthos,MARAMBAIA,Ponto 1,shore_surface_tow_larvae,PVC_core_March_August,4196.52180174619,estuary,estuary,FALSE,FALSE,Beyond 100 m
+larvae,benthos,MARAMBAIA,Ponto 2,shore_surface_tow_larvae,PVC_core_March_August,4196.52180174619,estuary,estuary,FALSE,FALSE,Beyond 100 m
+larvae,benthos,MARAMBAIA,Ponto 3,shore_surface_tow_larvae,PVC_core_March_August,4082.35085053421,estuary,estuary,FALSE,FALSE,Beyond 100 m
+larvae,benthos,MARAMBAIA,Ponto 4,shore_surface_tow_larvae,PVC_core_March_August,3998.19525711723,estuary,estuary,FALSE,FALSE,Beyond 100 m
+larvae,fish,MARAMBAIA,FRANCESES,shore_surface_tow_larvae,beach_seine_five_hauls,7645.75953334657,estuary,estuary,FALSE,FALSE,Beyond 100 m
+larvae,fish,MARAMBAIA,MARAMBAIA,shore_surface_tow_larvae,beach_seine_five_hauls,0,estuary,estuary,TRUE,FALSE,Named common shallow shore station; distinguish larval tow from beach-seine assemblage
+larvae,fish,MARAMBAIA,MOLHES,shore_surface_tow_larvae,beach_seine_five_hauls,18681.8376146506,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+larvae,fish,MARAMBAIA,PORTO_REI,shore_surface_tow_larvae,beach_seine_five_hauls,4175.43169599412,estuary,estuary,FALSE,FALSE,Beyond 100 m
+larvae,fish,MARAMBAIA,PRAINHA,shore_surface_tow_larvae,beach_seine_five_hauls,17570.6107021096,estuary,estuary,FALSE,FALSE,Beyond 100 m
+larvae,fish,MARAMBAIA,TOROTAMA,shore_surface_tow_larvae,beach_seine_five_hauls,9971.43099742304,estuary,estuary,FALSE,FALSE,Beyond 100 m
+larvae,fish,MARAMBAIA,MANGUEIRA,shore_surface_tow_larvae,beach_seine_five_hauls,11753.736898811,estuary,estuary,FALSE,FALSE,Beyond 100 m
+larvae,fish,MARAMBAIA,EMA,shore_surface_tow_larvae,beach_seine_five_hauls,24743.9347532428,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+larvae,benthos,MOLHES,Ponto 1,shore_surface_tow_larvae,PVC_core_March_August,15570.6642588697,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+larvae,benthos,MOLHES,Ponto 2,shore_surface_tow_larvae,PVC_core_March_August,15570.6642588697,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+larvae,benthos,MOLHES,Ponto 3,shore_surface_tow_larvae,PVC_core_March_August,15805.9108915456,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+larvae,benthos,MOLHES,Ponto 4,shore_surface_tow_larvae,PVC_core_March_August,15915.4512799301,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+larvae,fish,MOLHES,FRANCESES,shore_surface_tow_larvae,beach_seine_five_hauls,11168.1623748598,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+larvae,fish,MOLHES,MARAMBAIA,shore_surface_tow_larvae,beach_seine_five_hauls,18681.8376146506,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+larvae,fish,MOLHES,MOLHES,shore_surface_tow_larvae,beach_seine_five_hauls,0,sandy beach,sandy beach,TRUE,TRUE,Named common shallow shore station; distinguish larval tow from beach-seine assemblage
+larvae,fish,MOLHES,PORTO_REI,shore_surface_tow_larvae,beach_seine_five_hauls,16476.8473543102,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+larvae,fish,MOLHES,PRAINHA,shore_surface_tow_larvae,beach_seine_five_hauls,1147.30497795501,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+larvae,fish,MOLHES,TOROTAMA,shore_surface_tow_larvae,beach_seine_five_hauls,28177.521480332,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+larvae,fish,MOLHES,MANGUEIRA,shore_surface_tow_larvae,beach_seine_five_hauls,7726.71018095204,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+larvae,fish,MOLHES,EMA,shore_surface_tow_larvae,beach_seine_five_hauls,8806.56107242887,sandy beach,sandy beach,FALSE,FALSE,Beyond 100 m
+larvae,benthos,PRAINHA,Ponto 1,shore_surface_tow_larvae,PVC_core_March_August,14427.1607576285,estuary,estuary,FALSE,FALSE,Beyond 100 m
+larvae,benthos,PRAINHA,Ponto 2,shore_surface_tow_larvae,PVC_core_March_August,14427.1607576285,estuary,estuary,FALSE,FALSE,Beyond 100 m
+larvae,benthos,PRAINHA,Ponto 3,shore_surface_tow_larvae,PVC_core_March_August,14662.0718157261,estuary,estuary,FALSE,FALSE,Beyond 100 m
+larvae,benthos,PRAINHA,Ponto 4,shore_surface_tow_larvae,PVC_core_March_August,14771.72283211,estuary,estuary,FALSE,FALSE,Beyond 100 m
+larvae,fish,PRAINHA,FRANCESES,shore_surface_tow_larvae,beach_seine_five_hauls,10094.5067914483,estuary,estuary,FALSE,FALSE,Beyond 100 m
+larvae,fish,PRAINHA,MARAMBAIA,shore_surface_tow_larvae,beach_seine_five_hauls,17570.6107021096,estuary,estuary,FALSE,FALSE,Beyond 100 m
+larvae,fish,PRAINHA,MOLHES,shore_surface_tow_larvae,beach_seine_five_hauls,1147.30497795501,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+larvae,fish,PRAINHA,PORTO_REI,shore_surface_tow_larvae,beach_seine_five_hauls,15330.590991545,estuary,estuary,FALSE,FALSE,Beyond 100 m
+larvae,fish,PRAINHA,PRAINHA,shore_surface_tow_larvae,beach_seine_five_hauls,0,estuary,estuary,TRUE,TRUE,Named common shallow shore station; distinguish larval tow from beach-seine assemblage
+larvae,fish,PRAINHA,TOROTAMA,shore_surface_tow_larvae,beach_seine_five_hauls,27037.5689339028,estuary,estuary,FALSE,FALSE,Beyond 100 m
+larvae,fish,PRAINHA,MANGUEIRA,shore_surface_tow_larvae,beach_seine_five_hauls,6587.93927655988,estuary,estuary,FALSE,FALSE,Beyond 100 m
+larvae,fish,PRAINHA,EMA,shore_surface_tow_larvae,beach_seine_five_hauls,9268.97431042994,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+larvae,benthos,EMA,Ponto 1,shore_surface_tow_larvae,PVC_core_March_August,20866.3615706995,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+larvae,benthos,EMA,Ponto 2,shore_surface_tow_larvae,PVC_core_March_August,20866.3615706995,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+larvae,benthos,EMA,Ponto 3,shore_surface_tow_larvae,PVC_core_March_August,21062.9054937727,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+larvae,benthos,EMA,Ponto 4,shore_surface_tow_larvae,PVC_core_March_August,21171.532537079,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+larvae,fish,EMA,FRANCESES,shore_surface_tow_larvae,beach_seine_five_hauls,18128.7164700694,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+larvae,fish,EMA,MARAMBAIA,shore_surface_tow_larvae,beach_seine_five_hauls,24743.9347532428,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+larvae,fish,EMA,MOLHES,shore_surface_tow_larvae,beach_seine_five_hauls,8806.56107242887,sandy beach,sandy beach,FALSE,FALSE,Beyond 100 m
+larvae,fish,EMA,PORTO_REI,shore_surface_tow_larvae,beach_seine_five_hauls,21478.0205374963,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+larvae,fish,EMA,PRAINHA,shore_surface_tow_larvae,beach_seine_five_hauls,9268.97431042994,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+larvae,fish,EMA,TOROTAMA,shore_surface_tow_larvae,beach_seine_five_hauls,33089.593391001,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+larvae,fish,EMA,MANGUEIRA,shore_surface_tow_larvae,beach_seine_five_hauls,13040.085536207,sandy beach,estuary,FALSE,FALSE,Beyond 100 m
+larvae,fish,EMA,EMA,shore_surface_tow_larvae,beach_seine_five_hauls,0,sandy beach,sandy beach,TRUE,TRUE,Named common shallow shore station; distinguish larval tow from beach-seine assemblage
+larvae,benthos,FRANCESES,Ponto 1,shore_surface_tow_larvae,PVC_core_March_August,5600.85908020686,estuary,estuary,FALSE,FALSE,Beyond 100 m
+larvae,benthos,FRANCESES,Ponto 2,shore_surface_tow_larvae,PVC_core_March_August,5600.85908020686,estuary,estuary,FALSE,FALSE,Beyond 100 m
+larvae,benthos,FRANCESES,Ponto 3,shore_surface_tow_larvae,PVC_core_March_August,5831.02464870394,estuary,estuary,FALSE,FALSE,Beyond 100 m
+larvae,benthos,FRANCESES,Ponto 4,shore_surface_tow_larvae,PVC_core_March_August,5916.29988943955,estuary,estuary,FALSE,FALSE,Beyond 100 m
+larvae,fish,FRANCESES,FRANCESES,shore_surface_tow_larvae,beach_seine_five_hauls,0,estuary,estuary,TRUE,TRUE,Named common shallow shore station; distinguish larval tow from beach-seine assemblage
+larvae,fish,FRANCESES,MARAMBAIA,shore_surface_tow_larvae,beach_seine_five_hauls,7645.75953334657,estuary,estuary,FALSE,FALSE,Beyond 100 m
+larvae,fish,FRANCESES,MOLHES,shore_surface_tow_larvae,beach_seine_five_hauls,11168.1623748598,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+larvae,fish,FRANCESES,PORTO_REI,shore_surface_tow_larvae,beach_seine_five_hauls,6683.43118396175,estuary,estuary,FALSE,FALSE,Beyond 100 m
+larvae,fish,FRANCESES,PRAINHA,shore_surface_tow_larvae,beach_seine_five_hauls,10094.5067914483,estuary,estuary,FALSE,FALSE,Beyond 100 m
+larvae,fish,FRANCESES,TOROTAMA,shore_surface_tow_larvae,beach_seine_five_hauls,17492.8213400224,estuary,estuary,FALSE,FALSE,Beyond 100 m
+larvae,fish,FRANCESES,MANGUEIRA,shore_surface_tow_larvae,beach_seine_five_hauls,5417.76320117331,estuary,estuary,FALSE,FALSE,Beyond 100 m
+larvae,fish,FRANCESES,EMA,shore_surface_tow_larvae,beach_seine_five_hauls,18128.7164700694,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+larvae,benthos,MANGUEIRA,Ponto 1,shore_surface_tow_larvae,PVC_core_March_August,8118.1470335698,estuary,estuary,FALSE,FALSE,Beyond 100 m
+larvae,benthos,MANGUEIRA,Ponto 2,shore_surface_tow_larvae,PVC_core_March_August,8118.1470335698,estuary,estuary,FALSE,FALSE,Beyond 100 m
+larvae,benthos,MANGUEIRA,Ponto 3,shore_surface_tow_larvae,PVC_core_March_August,8339.99999999953,estuary,estuary,FALSE,FALSE,Beyond 100 m
+larvae,benthos,MANGUEIRA,Ponto 4,shore_surface_tow_larvae,PVC_core_March_August,8451.19999999927,estuary,estuary,FALSE,FALSE,Beyond 100 m
+larvae,fish,MANGUEIRA,FRANCESES,shore_surface_tow_larvae,beach_seine_five_hauls,5417.76320117331,estuary,estuary,FALSE,FALSE,Beyond 100 m
+larvae,fish,MANGUEIRA,MARAMBAIA,shore_surface_tow_larvae,beach_seine_five_hauls,11753.736898811,estuary,estuary,FALSE,FALSE,Beyond 100 m
+larvae,fish,MANGUEIRA,MOLHES,shore_surface_tow_larvae,beach_seine_five_hauls,7726.71018095204,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+larvae,fish,MANGUEIRA,PORTO_REI,shore_surface_tow_larvae,beach_seine_five_hauls,8920.42839410201,estuary,estuary,FALSE,FALSE,Beyond 100 m
+larvae,fish,MANGUEIRA,PRAINHA,shore_surface_tow_larvae,beach_seine_five_hauls,6587.93927655988,estuary,estuary,FALSE,FALSE,Beyond 100 m
+larvae,fish,MANGUEIRA,TOROTAMA,shore_surface_tow_larvae,beach_seine_five_hauls,20714.1323031533,estuary,estuary,FALSE,FALSE,Beyond 100 m
+larvae,fish,MANGUEIRA,MANGUEIRA,shore_surface_tow_larvae,beach_seine_five_hauls,0,estuary,estuary,TRUE,TRUE,Named common shallow shore station; distinguish larval tow from beach-seine assemblage
+larvae,fish,MANGUEIRA,EMA,shore_surface_tow_larvae,beach_seine_five_hauls,13040.085536207,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+larvae,benthos,PORTO_REI,Ponto 1,shore_surface_tow_larvae,PVC_core_March_August,1083.89085515985,estuary,estuary,FALSE,FALSE,Beyond 100 m
+larvae,benthos,PORTO_REI,Ponto 2,shore_surface_tow_larvae,PVC_core_March_August,1083.89085515985,estuary,estuary,FALSE,FALSE,Beyond 100 m
+larvae,benthos,PORTO_REI,Ponto 3,shore_surface_tow_larvae,PVC_core_March_August,862.971256883075,estuary,estuary,FALSE,FALSE,Beyond 100 m
+larvae,benthos,PORTO_REI,Ponto 4,shore_surface_tow_larvae,PVC_core_March_August,795.886414059594,estuary,estuary,FALSE,FALSE,Beyond 100 m
+larvae,fish,PORTO_REI,FRANCESES,shore_surface_tow_larvae,beach_seine_five_hauls,6683.43118396175,estuary,estuary,FALSE,FALSE,Beyond 100 m
+larvae,fish,PORTO_REI,MARAMBAIA,shore_surface_tow_larvae,beach_seine_five_hauls,4175.43169599412,estuary,estuary,FALSE,FALSE,Beyond 100 m
+larvae,fish,PORTO_REI,MOLHES,shore_surface_tow_larvae,beach_seine_five_hauls,16476.8473543102,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+larvae,fish,PORTO_REI,PORTO_REI,shore_surface_tow_larvae,beach_seine_five_hauls,0,estuary,estuary,TRUE,TRUE,Named common shallow shore station; distinguish larval tow from beach-seine assemblage
+larvae,fish,PORTO_REI,PRAINHA,shore_surface_tow_larvae,beach_seine_five_hauls,15330.590991545,estuary,estuary,FALSE,FALSE,Beyond 100 m
+larvae,fish,PORTO_REI,TOROTAMA,shore_surface_tow_larvae,beach_seine_five_hauls,11796.634662576,estuary,estuary,FALSE,FALSE,Beyond 100 m
+larvae,fish,PORTO_REI,MANGUEIRA,shore_surface_tow_larvae,beach_seine_five_hauls,8920.42839410201,estuary,estuary,FALSE,FALSE,Beyond 100 m
+larvae,fish,PORTO_REI,EMA,shore_surface_tow_larvae,beach_seine_five_hauls,21478.0205374963,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+benthos,fish,Ponto 1,FRANCESES,PVC_core_March_August,beach_seine_five_hauls,5600.85908020686,estuary,estuary,FALSE,FALSE,Beyond 100 m
+benthos,fish,Ponto 1,MARAMBAIA,PVC_core_March_August,beach_seine_five_hauls,4196.52180174619,estuary,estuary,FALSE,FALSE,Beyond 100 m
+benthos,fish,Ponto 1,MOLHES,PVC_core_March_August,beach_seine_five_hauls,15570.6642588697,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+benthos,fish,Ponto 1,PORTO_REI,PVC_core_March_August,beach_seine_five_hauls,1083.89085515985,estuary,estuary,FALSE,FALSE,Beyond 100 m
+benthos,fish,Ponto 1,PRAINHA,PVC_core_March_August,beach_seine_five_hauls,14427.1607576285,estuary,estuary,FALSE,FALSE,Beyond 100 m
+benthos,fish,Ponto 1,TOROTAMA,PVC_core_March_August,beach_seine_five_hauls,12625.3049873295,estuary,estuary,FALSE,FALSE,Beyond 100 m
+benthos,fish,Ponto 1,MANGUEIRA,PVC_core_March_August,beach_seine_five_hauls,8118.1470335698,estuary,estuary,FALSE,FALSE,Beyond 100 m
+benthos,fish,Ponto 1,EMA,PVC_core_March_August,beach_seine_five_hauls,20866.3615706995,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+benthos,fish,Ponto 2,FRANCESES,PVC_core_March_August,beach_seine_five_hauls,5600.85908020686,estuary,estuary,FALSE,FALSE,Beyond 100 m
+benthos,fish,Ponto 2,MARAMBAIA,PVC_core_March_August,beach_seine_five_hauls,4196.52180174619,estuary,estuary,FALSE,FALSE,Beyond 100 m
+benthos,fish,Ponto 2,MOLHES,PVC_core_March_August,beach_seine_five_hauls,15570.6642588697,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+benthos,fish,Ponto 2,PORTO_REI,PVC_core_March_August,beach_seine_five_hauls,1083.89085515985,estuary,estuary,FALSE,FALSE,Beyond 100 m
+benthos,fish,Ponto 2,PRAINHA,PVC_core_March_August,beach_seine_five_hauls,14427.1607576285,estuary,estuary,FALSE,FALSE,Beyond 100 m
+benthos,fish,Ponto 2,TOROTAMA,PVC_core_March_August,beach_seine_five_hauls,12625.3049873295,estuary,estuary,FALSE,FALSE,Beyond 100 m
+benthos,fish,Ponto 2,MANGUEIRA,PVC_core_March_August,beach_seine_five_hauls,8118.1470335698,estuary,estuary,FALSE,FALSE,Beyond 100 m
+benthos,fish,Ponto 2,EMA,PVC_core_March_August,beach_seine_five_hauls,20866.3615706995,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+benthos,fish,Ponto 3,FRANCESES,PVC_core_March_August,beach_seine_five_hauls,5831.02464870394,estuary,estuary,FALSE,FALSE,Beyond 100 m
+benthos,fish,Ponto 3,MARAMBAIA,PVC_core_March_August,beach_seine_five_hauls,4082.35085053421,estuary,estuary,FALSE,FALSE,Beyond 100 m
+benthos,fish,Ponto 3,MOLHES,PVC_core_March_August,beach_seine_five_hauls,15805.9108915456,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+benthos,fish,Ponto 3,PORTO_REI,PVC_core_March_August,beach_seine_five_hauls,862.971256883075,estuary,estuary,FALSE,FALSE,Beyond 100 m
+benthos,fish,Ponto 3,PRAINHA,PVC_core_March_August,beach_seine_five_hauls,14662.0718157261,estuary,estuary,FALSE,FALSE,Beyond 100 m
+benthos,fish,Ponto 3,TOROTAMA,PVC_core_March_August,beach_seine_five_hauls,12395.0049721553,estuary,estuary,FALSE,FALSE,Beyond 100 m
+benthos,fish,Ponto 3,MANGUEIRA,PVC_core_March_August,beach_seine_five_hauls,8339.99999999953,estuary,estuary,FALSE,FALSE,Beyond 100 m
+benthos,fish,Ponto 3,EMA,PVC_core_March_August,beach_seine_five_hauls,21062.9054937727,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+benthos,fish,Ponto 4,FRANCESES,PVC_core_March_August,beach_seine_five_hauls,5916.29988943955,estuary,estuary,FALSE,FALSE,Beyond 100 m
+benthos,fish,Ponto 4,MARAMBAIA,PVC_core_March_August,beach_seine_five_hauls,3998.19525711723,estuary,estuary,FALSE,FALSE,Beyond 100 m
+benthos,fish,Ponto 4,MOLHES,PVC_core_March_August,beach_seine_five_hauls,15915.4512799301,estuary,sandy beach,FALSE,FALSE,Beyond 100 m
+benthos,fish,Ponto 4,PORTO_REI,PVC_core_March_August,beach_seine_five_hauls,795.886414059594,estuary,estuary,FALSE,FALSE,Beyond 100 m
+benthos,fish,Ponto 4,PRAINHA,PVC_core_March_August,beach_seine_five_hauls,14771.72283211,estuary,estuary,FALSE,FALSE,Beyond 100 m
+benthos,fish,Ponto 4,TOROTAMA,PVC_core_March_August,beach_seine_five_hauls,12284.2744994457,estuary,estuary,FALSE,FALSE,Beyond 100 m
+benthos,fish,Ponto 4,MANGUEIRA,PVC_core_March_August,beach_seine_five_hauls,8451.19999999927,estuary,estuary,FALSE,FALSE,Beyond 100 m
+benthos,fish,Ponto 4,EMA,PVC_core_March_August,beach_seine_five_hauls,21171.532537079,estuary,sandy beach,FALSE,FALSE,Beyond 100 m

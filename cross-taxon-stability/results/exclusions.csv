@@ -1,0 +1,161 @@
+year,group,scope,reason,n
+1998,benthos,species analysis,Higher or unresolved taxonomic rank,8
+1999,benthos,species analysis,Higher or unresolved taxonomic rank,8
+2000,benthos,species analysis,Higher or unresolved taxonomic rank,8
+2001,benthos,species analysis,Higher or unresolved taxonomic rank,8
+2002,benthos,species analysis,Higher or unresolved taxonomic rank,8
+2003,benthos,species analysis,Higher or unresolved taxonomic rank,8
+2004,benthos,species analysis,Higher or unresolved taxonomic rank,8
+2005,benthos,species analysis,Higher or unresolved taxonomic rank,8
+2006,benthos,species analysis,Higher or unresolved taxonomic rank,8
+2007,benthos,species analysis,Higher or unresolved taxonomic rank,8
+2008,benthos,species analysis,Higher or unresolved taxonomic rank,4
+2009,benthos,species analysis,Higher or unresolved taxonomic rank,4
+2010,benthos,species analysis,Higher or unresolved taxonomic rank,8
+2011,benthos,species analysis,Higher or unresolved taxonomic rank,8
+2012,benthos,species analysis,Higher or unresolved taxonomic rank,8
+2013,benthos,species analysis,Higher or unresolved taxonomic rank,8
+2014,benthos,species analysis,Higher or unresolved taxonomic rank,8
+2015,benthos,species analysis,Higher or unresolved taxonomic rank,8
+2016,benthos,species analysis,Higher or unresolved taxonomic rank,8
+2017,benthos,species analysis,Higher or unresolved taxonomic rank,8
+2018,benthos,species analysis,Higher or unresolved taxonomic rank,8
+1997,fish,event,Event without usable biotic records; no zeros assigned,8
+1997,fish,species analysis,Higher or unresolved taxonomic rank,1
+1998,fish,event,Event without usable biotic records; no zeros assigned,12
+1999,fish,event,Event without usable biotic records; no zeros assigned,6
+1999,fish,species analysis,Higher or unresolved taxonomic rank,1
+2000,fish,event,Event without usable biotic records; no zeros assigned,2
+2001,fish,event,"Unresolved date, date/key disagreement or missing station",24
+2001,fish,event,Event without usable biotic records; no zeros assigned,2
+2002,fish,event,"Unresolved date, date/key disagreement or missing station",24
+2010,fish,event,Event without usable biotic records; no zeros assigned,3
+2011,fish,event,Event without usable biotic records; no zeros assigned,3
+2012,fish,event,Event without usable biotic records; no zeros assigned,5
+2016,fish,event,Event without usable biotic records; no zeros assigned,2
+2017,fish,species analysis,Higher or unresolved taxonomic rank,30
+2018,fish,event,Event without usable biotic records; no zeros assigned,1
+2018,fish,species analysis,Higher or unresolved taxonomic rank,36
+2019,fish,event,Event without usable biotic records; no zeros assigned,1
+2019,fish,species analysis,Higher or unresolved taxonomic rank,61
+2020,fish,species analysis,Higher or unresolved taxonomic rank,12
+2021,fish,species analysis,Higher or unresolved taxonomic rank,21
+2022,fish,species analysis,Higher or unresolved taxonomic rank,14
+2000,ichthyo,event,Event without usable biotic records; no zeros assigned,25
+2000,ichthyo,quantity,Nonpositive or missing sampled volume; no volume conversion,13
+2000,ichthyo,species analysis,Higher or unresolved taxonomic rank,53
+2001,ichthyo,event,"Unresolved date, date/key disagreement or missing station",2
+2001,ichthyo,event,Event without usable biotic records; no zeros assigned,26
+2001,ichthyo,quantity,Nonpositive or missing sampled volume; no volume conversion,16
+2001,ichthyo,species analysis,Higher or unresolved taxonomic rank,81
+2002,ichthyo,event,Event without usable biotic records; no zeros assigned,32
+2002,ichthyo,quantity,Nonpositive or missing sampled volume; no volume conversion,26
+2002,ichthyo,species analysis,Higher or unresolved taxonomic rank,87
+2003,ichthyo,event,Event without usable biotic records; no zeros assigned,28
+2003,ichthyo,quantity,Nonpositive or missing sampled volume; no volume conversion,8
+2003,ichthyo,species analysis,Higher or unresolved taxonomic rank,64
+2004,ichthyo,event,Event without usable biotic records; no zeros assigned,24
+2004,ichthyo,quantity,Nonpositive or missing sampled volume; no volume conversion,13
+2004,ichthyo,species analysis,Higher or unresolved taxonomic rank,67
+2005,ichthyo,event,Event without usable biotic records; no zeros assigned,24
+2005,ichthyo,quantity,Nonpositive or missing sampled volume; no volume conversion,14
+2005,ichthyo,species analysis,Higher or unresolved taxonomic rank,89
+2006,ichthyo,event,Event without usable biotic records; no zeros assigned,23
+2006,ichthyo,quantity,Nonpositive or missing sampled volume; no volume conversion,1
+2006,ichthyo,species analysis,Higher or unresolved taxonomic rank,101
+2007,ichthyo,event,Event without usable biotic records; no zeros assigned,31
+2007,ichthyo,quantity,Nonpositive or missing sampled volume; no volume conversion,21
+2007,ichthyo,species analysis,Higher or unresolved taxonomic rank,65
+2008,ichthyo,event,Event without usable biotic records; no zeros assigned,26
+2008,ichthyo,quantity,Nonpositive or missing sampled volume; no volume conversion,5
+2008,ichthyo,species analysis,Higher or unresolved taxonomic rank,90
+2009,ichthyo,event,Event without usable biotic records; no zeros assigned,31
+2009,ichthyo,quantity,Nonpositive or missing sampled volume; no volume conversion,9
+2009,ichthyo,quantity,Missing finite one-to-one species quantity; occurrence kept when supported,9
+2009,ichthyo,species analysis,Higher or unresolved taxonomic rank,51
+2010,ichthyo,event,Event without usable biotic records; no zeros assigned,46
+2010,ichthyo,quantity,Nonpositive or missing sampled volume; no volume conversion,5
+2010,ichthyo,species analysis,Higher or unresolved taxonomic rank,44
+2011,ichthyo,event,Event without usable biotic records; no zeros assigned,21
+2011,ichthyo,quantity,Nonpositive or missing sampled volume; no volume conversion,33
+2011,ichthyo,species analysis,Higher or unresolved taxonomic rank,99
+2012,ichthyo,event,Event without usable biotic records; no zeros assigned,24
+2012,ichthyo,quantity,Nonpositive or missing sampled volume; no volume conversion,34
+2012,ichthyo,species analysis,Higher or unresolved taxonomic rank,89
+2013,ichthyo,event,Event without usable biotic records; no zeros assigned,26
+2013,ichthyo,quantity,Nonpositive or missing sampled volume; no volume conversion,2
+2013,ichthyo,species analysis,Higher or unresolved taxonomic rank,45
+2014,ichthyo,event,Event without usable biotic records; no zeros assigned,26
+2014,ichthyo,quantity,Nonpositive or missing sampled volume; no volume conversion,1
+2014,ichthyo,species analysis,Higher or unresolved taxonomic rank,51
+2015,ichthyo,event,Event without usable biotic records; no zeros assigned,31
+2015,ichthyo,quantity,Nonpositive or missing sampled volume; no volume conversion,1
+2015,ichthyo,species analysis,Higher or unresolved taxonomic rank,64
+2016,ichthyo,event,Event without usable biotic records; no zeros assigned,59
+2016,ichthyo,species analysis,Higher or unresolved taxonomic rank,22
+1993,phyto,event,Event without usable biotic records; no zeros assigned,12
+1993,phyto,species analysis,Higher or unresolved taxonomic rank,1367
+1994,phyto,event,Event without usable biotic records; no zeros assigned,1
+1994,phyto,species analysis,Higher or unresolved taxonomic rank,1907
+1995,phyto,species analysis,Higher or unresolved taxonomic rank,1956
+1996,phyto,species analysis,Higher or unresolved taxonomic rank,1956
+1997,phyto,quantity,Missing finite one-to-one species quantity; occurrence kept when supported,13
+1997,phyto,species analysis,Higher or unresolved taxonomic rank,1956
+1998,phyto,quantity,Missing finite one-to-one species quantity; occurrence kept when supported,13
+1998,phyto,species analysis,Higher or unresolved taxonomic rank,1956
+1999,phyto,species analysis,Higher or unresolved taxonomic rank,1956
+2000,phyto,species analysis,Higher or unresolved taxonomic rank,1956
+2001,phyto,species analysis,Higher or unresolved taxonomic rank,1956
+2002,phyto,species analysis,Higher or unresolved taxonomic rank,1956
+2003,phyto,species analysis,Higher or unresolved taxonomic rank,1956
+2004,phyto,species analysis,Higher or unresolved taxonomic rank,1956
+2005,phyto,quantity,Missing finite one-to-one species quantity; occurrence kept when supported,1
+2005,phyto,species analysis,Higher or unresolved taxonomic rank,1956
+2006,phyto,species analysis,Higher or unresolved taxonomic rank,1956
+2007,phyto,quantity,Missing finite one-to-one species quantity; occurrence kept when supported,2
+2007,phyto,species analysis,Higher or unresolved taxonomic rank,1956
+2008,phyto,species analysis,Higher or unresolved taxonomic rank,1956
+2009,phyto,species analysis,Higher or unresolved taxonomic rank,1956
+2010,phyto,species analysis,Higher or unresolved taxonomic rank,1956
+2011,phyto,species analysis,Higher or unresolved taxonomic rank,1956
+2012,phyto,species analysis,Higher or unresolved taxonomic rank,1956
+2013,phyto,species analysis,Higher or unresolved taxonomic rank,1956
+2014,phyto,species analysis,Higher or unresolved taxonomic rank,1956
+2015,phyto,species analysis,Higher or unresolved taxonomic rank,1957
+2016,phyto,species analysis,Higher or unresolved taxonomic rank,1967
+2017,phyto,species analysis,Higher or unresolved taxonomic rank,1914
+2018,phyto,species analysis,Higher or unresolved taxonomic rank,1912
+1997,shrimp,quantity,Missing finite one-to-one species quantity; occurrence kept when supported,8
+1998,shrimp,quantity,Missing finite one-to-one species quantity; occurrence kept when supported,12
+1999,shrimp,quantity,Missing finite one-to-one species quantity; occurrence kept when supported,6
+2000,shrimp,quantity,Missing finite one-to-one species quantity; occurrence kept when supported,2
+2001,shrimp,event,"Unresolved date, date/key disagreement or missing station",24
+2001,shrimp,quantity,Missing finite one-to-one species quantity; occurrence kept when supported,2
+2002,shrimp,event,"Unresolved date, date/key disagreement or missing station",24
+2010,shrimp,quantity,Missing finite one-to-one species quantity; occurrence kept when supported,2
+2011,shrimp,quantity,Missing finite one-to-one species quantity; occurrence kept when supported,3
+2012,shrimp,quantity,Missing finite one-to-one species quantity; occurrence kept when supported,5
+2016,shrimp,quantity,Missing finite one-to-one species quantity; occurrence kept when supported,2
+2009,zoo,primary resident panel,"Identified meroplankton stage retained locally, excluded from resident panel",180
+2009,zoo,species analysis,Higher or unresolved taxonomic rank,1140
+2010,zoo,event,Event without usable biotic records; no zeros assigned,1
+2010,zoo,primary resident panel,"Identified meroplankton stage retained locally, excluded from resident panel",315
+2010,zoo,quantity,Missing finite one-to-one species quantity; occurrence kept when supported,138
+2010,zoo,species analysis,Higher or unresolved taxonomic rank,1996
+2011,zoo,primary resident panel,"Identified meroplankton stage retained locally, excluded from resident panel",324
+2011,zoo,species analysis,Higher or unresolved taxonomic rank,2051
+2012,zoo,primary resident panel,"Identified meroplankton stage retained locally, excluded from resident panel",324
+2012,zoo,species analysis,Higher or unresolved taxonomic rank,2052
+2013,zoo,event,Outside verified early 200-µm archive window,27
+2013,zoo,primary resident panel,"Identified meroplankton stage retained locally, excluded from resident panel",81
+2013,zoo,quantity,Missing finite one-to-one species quantity; occurrence kept when supported,690
+2013,zoo,species analysis,Higher or unresolved taxonomic rank,513
+2014,zoo,event,Outside verified early 200-µm archive window,36
+2015,zoo,event,Outside verified early 200-µm archive window,36
+2016,zoo,event,Outside verified early 200-µm archive window,36
+2017,zoo,event,Outside verified early 200-µm archive window,60
+2018,zoo,event,Outside verified early 200-µm archive window,62
+2019,zoo,event,Outside verified early 200-µm archive window,61
+2020,zoo,event,Outside verified early 200-µm archive window,40
+2021,zoo,event,Outside verified early 200-µm archive window,36
+2022,zoo,event,Outside verified early 200-µm archive window,36

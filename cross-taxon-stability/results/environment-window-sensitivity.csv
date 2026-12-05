@@ -1,0 +1,4 @@
+window_days,co_located_daily_water_events,verified_daily_discharge_supplied,decision
+7,0,FALSE,Daily salinity and temperature not co-located under both published station coordinate encodings; primary uses archived event values
+30,0,FALSE,Daily salinity and temperature not co-located under both published station coordinate encodings; primary uses archived event values
+90,0,FALSE,Daily salinity and temperature not co-located under both published station coordinate encodings; primary uses archived event values

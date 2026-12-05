@@ -1,0 +1,2 @@
+group,protocol,metric,context,estimate,low,high,n_rows,distinct_months,years,stations
+shrimp,beach_seine_five_hauls,aggregate_abundance_cv,full,5.62922038220334,3.72479355614205,6.02564527250461,1865,260,23,8

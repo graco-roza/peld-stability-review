@@ -1,0 +1,68 @@
+group,protocol,lag,resolution,empty_comparison,N
+phyto,bucket_Utermohl,12,species,one empty unresolved,94
+phyto,bucket_Utermohl,12,species,neither empty,770
+phyto,bucket_Utermohl,12,species,double empty,5
+phyto,bucket_Utermohl,12,species,one empty verified,18
+phyto,bucket_Utermohl,1,species,neither empty,809
+phyto,bucket_Utermohl,1,species,one empty unresolved,84
+phyto,bucket_Utermohl,1,species,double empty,13
+phyto,bucket_Utermohl,1,species,one empty verified,14
+phyto,bucket_Utermohl,12,genus,neither empty,861
+phyto,bucket_Utermohl,12,genus,one empty unresolved,8
+phyto,bucket_Utermohl,12,genus,one empty verified,18
+phyto,bucket_Utermohl,1,genus,neither empty,896
+phyto,bucket_Utermohl,1,genus,one empty unresolved,7
+phyto,bucket_Utermohl,1,genus,one empty verified,15
+phyto,bucket_Utermohl,1,genus,double empty,2
+zoo,estuary_200um_bongo,12,species,neither empty,67
+zoo,estuary_200um_bongo,12,species,one empty verified,3
+zoo,estuary_200um_bongo,12,species,one empty unresolved,2
+zoo,estuary_200um_bongo,1,species,neither empty,86
+zoo,estuary_200um_bongo,1,species,one empty verified,6
+zoo,estuary_200um_bongo,1,species,one empty unresolved,2
+zoo,estuary_200um_bongo,12,genus,neither empty,69
+zoo,estuary_200um_bongo,12,genus,one empty verified,3
+zoo,estuary_200um_bongo,1,genus,neither empty,88
+zoo,estuary_200um_bongo,1,genus,one empty verified,6
+zoo,coastal_200um_frame,12,species,neither empty,25
+zoo,coastal_200um_frame,12,species,one empty verified,3
+zoo,coastal_200um_frame,1,species,neither empty,35
+zoo,coastal_200um_frame,1,species,one empty verified,1
+zoo,coastal_200um_frame,1,species,double empty,2
+zoo,coastal_200um_frame,12,genus,neither empty,25
+zoo,coastal_200um_frame,12,genus,one empty verified,3
+zoo,coastal_200um_frame,1,genus,neither empty,35
+zoo,coastal_200um_frame,1,genus,one empty verified,1
+zoo,coastal_200um_frame,1,genus,double empty,2
+larvae,shore_surface_tow_larvae,12,species,neither empty,171
+larvae,shore_surface_tow_larvae,12,species,double empty,102
+larvae,shore_surface_tow_larvae,12,species,one empty unresolved,169
+larvae,shore_surface_tow_larvae,1,species,neither empty,198
+larvae,shore_surface_tow_larvae,1,species,double empty,102
+larvae,shore_surface_tow_larvae,1,species,one empty unresolved,185
+larvae,shore_surface_tow_larvae,12,genus,neither empty,184
+larvae,shore_surface_tow_larvae,12,genus,double empty,96
+larvae,shore_surface_tow_larvae,12,genus,one empty unresolved,162
+larvae,shore_surface_tow_larvae,1,genus,neither empty,209
+larvae,shore_surface_tow_larvae,1,genus,one empty unresolved,177
+larvae,shore_surface_tow_larvae,1,genus,double empty,99
+benthos,PVC_core_March_August,12,species,neither empty,144
+benthos,PVC_core_March_August,12,genus,neither empty,144
+fish,beach_seine_five_hauls,12,species,neither empty,1784
+fish,beach_seine_five_hauls,1,species,neither empty,1947
+fish,beach_seine_five_hauls,1,species,one empty unresolved,1
+fish,beach_seine_five_hauls,12,genus,neither empty,1784
+fish,beach_seine_five_hauls,1,genus,neither empty,1947
+fish,beach_seine_five_hauls,1,genus,one empty unresolved,1
+shrimp,beach_seine_five_hauls,12,species,one empty unresolved,422
+shrimp,beach_seine_five_hauls,12,species,double empty,1141
+shrimp,beach_seine_five_hauls,12,species,neither empty,182
+shrimp,beach_seine_five_hauls,1,species,double empty,1244
+shrimp,beach_seine_five_hauls,1,species,one empty unresolved,368
+shrimp,beach_seine_five_hauls,1,species,neither empty,231
+shrimp,beach_seine_five_hauls,12,genus,one empty unresolved,422
+shrimp,beach_seine_five_hauls,12,genus,double empty,1141
+shrimp,beach_seine_five_hauls,12,genus,neither empty,182
+shrimp,beach_seine_five_hauls,1,genus,double empty,1244
+shrimp,beach_seine_five_hauls,1,genus,one empty unresolved,368
+shrimp,beach_seine_five_hauls,1,genus,neither empty,231

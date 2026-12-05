@@ -1,0 +1,13 @@
+group,protocol,rows,first,last,events,stations,taxa,explicitly_absent_rows,quantitative_rows,source_density_fractional_rows
+phyto,bucket_Utermohl,75058,1993-01-06,2018-12-04,923,3,43,60349,75029,1
+zoo,estuary_200um_bongo,12385,2009-04-14,2013-03-07,96,2,80,11237,11998,1143
+zoo,estuary_200um_bongo_larvae,768,2009-04-14,2013-03-07,96,2,1,515,744,252
+zoo,estuary_200um_bongo_egg,96,2009-04-14,2013-03-07,96,2,0,74,93,22
+zoo,coastal_200um_frame,5159,2009-11-10,2013-03-07,40,1,80,4675,4772,483
+zoo,coastal_200um_frame_larvae,320,2009-11-10,2013-03-07,40,1,1,212,296,108
+zoo,coastal_200um_frame_egg,40,2009-11-10,2013-03-07,40,1,0,21,37,19
+eggs,shore_surface_tow_eggs,764,2000-01-10,2016-04-04,353,7,7,0,0,0
+larvae,shore_surface_tow_larvae,1409,2000-01-10,2016-10-04,775,7,27,0,0,0
+benthos,PVC_core_March_August,2096,1998-03-15,2018-08-20,160,4,13,985,0,62
+fish,beach_seine_five_hauls,13212,1996-08-20,2022-12-08,2061,8,118,0,13212,1
+shrimp,beach_seine_five_hauls,1907,1996-08-20,2018-12-20,1907,8,1,1478,1865,0

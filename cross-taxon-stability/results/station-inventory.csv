@@ -1,0 +1,47 @@
+group,protocol,station,latitude,longitude,habitat,events,earliest,latest
+phyto,bucket_Utermohl,Bar station,-32.148,-52.102,estuary,312,1993-01-06,2018-12-04
+phyto,bucket_Utermohl,Museum station,-32.025,-52.106,estuary,312,1993-01-06,2018-12-04
+phyto,bucket_Utermohl,Beach station,-32.206,-52.173,sandy beach,299,1994-02-07,2018-12-04
+zoo,estuary_200um_bongo,Channel,-32.148,-52.1,estuary,48,2009-04-14,2013-03-07
+zoo,estuary_200um_bongo_larvae,Channel,-32.148,-52.1,estuary,48,2009-04-14,2013-03-07
+zoo,estuary_200um_bongo_egg,Channel,-32.148,-52.1,estuary,48,2009-04-14,2013-03-07
+zoo,estuary_200um_bongo,Inner estuary,-32.025,-52.106,estuary,48,2009-04-14,2013-03-07
+zoo,estuary_200um_bongo_larvae,Inner estuary,-32.025,-52.106,estuary,48,2009-04-14,2013-03-07
+zoo,estuary_200um_bongo_egg,Inner estuary,-32.025,-52.106,estuary,48,2009-04-14,2013-03-07
+zoo,coastal_200um_frame,Cassino beach,-32.206,-52.176,sandy beach,40,2009-11-10,2013-03-07
+zoo,coastal_200um_frame_larvae,Cassino beach,-32.206,-52.176,sandy beach,40,2009-11-10,2013-03-07
+zoo,coastal_200um_frame_egg,Cassino beach,-32.206,-52.176,sandy beach,40,2009-11-10,2013-03-07
+eggs,shore_surface_tow_eggs,EMA,-32.206,-52.176,sandy beach,106,2000-01-10,2016-04-04
+eggs,shore_surface_tow_eggs,FRANCESES,-32.061,-52.088,estuary,30,2000-01-10,2015-12-08
+eggs,shore_surface_tow_eggs,MARAMBAIA,-31.993,-52.1,estuary,21,2000-01-25,2014-01-14
+larvae,shore_surface_tow_larvae,MARAMBAIA,-31.993,-52.1,estuary,96,2000-01-25,2016-08-02
+eggs,shore_surface_tow_eggs,MOLHES,-32.161,-52.099,sandy beach,115,2000-01-10,2016-03-07
+larvae,shore_surface_tow_larvae,MOLHES,-32.161,-52.099,sandy beach,134,2000-01-10,2016-03-07
+larvae,shore_surface_tow_larvae,PRAINHA,-32.151,-52.102,estuary,125,2000-01-10,2016-05-03
+eggs,shore_surface_tow_eggs,PRAINHA,-32.151,-52.102,estuary,59,2000-01-10,2016-01-12
+larvae,shore_surface_tow_larvae,EMA,-32.206,-52.176,sandy beach,128,2000-02-10,2016-10-04
+larvae,shore_surface_tow_larvae,FRANCESES,-32.061,-52.088,estuary,113,2000-02-10,2016-09-06
+larvae,shore_surface_tow_larvae,MANGUEIRA,-32.096,-52.128,estuary,69,2000-02-10,2012-12-03
+eggs,shore_surface_tow_eggs,PORTO_REI,-32.016,-52.135,estuary,16,2000-02-21,2016-03-07
+larvae,shore_surface_tow_larvae,PORTO_REI,-32.016,-52.135,estuary,110,2000-02-21,2016-03-07
+eggs,shore_surface_tow_eggs,MANGUEIRA,-32.096,-52.128,estuary,6,2001-02-05,2012-12-03
+benthos,PVC_core_March_August,Ponto 1,-32.023,-52.127,estuary,40,1998-03-15,2018-08-20
+benthos,PVC_core_March_August,Ponto 2,-32.023,-52.127,estuary,40,1998-03-15,2018-08-20
+benthos,PVC_core_March_August,Ponto 3,-32.021,-52.128,estuary,40,1998-03-15,2018-08-20
+benthos,PVC_core_March_August,Ponto 4,-32.02,-52.128,estuary,40,1998-03-15,2018-08-20
+fish,beach_seine_five_hauls,FRANCESES,-32.061,-52.088,estuary,283,1996-08-20,2022-12-08
+fish,beach_seine_five_hauls,MARAMBAIA,-31.993,-52.1,estuary,185,1996-08-20,2013-08-08
+fish,beach_seine_five_hauls,MOLHES,-32.161,-52.099,sandy beach,282,1996-08-20,2022-12-08
+fish,beach_seine_five_hauls,PORTO_REI,-32.016,-52.135,estuary,280,1996-08-20,2022-12-08
+fish,beach_seine_five_hauls,PRAINHA,-32.151,-52.102,estuary,282,1996-08-20,2022-12-08
+fish,beach_seine_five_hauls,TOROTAMA,-31.91,-52.14,estuary,266,1997-05-19,2022-12-08
+fish,beach_seine_five_hauls,MANGUEIRA,-32.096,-52.128,estuary,234,1998-09-24,2022-12-08
+fish,beach_seine_five_hauls,EMA,-32.206,-52.176,sandy beach,249,1999-11-18,2022-12-08
+shrimp,beach_seine_five_hauls,FRANCESES,-32.061,-52.088,estuary,261,1996-08-20,2018-12-20
+shrimp,beach_seine_five_hauls,MARAMBAIA,-31.993,-52.1,estuary,193,1996-08-20,2013-08-08
+shrimp,beach_seine_five_hauls,MOLHES,-32.161,-52.099,sandy beach,261,1996-08-20,2018-12-20
+shrimp,beach_seine_five_hauls,PORTO_REI,-32.016,-52.135,estuary,256,1996-08-20,2018-12-20
+shrimp,beach_seine_five_hauls,PRAINHA,-32.151,-52.102,estuary,260,1996-08-20,2018-12-20
+shrimp,beach_seine_five_hauls,MANGUEIRA,-32.096,-52.128,estuary,214,1996-09-18,2018-12-20
+shrimp,beach_seine_five_hauls,TOROTAMA,-31.91,-52.14,estuary,240,1997-05-19,2018-12-20
+shrimp,beach_seine_five_hauls,EMA,-32.206,-52.176,sandy beach,222,1999-11-18,2018-12-20

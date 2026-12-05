@@ -1,0 +1,4 @@
+/_local/
+*.rds
+*.RData
+__pycache__/

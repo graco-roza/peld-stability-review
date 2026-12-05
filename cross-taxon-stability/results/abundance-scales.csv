@@ -1,0 +1,5 @@
+group,c,unit,meaning,sensitivity_multipliers
+phyto,1000,cells/L,one cell per mL,0.5;2
+zoo,1,ind./m³,one organism per cubic metre,0.5;2
+fish,1,ind./haul,one individual per haul,0.5;2
+shrimp,1,ind./haul,one individual per haul,0.5;2

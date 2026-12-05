@@ -1,0 +1,13 @@
+group_a,group_b,coverage,basis,metric,n_rows,distinct_months,years,station_pairs,temporal_lag_a,temporal_lag_b,raw,adjusted,low,high,detrended,boot_valid,support
+phyto,zoo,0.6,occurrence,functional,2,2,2,1,,,,,,,,0,unsupported
+phyto,zoo,0.6,occurrence,ses_global,2,2,2,1,,,,,,,,0,unsupported
+phyto,zoo,0.6,occurrence,ses_lineage,0,0,0,0,,,,,,,,0,unsupported
+larvae,fish,0.6,occurrence,functional,131,79,16,5,,0.0729033969161957,,,,,,0,constant series or season-adjusted residual
+larvae,fish,0.6,occurrence,ses_global,0,0,0,0,,,,,,,,0,unsupported
+larvae,fish,0.6,occurrence,ses_lineage,0,0,0,0,,,,,,,,0,unsupported
+larvae,fish,0.7,occurrence,functional,118,77,16,5,,0.0141278231619414,,,,,,0,constant series or season-adjusted residual
+larvae,fish,0.7,occurrence,ses_global,0,0,0,0,,,,,,,,0,unsupported
+larvae,fish,0.7,occurrence,ses_lineage,0,0,0,0,,,,,,,,0,unsupported
+larvae,fish,0.8,occurrence,functional,101,69,16,5,,0.0985644150746238,,,,,,0,constant series or season-adjusted residual
+larvae,fish,0.8,occurrence,ses_global,0,0,0,0,,,,,,,,0,unsupported
+larvae,fish,0.8,occurrence,ses_lineage,0,0,0,0,,,,,,,,0,unsupported

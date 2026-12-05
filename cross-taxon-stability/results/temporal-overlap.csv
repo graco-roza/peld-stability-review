@@ -1,0 +1,253 @@
+group_a,group_b,scope,resolution,lag,station_month_rows,distinct_months,years,station_pairs,reason
+phyto,zoo,station_fixed,species,12,36,36,4,1,compatible contributing periods
+phyto,larvae,station_fixed,species,12,0,0,0,0,no compatible known station panel or dates
+phyto,benthos,station_fixed,species,12,0,0,0,0,no compatible known station panel or dates
+phyto,fish,station_fixed,species,12,0,0,0,0,no compatible known station panel or dates
+phyto,crust,station_fixed,species,12,0,0,0,0,no compatible known station panel or dates
+phyto,birds,station_fixed,species,12,0,0,0,0,no compatible known station panel or dates
+zoo,larvae,station_fixed,species,12,0,0,0,0,no compatible known station panel or dates
+zoo,benthos,station_fixed,species,12,0,0,0,0,no compatible known station panel or dates
+zoo,fish,station_fixed,species,12,0,0,0,0,no compatible known station panel or dates
+zoo,crust,station_fixed,species,12,0,0,0,0,no compatible known station panel or dates
+zoo,birds,station_fixed,species,12,0,0,0,0,no compatible known station panel or dates
+larvae,benthos,station_fixed,species,12,0,0,0,0,no compatible known station panel or dates
+larvae,fish,station_fixed,species,12,363,142,16,6,compatible contributing periods
+larvae,crust,station_fixed,species,12,0,0,0,0,no compatible known station panel or dates
+larvae,birds,station_fixed,species,12,0,0,0,0,no compatible known station panel or dates
+benthos,fish,station_fixed,species,12,0,0,0,0,no compatible known station panel or dates
+benthos,crust,station_fixed,species,12,0,0,0,0,no compatible known station panel or dates
+benthos,birds,station_fixed,species,12,0,0,0,0,no compatible known station panel or dates
+fish,crust,station_fixed,species,12,0,0,0,0,no compatible known station panel or dates
+fish,birds,station_fixed,species,12,0,0,0,0,no compatible known station panel or dates
+crust,birds,station_fixed,species,12,0,0,0,0,no compatible known station panel or dates
+phyto,zoo,station_unbalanced,species,12,36,36,4,1,compatible contributing periods
+phyto,larvae,station_unbalanced,species,12,0,0,0,0,no compatible known station panel or dates
+phyto,benthos,station_unbalanced,species,12,0,0,0,0,no compatible known station panel or dates
+phyto,fish,station_unbalanced,species,12,0,0,0,0,no compatible known station panel or dates
+phyto,crust,station_unbalanced,species,12,0,0,0,0,no compatible known station panel or dates
+phyto,birds,station_unbalanced,species,12,0,0,0,0,no compatible known station panel or dates
+zoo,larvae,station_unbalanced,species,12,0,0,0,0,no compatible known station panel or dates
+zoo,benthos,station_unbalanced,species,12,0,0,0,0,no compatible known station panel or dates
+zoo,fish,station_unbalanced,species,12,0,0,0,0,no compatible known station panel or dates
+zoo,crust,station_unbalanced,species,12,0,0,0,0,no compatible known station panel or dates
+zoo,birds,station_unbalanced,species,12,0,0,0,0,no compatible known station panel or dates
+larvae,benthos,station_unbalanced,species,12,0,0,0,0,no compatible known station panel or dates
+larvae,fish,station_unbalanced,species,12,400,146,16,7,compatible contributing periods
+larvae,crust,station_unbalanced,species,12,0,0,0,0,no compatible known station panel or dates
+larvae,birds,station_unbalanced,species,12,0,0,0,0,no compatible known station panel or dates
+benthos,fish,station_unbalanced,species,12,0,0,0,0,no compatible known station panel or dates
+benthos,crust,station_unbalanced,species,12,0,0,0,0,no compatible known station panel or dates
+benthos,birds,station_unbalanced,species,12,0,0,0,0,no compatible known station panel or dates
+fish,crust,station_unbalanced,species,12,0,0,0,0,no compatible known station panel or dates
+fish,birds,station_unbalanced,species,12,0,0,0,0,no compatible known station panel or dates
+crust,birds,station_unbalanced,species,12,0,0,0,0,no compatible known station panel or dates
+phyto,zoo,regional_fixed,species,12,36,36,4,1,compatible contributing periods
+phyto,larvae,regional_fixed,species,12,12,12,7,1,compatible contributing periods
+phyto,benthos,regional_fixed,species,12,36,36,19,1,compatible contributing periods
+phyto,fish,regional_fixed,species,12,163,163,18,1,compatible contributing periods
+phyto,crust,regional_fixed,species,12,0,0,0,0,no compatible known station panel or dates
+phyto,birds,regional_fixed,species,12,0,0,0,0,no compatible known station panel or dates
+zoo,larvae,regional_fixed,species,12,5,5,2,1,compatible contributing periods
+zoo,benthos,regional_fixed,species,12,6,6,4,1,compatible contributing periods
+zoo,fish,regional_fixed,species,12,23,23,4,1,compatible contributing periods
+zoo,crust,regional_fixed,species,12,0,0,0,0,no compatible known station panel or dates
+zoo,birds,regional_fixed,species,12,0,0,0,0,no compatible known station panel or dates
+larvae,benthos,regional_fixed,species,12,0,0,0,0,no compatible known station panel or dates
+larvae,fish,regional_fixed,species,12,7,7,6,1,compatible contributing periods
+larvae,crust,regional_fixed,species,12,0,0,0,0,no compatible known station panel or dates
+larvae,birds,regional_fixed,species,12,0,0,0,0,no compatible known station panel or dates
+benthos,fish,regional_fixed,species,12,25,25,15,1,compatible contributing periods
+benthos,crust,regional_fixed,species,12,0,0,0,0,no compatible known station panel or dates
+benthos,birds,regional_fixed,species,12,0,0,0,0,no compatible known station panel or dates
+fish,crust,regional_fixed,species,12,0,0,0,0,no compatible known station panel or dates
+fish,birds,regional_fixed,species,12,0,0,0,0,no compatible known station panel or dates
+crust,birds,regional_fixed,species,12,0,0,0,0,no compatible known station panel or dates
+phyto,zoo,station_fixed,species,1,47,47,5,1,compatible contributing periods
+phyto,larvae,station_fixed,species,1,0,0,0,0,no compatible known station panel or dates
+phyto,benthos,station_fixed,species,1,0,0,0,0,no compatible known station panel or dates
+phyto,fish,station_fixed,species,1,0,0,0,0,no compatible known station panel or dates
+phyto,crust,station_fixed,species,1,0,0,0,0,no compatible known station panel or dates
+phyto,birds,station_fixed,species,1,0,0,0,0,no compatible known station panel or dates
+zoo,larvae,station_fixed,species,1,0,0,0,0,no compatible known station panel or dates
+zoo,benthos,station_fixed,species,1,0,0,0,0,no compatible known station panel or dates
+zoo,fish,station_fixed,species,1,0,0,0,0,no compatible known station panel or dates
+zoo,crust,station_fixed,species,1,0,0,0,0,no compatible known station panel or dates
+zoo,birds,station_fixed,species,1,0,0,0,0,no compatible known station panel or dates
+larvae,benthos,station_fixed,species,1,0,0,0,0,no compatible known station panel or dates
+larvae,fish,station_fixed,species,1,408,162,17,6,compatible contributing periods
+larvae,crust,station_fixed,species,1,0,0,0,0,no compatible known station panel or dates
+larvae,birds,station_fixed,species,1,0,0,0,0,no compatible known station panel or dates
+benthos,fish,station_fixed,species,1,0,0,0,0,no compatible known station panel or dates
+benthos,crust,station_fixed,species,1,0,0,0,0,no compatible known station panel or dates
+benthos,birds,station_fixed,species,1,0,0,0,0,no compatible known station panel or dates
+fish,crust,station_fixed,species,1,0,0,0,0,no compatible known station panel or dates
+fish,birds,station_fixed,species,1,0,0,0,0,no compatible known station panel or dates
+crust,birds,station_fixed,species,1,0,0,0,0,no compatible known station panel or dates
+phyto,zoo,station_unbalanced,species,1,47,47,5,1,compatible contributing periods
+phyto,larvae,station_unbalanced,species,1,0,0,0,0,no compatible known station panel or dates
+phyto,benthos,station_unbalanced,species,1,0,0,0,0,no compatible known station panel or dates
+phyto,fish,station_unbalanced,species,1,0,0,0,0,no compatible known station panel or dates
+phyto,crust,station_unbalanced,species,1,0,0,0,0,no compatible known station panel or dates
+phyto,birds,station_unbalanced,species,1,0,0,0,0,no compatible known station panel or dates
+zoo,larvae,station_unbalanced,species,1,0,0,0,0,no compatible known station panel or dates
+zoo,benthos,station_unbalanced,species,1,0,0,0,0,no compatible known station panel or dates
+zoo,fish,station_unbalanced,species,1,0,0,0,0,no compatible known station panel or dates
+zoo,crust,station_unbalanced,species,1,0,0,0,0,no compatible known station panel or dates
+zoo,birds,station_unbalanced,species,1,0,0,0,0,no compatible known station panel or dates
+larvae,benthos,station_unbalanced,species,1,0,0,0,0,no compatible known station panel or dates
+larvae,fish,station_unbalanced,species,1,442,163,17,7,compatible contributing periods
+larvae,crust,station_unbalanced,species,1,0,0,0,0,no compatible known station panel or dates
+larvae,birds,station_unbalanced,species,1,0,0,0,0,no compatible known station panel or dates
+benthos,fish,station_unbalanced,species,1,0,0,0,0,no compatible known station panel or dates
+benthos,crust,station_unbalanced,species,1,0,0,0,0,no compatible known station panel or dates
+benthos,birds,station_unbalanced,species,1,0,0,0,0,no compatible known station panel or dates
+fish,crust,station_unbalanced,species,1,0,0,0,0,no compatible known station panel or dates
+fish,birds,station_unbalanced,species,1,0,0,0,0,no compatible known station panel or dates
+crust,birds,station_unbalanced,species,1,0,0,0,0,no compatible known station panel or dates
+phyto,zoo,regional_fixed,species,1,47,47,5,1,compatible contributing periods
+phyto,larvae,regional_fixed,species,1,13,13,8,1,compatible contributing periods
+phyto,benthos,regional_fixed,species,1,0,0,0,0,no compatible known station panel or dates
+phyto,fish,regional_fixed,species,1,177,177,19,1,compatible contributing periods
+phyto,crust,regional_fixed,species,1,0,0,0,0,no compatible known station panel or dates
+phyto,birds,regional_fixed,species,1,0,0,0,0,no compatible known station panel or dates
+zoo,larvae,regional_fixed,species,1,5,5,3,1,compatible contributing periods
+zoo,benthos,regional_fixed,species,1,0,0,0,0,no compatible known station panel or dates
+zoo,fish,regional_fixed,species,1,31,31,5,1,compatible contributing periods
+zoo,crust,regional_fixed,species,1,0,0,0,0,no compatible known station panel or dates
+zoo,birds,regional_fixed,species,1,0,0,0,0,no compatible known station panel or dates
+larvae,benthos,regional_fixed,species,1,0,0,0,0,no compatible known station panel or dates
+larvae,fish,regional_fixed,species,1,9,9,7,1,compatible contributing periods
+larvae,crust,regional_fixed,species,1,0,0,0,0,no compatible known station panel or dates
+larvae,birds,regional_fixed,species,1,0,0,0,0,no compatible known station panel or dates
+benthos,fish,regional_fixed,species,1,0,0,0,0,no compatible known station panel or dates
+benthos,crust,regional_fixed,species,1,0,0,0,0,no compatible known station panel or dates
+benthos,birds,regional_fixed,species,1,0,0,0,0,no compatible known station panel or dates
+fish,crust,regional_fixed,species,1,0,0,0,0,no compatible known station panel or dates
+fish,birds,regional_fixed,species,1,0,0,0,0,no compatible known station panel or dates
+crust,birds,regional_fixed,species,1,0,0,0,0,no compatible known station panel or dates
+phyto,zoo,station_fixed,genus,12,36,36,4,1,compatible contributing periods
+phyto,larvae,station_fixed,genus,12,0,0,0,0,no compatible known station panel or dates
+phyto,benthos,station_fixed,genus,12,0,0,0,0,no compatible known station panel or dates
+phyto,fish,station_fixed,genus,12,0,0,0,0,no compatible known station panel or dates
+phyto,crust,station_fixed,genus,12,0,0,0,0,no compatible known station panel or dates
+phyto,birds,station_fixed,genus,12,0,0,0,0,no compatible known station panel or dates
+zoo,larvae,station_fixed,genus,12,0,0,0,0,no compatible known station panel or dates
+zoo,benthos,station_fixed,genus,12,0,0,0,0,no compatible known station panel or dates
+zoo,fish,station_fixed,genus,12,0,0,0,0,no compatible known station panel or dates
+zoo,crust,station_fixed,genus,12,0,0,0,0,no compatible known station panel or dates
+zoo,birds,station_fixed,genus,12,0,0,0,0,no compatible known station panel or dates
+larvae,benthos,station_fixed,genus,12,0,0,0,0,no compatible known station panel or dates
+larvae,fish,station_fixed,genus,12,363,142,16,6,compatible contributing periods
+larvae,crust,station_fixed,genus,12,0,0,0,0,no compatible known station panel or dates
+larvae,birds,station_fixed,genus,12,0,0,0,0,no compatible known station panel or dates
+benthos,fish,station_fixed,genus,12,0,0,0,0,no compatible known station panel or dates
+benthos,crust,station_fixed,genus,12,0,0,0,0,no compatible known station panel or dates
+benthos,birds,station_fixed,genus,12,0,0,0,0,no compatible known station panel or dates
+fish,crust,station_fixed,genus,12,0,0,0,0,no compatible known station panel or dates
+fish,birds,station_fixed,genus,12,0,0,0,0,no compatible known station panel or dates
+crust,birds,station_fixed,genus,12,0,0,0,0,no compatible known station panel or dates
+phyto,zoo,station_unbalanced,genus,12,36,36,4,1,compatible contributing periods
+phyto,larvae,station_unbalanced,genus,12,0,0,0,0,no compatible known station panel or dates
+phyto,benthos,station_unbalanced,genus,12,0,0,0,0,no compatible known station panel or dates
+phyto,fish,station_unbalanced,genus,12,0,0,0,0,no compatible known station panel or dates
+phyto,crust,station_unbalanced,genus,12,0,0,0,0,no compatible known station panel or dates
+phyto,birds,station_unbalanced,genus,12,0,0,0,0,no compatible known station panel or dates
+zoo,larvae,station_unbalanced,genus,12,0,0,0,0,no compatible known station panel or dates
+zoo,benthos,station_unbalanced,genus,12,0,0,0,0,no compatible known station panel or dates
+zoo,fish,station_unbalanced,genus,12,0,0,0,0,no compatible known station panel or dates
+zoo,crust,station_unbalanced,genus,12,0,0,0,0,no compatible known station panel or dates
+zoo,birds,station_unbalanced,genus,12,0,0,0,0,no compatible known station panel or dates
+larvae,benthos,station_unbalanced,genus,12,0,0,0,0,no compatible known station panel or dates
+larvae,fish,station_unbalanced,genus,12,400,146,16,7,compatible contributing periods
+larvae,crust,station_unbalanced,genus,12,0,0,0,0,no compatible known station panel or dates
+larvae,birds,station_unbalanced,genus,12,0,0,0,0,no compatible known station panel or dates
+benthos,fish,station_unbalanced,genus,12,0,0,0,0,no compatible known station panel or dates
+benthos,crust,station_unbalanced,genus,12,0,0,0,0,no compatible known station panel or dates
+benthos,birds,station_unbalanced,genus,12,0,0,0,0,no compatible known station panel or dates
+fish,crust,station_unbalanced,genus,12,0,0,0,0,no compatible known station panel or dates
+fish,birds,station_unbalanced,genus,12,0,0,0,0,no compatible known station panel or dates
+crust,birds,station_unbalanced,genus,12,0,0,0,0,no compatible known station panel or dates
+phyto,zoo,regional_fixed,genus,12,36,36,4,1,compatible contributing periods
+phyto,larvae,regional_fixed,genus,12,12,12,7,1,compatible contributing periods
+phyto,benthos,regional_fixed,genus,12,36,36,19,1,compatible contributing periods
+phyto,fish,regional_fixed,genus,12,163,163,18,1,compatible contributing periods
+phyto,crust,regional_fixed,genus,12,0,0,0,0,no compatible known station panel or dates
+phyto,birds,regional_fixed,genus,12,0,0,0,0,no compatible known station panel or dates
+zoo,larvae,regional_fixed,genus,12,5,5,2,1,compatible contributing periods
+zoo,benthos,regional_fixed,genus,12,6,6,4,1,compatible contributing periods
+zoo,fish,regional_fixed,genus,12,23,23,4,1,compatible contributing periods
+zoo,crust,regional_fixed,genus,12,0,0,0,0,no compatible known station panel or dates
+zoo,birds,regional_fixed,genus,12,0,0,0,0,no compatible known station panel or dates
+larvae,benthos,regional_fixed,genus,12,0,0,0,0,no compatible known station panel or dates
+larvae,fish,regional_fixed,genus,12,7,7,6,1,compatible contributing periods
+larvae,crust,regional_fixed,genus,12,0,0,0,0,no compatible known station panel or dates
+larvae,birds,regional_fixed,genus,12,0,0,0,0,no compatible known station panel or dates
+benthos,fish,regional_fixed,genus,12,25,25,15,1,compatible contributing periods
+benthos,crust,regional_fixed,genus,12,0,0,0,0,no compatible known station panel or dates
+benthos,birds,regional_fixed,genus,12,0,0,0,0,no compatible known station panel or dates
+fish,crust,regional_fixed,genus,12,0,0,0,0,no compatible known station panel or dates
+fish,birds,regional_fixed,genus,12,0,0,0,0,no compatible known station panel or dates
+crust,birds,regional_fixed,genus,12,0,0,0,0,no compatible known station panel or dates
+phyto,zoo,station_fixed,genus,1,47,47,5,1,compatible contributing periods
+phyto,larvae,station_fixed,genus,1,0,0,0,0,no compatible known station panel or dates
+phyto,benthos,station_fixed,genus,1,0,0,0,0,no compatible known station panel or dates
+phyto,fish,station_fixed,genus,1,0,0,0,0,no compatible known station panel or dates
+phyto,crust,station_fixed,genus,1,0,0,0,0,no compatible known station panel or dates
+phyto,birds,station_fixed,genus,1,0,0,0,0,no compatible known station panel or dates
+zoo,larvae,station_fixed,genus,1,0,0,0,0,no compatible known station panel or dates
+zoo,benthos,station_fixed,genus,1,0,0,0,0,no compatible known station panel or dates
+zoo,fish,station_fixed,genus,1,0,0,0,0,no compatible known station panel or dates
+zoo,crust,station_fixed,genus,1,0,0,0,0,no compatible known station panel or dates
+zoo,birds,station_fixed,genus,1,0,0,0,0,no compatible known station panel or dates
+larvae,benthos,station_fixed,genus,1,0,0,0,0,no compatible known station panel or dates
+larvae,fish,station_fixed,genus,1,408,162,17,6,compatible contributing periods
+larvae,crust,station_fixed,genus,1,0,0,0,0,no compatible known station panel or dates
+larvae,birds,station_fixed,genus,1,0,0,0,0,no compatible known station panel or dates
+benthos,fish,station_fixed,genus,1,0,0,0,0,no compatible known station panel or dates
+benthos,crust,station_fixed,genus,1,0,0,0,0,no compatible known station panel or dates
+benthos,birds,station_fixed,genus,1,0,0,0,0,no compatible known station panel or dates
+fish,crust,station_fixed,genus,1,0,0,0,0,no compatible known station panel or dates
+fish,birds,station_fixed,genus,1,0,0,0,0,no compatible known station panel or dates
+crust,birds,station_fixed,genus,1,0,0,0,0,no compatible known station panel or dates
+phyto,zoo,station_unbalanced,genus,1,47,47,5,1,compatible contributing periods
+phyto,larvae,station_unbalanced,genus,1,0,0,0,0,no compatible known station panel or dates
+phyto,benthos,station_unbalanced,genus,1,0,0,0,0,no compatible known station panel or dates
+phyto,fish,station_unbalanced,genus,1,0,0,0,0,no compatible known station panel or dates
+phyto,crust,station_unbalanced,genus,1,0,0,0,0,no compatible known station panel or dates
+phyto,birds,station_unbalanced,genus,1,0,0,0,0,no compatible known station panel or dates
+zoo,larvae,station_unbalanced,genus,1,0,0,0,0,no compatible known station panel or dates
+zoo,benthos,station_unbalanced,genus,1,0,0,0,0,no compatible known station panel or dates
+zoo,fish,station_unbalanced,genus,1,0,0,0,0,no compatible known station panel or dates
+zoo,crust,station_unbalanced,genus,1,0,0,0,0,no compatible known station panel or dates
+zoo,birds,station_unbalanced,genus,1,0,0,0,0,no compatible known station panel or dates
+larvae,benthos,station_unbalanced,genus,1,0,0,0,0,no compatible known station panel or dates
+larvae,fish,station_unbalanced,genus,1,442,163,17,7,compatible contributing periods
+larvae,crust,station_unbalanced,genus,1,0,0,0,0,no compatible known station panel or dates
+larvae,birds,station_unbalanced,genus,1,0,0,0,0,no compatible known station panel or dates
+benthos,fish,station_unbalanced,genus,1,0,0,0,0,no compatible known station panel or dates
+benthos,crust,station_unbalanced,genus,1,0,0,0,0,no compatible known station panel or dates
+benthos,birds,station_unbalanced,genus,1,0,0,0,0,no compatible known station panel or dates
+fish,crust,station_unbalanced,genus,1,0,0,0,0,no compatible known station panel or dates
+fish,birds,station_unbalanced,genus,1,0,0,0,0,no compatible known station panel or dates
+crust,birds,station_unbalanced,genus,1,0,0,0,0,no compatible known station panel or dates
+phyto,zoo,regional_fixed,genus,1,47,47,5,1,compatible contributing periods
+phyto,larvae,regional_fixed,genus,1,13,13,8,1,compatible contributing periods
+phyto,benthos,regional_fixed,genus,1,0,0,0,0,no compatible known station panel or dates
+phyto,fish,regional_fixed,genus,1,177,177,19,1,compatible contributing periods
+phyto,crust,regional_fixed,genus,1,0,0,0,0,no compatible known station panel or dates
+phyto,birds,regional_fixed,genus,1,0,0,0,0,no compatible known station panel or dates
+zoo,larvae,regional_fixed,genus,1,5,5,3,1,compatible contributing periods
+zoo,benthos,regional_fixed,genus,1,0,0,0,0,no compatible known station panel or dates
+zoo,fish,regional_fixed,genus,1,31,31,5,1,compatible contributing periods
+zoo,crust,regional_fixed,genus,1,0,0,0,0,no compatible known station panel or dates
+zoo,birds,regional_fixed,genus,1,0,0,0,0,no compatible known station panel or dates
+larvae,benthos,regional_fixed,genus,1,0,0,0,0,no compatible known station panel or dates
+larvae,fish,regional_fixed,genus,1,9,9,7,1,compatible contributing periods
+larvae,crust,regional_fixed,genus,1,0,0,0,0,no compatible known station panel or dates
+larvae,birds,regional_fixed,genus,1,0,0,0,0,no compatible known station panel or dates
+benthos,fish,regional_fixed,genus,1,0,0,0,0,no compatible known station panel or dates
+benthos,crust,regional_fixed,genus,1,0,0,0,0,no compatible known station panel or dates
+benthos,birds,regional_fixed,genus,1,0,0,0,0,no compatible known station panel or dates
+fish,crust,regional_fixed,genus,1,0,0,0,0,no compatible known station panel or dates
+fish,birds,regional_fixed,genus,1,0,0,0,0,no compatible known station panel or dates
+crust,birds,regional_fixed,genus,1,0,0,0,0,no compatible known station panel or dates
