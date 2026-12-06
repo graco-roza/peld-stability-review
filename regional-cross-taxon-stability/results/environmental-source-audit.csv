@@ -1,0 +1,5 @@
+variable,source,verified
+salinity,Station-specific co-sampled surface water,TRUE
+temperature,Station-specific co-sampled surface water,TRUE
+precipitation,"Validated monthly basin reconstruction, hydrological proxy",TRUE
+discharge,Unavailable,FALSE

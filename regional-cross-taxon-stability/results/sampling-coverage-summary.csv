@@ -1,0 +1,16 @@
+scenario,group,incidence_years,quantified_years,incomplete_incidence_years,incomplete_quantitative_years,events,abundance_events
+primary,phyto,26,26,1,1,923,920
+primary,larvae,17,0,15,0,852,0
+primary,eggs,17,0,15,0,852,0
+primary,benthos,21,19,2,2,160,144
+primary,fish,25,25,13,13,2026,2026
+fixed,phyto,25,25,0,0,899,896
+fixed,larvae,2,0,0,0,115,0
+fixed,eggs,2,0,0,0,115,0
+fixed,benthos,19,17,0,0,152,136
+fixed,fish,19,19,0,0,1537,1537
+available_all,phyto,26,26,1,1,923,920
+available_all,larvae,17,0,15,0,852,0
+available_all,eggs,17,0,15,0,852,0
+available_all,benthos,21,19,2,2,160,144
+available_all,fish,27,27,15,15,2061,2061

@@ -1,0 +1,7 @@
+group,protocol,samplingEffort,sampleSizeUnit,measurementUnit,effort_values
+phyto,bucket_Utermohl,Single horizontal tow of water surface and bucket sampling,liter,cell/litre,1
+eggs,shore_surface_tow_eggs,Horizontal hand held tows of water at surface during 2 minutes,m3,ind.,228
+larvae,shore_surface_tow_larvae,Horizontal hand held tows of water at surface during 2 minutes,m3,ind.,334
+larvae,shore_surface_tow_larvae,Horizontal hand held tows of water at surface during 2 minutes,m3,,9
+benthos,PVC_core_March_August,1,m-2,ind.,1
+fish,beach_seine_five_hauls,Five Hauls,m2,ind.,1

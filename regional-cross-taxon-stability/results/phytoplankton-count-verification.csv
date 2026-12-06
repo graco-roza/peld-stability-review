@@ -1,0 +1,2 @@
+events_checked,max_absolute_difference,labelled_microscopy_bins,repeated_positive_bins,documented_empty_events,criterion,reference,independent_total_events,independent_mean_relative_bias,independent_median_absolute_relative_error,independent_pearson
+920,0,55,17,9,Published separately counted bins plus unique occurrence-quantity links,doi:10.5194/essd-14-1015-2022,0,,,
